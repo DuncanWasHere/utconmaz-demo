@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7939626805046066630
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 7
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: DefaultSky
+  m_Shader: {fileID: 4800000, guid: 61c206751217e09449cc610091e935c6, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _BACKGROUNDMODE_GRADIENT
+  - _COMBINEMODE_MULTIPLY
+  - _DITHERMODE_SCREEN
+  - _USE_CLOUDS
+  - _USE_POINT_FILTER_ON
+  m_InvalidKeywords:
+  - _SNAPMODE_VIEW
+  - _SURFACE_TYPE_TRANSPARENT
+  - _USE_ARTISTIC_TINT_ON
+  - _USE_CLOUDS_ON
+  - _USE_POINT_FILTER
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseCubemap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CloudNoiseTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DayCubemap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MoonTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NightCubemap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SunTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints:
+    - _BackgroundMode: 0
+    - _ColorBitDepth: 16
+    - _CombineMode: 1
+    - _DitherMode: 0
+    - _ResolutionLimit: 16
+    m_Floats:
+    - _AerosolScaleHeight: 1400
+    - _AirScaleHeight: 8000
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _AtmosphereHeight: 80000
+    - _AtmosphereRadius: 6471000
+    - _Blend: 0
+    - _CastShadows: 0
+    - _CloudAbsorption: 0.55
+    - _CloudAmbientMinimum: 0.55
+    - _CloudCoverage: 1
+    - _CloudDarkness: 0.55
+    - _CloudDetailScale: 1.64
+    - _CloudForwardScattering: 0.35
+    - _CloudHeightFade: 3
+    - _CloudLightingStrength: 1
+    - _CloudPixelSize: 256
+    - _CloudScale: 0.59
+    - _CloudSoftness: 0.5
+    - _Cloud_Size: 25
+    - _Cloud_Size_2: 5
+    - _ColorBitDepth: 255
+    - _ColorBitDepthOffset: 0
+    - _ColorMixPower: 0.5
+    - _Color_Mix_Power: 1
+    - _Cull: 1
+    - _DayAmount: 1
+    - _DayCubemapOpacity: 1
+    - _DayExposure: 12
+    - _DaySkyAmount: 1
+    - _Desaturation: 0.14
+    - _DitherStrength: 1
+    - _DstBlend: 10
+    - _Exposure: 1.2
+    - _ExposureTransitionSharpness: 3
+    - _ExtraAerosolDensity: 8
+    - _HorizonGlowStrength: 1
+    - _HorizonTintStrength: 0
+    - _MieAnisotropy: 0.82
+    - _MieScaleHeight: 1200
+    - _MieStrength: 1
+    - _MoonAngularDiameter: 0.53
+    - _MoonIntensity: 1
+    - _MoonSize: 0.55
+    - _NightAmount: 0
+    - _NightExposure: 1.2
+    - _NightRotation: 0
+    - _NightSkyAmount: 0
+    - _NightSkyRotation: 0
+    - _OzoneStrength: 1
+    - _PlanetRadius: 6371000
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RayleighScaleHeight: 8000
+    - _RayleighStrength: 1
+    - _Resolution: 32
+    - _ResolutionLimit: 16
+    - _Resolution_Limit: 64
+    - _Rotation: 0
+    - _SNAPMODE: 2
+    - _SnapsPerUnit: 64
+    - _Snaps_Per_Unit: 48
+    - _SrcBlend: 5
+    - _StarDensity: 1
+    - _StarIntensity: 1.5
+    - _StarThreshold: 0.992
+    - _Star_Density: 5
+    - _Star_Power: 100
+    - _StarsVisibility: 0
+    - _SunAngularDiameter: 0.53
+    - _SunGlowFalloff: 32
+    - _SunGlowStrength: 0.35
+    - _SunHorizonTintStrength: 0.65
+    - _SunIntensity: 1
+    - _SunMieAngularDiameter: 10
+    - _SunMieSize: 3
+    - _SunMieStrength: 0.08
+    - _SunSize: 0.55
+    - _SunTintStrength: 0.18
+    - _Surface: 1
+    - _Thickness: 0.1
+    - _TintStrength: 0.89
+    - _Turbidity: 3
+    - _USE_ARTISTIC_TINT: 1
+    - _USE_CLOUDS: 1
+    - _USE_POINT_FILTER: 1
+    - _ZTest: 4
+    - _ZWrite: 0
+    - _ZWriteControl: 0
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _CloudColor: {r: 0, g: 0, b: 0, a: 1}
+    - _CloudDensityThresholds: {r: 0.02, g: 0.3, b: 0, a: 0}
+    - _CloudHeightThresholds: {r: 0.1, g: 0.5, b: 0, a: 0}
+    - _CloudSizes: {r: 4, g: 4, b: 0, a: 0}
+    - _CloudSpeed: {r: 0.002, g: 0.001, b: 0, a: 0}
+    - _CloudVelocity: {r: -0.01, g: -0.2, b: 0, a: 0}
+    - _Cloud_Color: {r: 0.12934269, g: 0.11258456, b: 0.20754719, a: 1}
+    - _Cloud_Height_Thresholds: {r: 0.1, g: 0.5, b: 0, a: 0}
+    - _Cloud_Sizes: {r: 5, g: 25, b: 0, a: 0}
+    - _Cloud_Velocity: {r: -0.005, g: -0.01, b: 0, a: 0}
+    - _Cloud_Visibility_Thresholds: {r: 0.02, g: 0.3, b: 0, a: 0}
+    - _GroundColor: {r: 0.10943389, g: 0.015781345, b: 0, a: 1}
+    - _Ground_Color: {r: 0.13216446, g: 0.13843893, b: 0.16981131, a: 1}
+    - _HorizonColor: {r: 0.7, g: 0.7, b: 0.7, a: 1}
+    - _HorizonDayColor: {r: 0.75, g: 0.82, b: 0.95, a: 1}
+    - _HorizonNightColor: {r: 0.04, g: 0.07, b: 0.16, a: 1}
+    - _HorizonTintColor: {r: 0.15471691, g: 0.06859196, b: 0.035905987, a: 1}
+    - _MoonColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MoonDirection: {r: 0, g: -1, b: 0, a: 0}
+    - _SkyColor: {r: 0.04150939, g: 0, b: 0, a: 1}
+    - _SkyLowerColor: {r: 0.5, g: 0.5, b: 0.7, a: 1}
+    - _SkyTintColor: {r: 0.6603774, g: 0.079454534, b: 0, a: 1}
+    - _SkyUpperColor: {r: 0.2, g: 0.35, b: 0.8, a: 1}
+    - _Sky_Color: {r: 0.12682453, g: 0.10346209, b: 0.23584908, a: 1}
+    - _Star_Color: {r: 1, g: 1, b: 1, a: 1}
+    - _StarsColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SunColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SunDirection: {r: 0, g: 1, b: 0, a: 0}
+    - _SunTintColor: {r: 0.4415095, g: 0.1056609, b: 0.049149133, a: 1}
+    - _ZenithDayColor: {r: 0.15, g: 0.35, b: 0.85, a: 1}
+    - _ZenithNightColor: {r: 0.02, g: 0.04, b: 0.1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

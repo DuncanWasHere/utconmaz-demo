@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:interface="Utconmaz.Interface" editor-extension-mode="False">
+    <Style src="project://database/Assets/_UTCONMAZ/Interface/Styles/Common.uss?fileID=7433441132597879392&amp;guid=9286be737aa5e6f4b90955afd7ae8e30&amp;type=3#Common"/>
+    <Style src="project://database/Assets/_UTCONMAZ/Interface/Styles/Components/Hud.uss?fileID=7433441132597879392&amp;guid=eb774b6b35a34087a542ea7f470513bc&amp;type=3#Hud"/>
+    <ui:VisualElement name="hud-root" class="screen hud">
+        <ui:VisualElement class="layer hud-world-layer">
+            <interface:Crosshair name="hud-crosshair" mode="dot" spread="0" max-spread="24" line-length="7" line-thickness="1" dot-size="2"/>
+            <interface:InteractionPromptStack name="interaction-prompts"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="layer hud-overlay-layer">
+            <ui:VisualElement class="hud-top-center">
+                <interface:Compass name="hud-compass" heading="198.87" visible-range="90" tick-step="15" viewport-width="260"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="hud-bottom-left stack-2">
+                <interface:AttributeMeter name="health-meter" value="100" max-value="100" preview-value="100" class="health"/>
+                <interface:AttributeMeter name="stamina-meter" value="100" max-value="100" preview-value="100" class="stamina"/>
+                <interface:StatusEffectTray name="status-effects"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="hud-bottom-right">
+                <interface:EquipmentPanel name="weapon-readout" weapon-name="10MM PISTOL" ammo-label="10MM" ammo-current="12" ammo-reserve="48" show-ammo="true"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

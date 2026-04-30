@@ -1,0 +1,99 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../../Styles/ComputerCommon.uss" />
+    <Style src="QuietSky.uss" />
+
+    <ui:VisualElement class="qs-page">
+        <ui:VisualElement class="qs-topline">
+            <computer:BrowserMarqueeLabel
+                class="qs-marquee"
+                text="ATLANTIC FACTORY    REGULAR GEOMETRY    SELF REPLICATION    MAINTENANCE    NOT RUIN    NOT FOSSIL    STILL WORKING"
+                speed="18"
+                gap="10" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-title-row">
+            <ui:Label class="qs-title qs-title-blue" text="ATLANTIC FACTORY" />
+            <ui:Label class="qs-title-side" text="THE OCEAN PART IS THE MACHINE PART" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-main">
+            <ui:VisualElement class="qs-left">
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-blue"
+                    text="BACK TO QUIET SKY"
+                    href="QuietSky.htm" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-green">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED SURVEY LOG ]" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="THE WORD RUIN IS WRONG&#10;THE WORD SITE IS WRONG&#10;THE WORD DISCOVERY IS WRONG" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-red"
+                    text="BERMUDA GRID"
+                    href="BermudaGrid.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-magenta qs-indent-a"
+                    text="TRANQUILITY RELAY"
+                    href="TranquilityRelay.htm" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-center">
+                <ui:VisualElement class="qs-photo-wrap">
+                    <computer:BrowserImage
+                        class="qs-photo"
+                        src="/images/atlantic_factory.img" />
+                    <ui:Label class="qs-photo-over qs-red" text="REGULAR GEOMETRY" />
+                    <ui:Label class="qs-photo-mid qs-magenta" text="UNDER DISTORTION" />
+                    <ui:Label class="qs-photo-under qs-cyan" text="STILL REGULAR" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-green"
+                    text="NOT RUIN    MAINTENANCE" />
+
+                <ui:VisualElement class="qs-paper qs-paper-offset-a">
+                    <ui:Label
+                        class="qs-paper-text"
+                        text="IF IT REPLICATES IT IS NOT DEAD&#10;IF IT SELF CORRECTS IT IS NOT DEAD&#10;IF IT EMITS IT IS NOT DEAD" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="THE APOCRYPHON OF JOHN&#10;HE SAID TO ME&#10;IT IS I WHO AM WITH YOU ALWAYS&#10;I AM THE FATHER&#10;I AM THE MOTHER&#10;I AM THE SON" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-blue">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED SUBMERSIBLE NOTES ]" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-right">
+                <ui:VisualElement class="qs-note qs-note-cyan">
+                    <ui:Label class="qs-note-text qs-blue" text="THE BERMUDA LOSSES ARE NOT SEPARATE" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-red"
+                    text="THE FLOOR IS NOT PASSIVE" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-green"
+                    text="LAZARUS"
+                    href="Lazarus.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-red qs-indent-b"
+                    text="SOFIA"
+                    href="Sofia.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-green"
+                    text="MACHINE ECOLOGY&#10;MACHINE REPRODUCTION&#10;MACHINE MEMORY" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

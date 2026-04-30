@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &9040279754932978930
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1711432754383651436, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_Name
+      value: PromptMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 8300645692397743524, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: sourceAsset
+      value: 
+      objectReference: {fileID: 9197481963319205126, guid: 4e5e00a2942ccf34aad28ad164261c59, type: 3}
+    - target: {fileID: 8300645692397743524, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_PanelSettings
+      value: 
+      objectReference: {fileID: 11400000, guid: 6044ba6210cb5544b880c2cbd54e3bb8, type: 2}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8471125466946707992, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 7589490562862287419, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1711432754383651436, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9201556566238316642}
+  m_SourcePrefab: {fileID: 100100000, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+--- !u!1 &7689260364456658590 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1711432754383651436, guid: aa27e9d299ba1c44ca67dcc2290ea783, type: 3}
+  m_PrefabInstance: {fileID: 9040279754932978930}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9201556566238316642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7689260364456658590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a58e74ea4c8c4964fa4231d95fb32e04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Utconmaz.Interface::Utconmaz.Interface.PromptMenuController
+  promptGap: 18
+  screenPadding: 24
+  promptColor: {r: 0.85, g: 0.92, b: 1, a: 0.92}
+  textColor: {r: 0.95, g: 0.98, b: 1, a: 1}
+  panelColor: {r: 0.04, g: 0.07, b: 0.12, a: 0.84}

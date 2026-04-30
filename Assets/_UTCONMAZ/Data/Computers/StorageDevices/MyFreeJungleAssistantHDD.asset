@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce91d5444e1c4da6b1861799e46a7163, type: 3}
+  m_Name: MyFreeJungleAssistantHDD
+  m_EditorClassIdentifier: Utconmaz.Computers::Utconmaz.Computers.StorageMedium
+  label: Medium
+  kind: 0
+  removable: 0
+  capacity: 1048576
+  directories:
+  - path: /www
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: -1
+      group: 5
+      other: 5
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /www/images
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: -1
+      group: 5
+      other: 5
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /www/media
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: -1
+      group: 5
+      other: 5
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  files:
+  - path: /www/index.html
+    file: {fileID: 11400000, guid: a06e51021b986dc4d95313c7ffe086a7, type: 2}
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: -1
+      group: -1
+      other: -1
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/httpd
+    file: {fileID: 11400000, guid: b8a70831b84b100439c19ea96e68d72e, type: 2}
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: 1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /www/images/gorilla_hero.img
+    file: {fileID: 11400000, guid: 11dfb32af06612649821f6affc009cce, type: 2}
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: 0
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /www/images/gorilla_shot_1.img
+    file: {fileID: 11400000, guid: 9e42faea4b5e4684bb3e7512ec1490ab, type: 2}
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: 0
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /www/images/gorilla_shot_2.img
+    file: {fileID: 11400000, guid: 5328059b2da72434bb3d08bd5ecc4ef7, type: 2}
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: 0
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /www/media/ape_scream.snd
+    file: {fileID: 11400000, guid: 93e3697e0aa2b264fb9d986e9ca3d56d, type: 2}
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: 0
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /www/downloads/Gorilla Desktop Jungle Assistant.exe
+    file: {fileID: 11400000, guid: 47e04c70fc24ca54ea80d5f0a938c04c, type: 2}
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: 0
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/dhcpclient
+    file: {fileID: 11400000, guid: 20b62718f90cd5244bb53770de53562d, type: 2}
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: 0
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 

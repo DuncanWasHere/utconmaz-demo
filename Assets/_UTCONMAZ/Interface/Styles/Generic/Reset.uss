@@ -1,0 +1,154 @@
+/* ==========================================================================
+   Generic / Reset
+   --------------------------------------------------------------------------
+   Broad default styling for all runtime UI Toolkit documents.
+   This file should not contain menu-specific layout or component styling.
+   ========================================================================== */
+
+* {
+    -unity-font-definition: var(--ui-font);
+    color: var(--ui-text);
+    white-space: normal;
+}
+
+VisualElement {
+    background-color: transparent;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+Label {
+    -unity-font-definition: var(--ui-font);
+    color: var(--ui-text);
+    font-size: var(--text-md);
+    -unity-text-align: upper-left;
+    white-space: normal;
+}
+
+Button {
+    -unity-font-definition: var(--ui-font);
+    color: var(--ui-text);
+    font-size: var(--text-md);
+    -unity-text-align: middle-center;
+    background-color: transparent;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+Button:hover {
+    color: var(--ui-text-strong);
+}
+
+Button:active {
+    color: var(--ui-active);
+}
+
+Button:disabled {
+    color: var(--ui-text-disabled);
+}
+
+TextField,
+IntegerField,
+FloatField,
+DoubleField,
+LongField,
+Toggle,
+Slider,
+SliderInt,
+DropdownField,
+EnumField {
+    -unity-font-definition: var(--ui-font);
+    color: var(--ui-text);
+    font-size: var(--text-md);
+    margin: 0;
+}
+
+TextField > .unity-text-field__input,
+IntegerField > .unity-base-field__input,
+FloatField > .unity-base-field__input,
+DoubleField > .unity-base-field__input,
+LongField > .unity-base-field__input,
+DropdownField > .unity-base-popup-field__input,
+EnumField > .unity-base-popup-field__input {
+    -unity-font-definition: var(--ui-font);
+    color: var(--ui-text);
+    font-size: var(--text-md);
+    background-color: transparent;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+TextField:disabled,
+TextField:disabled > .unity-text-field__input {
+    color: var(--ui-text-disabled);
+}
+
+TextField > Label,
+IntegerField > Label,
+FloatField > Label,
+DoubleField > Label,
+LongField > Label,
+Toggle > Label,
+Slider > Label,
+SliderInt > Label,
+DropdownField > Label,
+EnumField > Label {
+    color: var(--ui-text-muted);
+    font-size: var(--text-sm);
+}
+
+Toggle > .unity-toggle__input {
+    background-color: transparent;
+    border-width: 0;
+    margin: 0 var(--space-2) 0 0;
+    padding: 0;
+}
+
+Slider > .unity-base-slider__input,
+SliderInt > .unity-base-slider__input {
+    margin: 0;
+}
+
+ScrollView,
+ListView {
+    background-color: transparent;
+    border-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+ScrollView > .unity-scroll-view__content-viewport,
+ScrollView > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container {
+    background-color: transparent;
+}
+
+Scroller,
+Scroller > .unity-scroller__slider {
+    background-color: transparent;
+}
+
+Scroller > .unity-scroller__low-button,
+Scroller > .unity-scroller__high-button {
+    background-color: transparent;
+    border-width: 0;
+}
+
+ListView .unity-list-view__item {
+    background-color: transparent;
+    color: var(--ui-text);
+}
+
+ListView .unity-list-view__item:hover {
+    background-color: var(--ui-highlight);
+}
+
+Image {
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+TemplateContainer {
+    background-color: transparent;
+}

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 147e509c864c9834d9df8e12947c404c, type: 3}
+  m_Name: 10mmPistol
+  m_EditorClassIdentifier: Assembly-CSharp::Items.WeaponItem
+  id: 
+  displayName:
+    m_TableReference:
+      m_TableCollectionName: GUID:23945bcdc52d47f42b45196dbfbcebbb
+    m_TableEntryReference:
+      m_KeyId: 34749329024765952
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  description:
+    m_TableReference:
+      m_TableCollectionName: GUID:23945bcdc52d47f42b45196dbfbcebbb
+    m_TableEntryReference:
+      m_KeyId: 34749552644083712
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  questItem: 0
+  customTags: []
+  icon: {fileID: 21300000, guid: bfe16a56b275b4141bf519a5950075a3, type: 3}
+  model: {fileID: 1564527050210624488, guid: 502429a40da616e4e9df205442c66f0f, type: 3}
+  inventoryWidth: 2
+  inventoryHeight: 2
+  weight: 1
+  value: 5
+  attackSound: {fileID: 8300000, guid: b393ec7d6f013e14b8127851dbc126af, type: 3}
+  muzzleFlashPrefab: {fileID: 1743301284569550, guid: d44351565dc832749912eb775903e89f, type: 3}
+  weaponType: 10
+  damage: 5
+  attackSpeed: 3
+  range: 500
+  radius: 0
+  recoil: 3
+  capacity: 1
+  ammoList: {fileID: 11400000, guid: a700403d4a3132f488f3bd1e2ed49c69, type: 2}
+  durability: 100
+  references:
+    version: 2
+    RefIds: []

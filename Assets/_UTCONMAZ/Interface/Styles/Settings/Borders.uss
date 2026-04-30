@@ -1,0 +1,10 @@
+:root {
+    --border-width: 1px;
+    --border-width-strong: 2px;
+
+    --radius-none: 0;
+    --radius-sm: 0;
+    --radius-md: 0;
+    --radius-lg: 0;
+    --radius-xl: 0;
+}

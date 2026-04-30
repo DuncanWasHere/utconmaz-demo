@@ -1,0 +1,172 @@
+.snail-root {
+    flex-grow: 1;
+    min-height: 0;
+    min-width: 0;
+    flex-direction: column;
+    padding: 4px;
+    background-color: rgb(0, 0, 0);
+    -unity-font-definition: var(--font-monospace);
+}
+
+.snail-output-scroll {
+    flex-grow: 1;
+    min-height: 0;
+    background-color: transparent;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.snail-output-scroll .unity-scroller {
+    display: none;
+}
+
+.snail-output-scroll .unity-scroll-view__content-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.snail-output {
+    flex-shrink: 0;
+    white-space: normal;
+    -unity-text-align: upper-left;
+    color: rgb(192, 192, 192);
+    font-size: 13px;
+    -unity-font-style: normal;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    background-color: transparent;
+    -unity-font-definition: var(--font-monospace);
+}
+
+.snail-input-row {
+    flex-direction: row;
+    align-items: flex-start;
+    flex-shrink: 0;
+    min-height: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+}
+
+.snail-prompt {
+    flex-shrink: 0;
+    color: rgb(192, 192, 192);
+    font-size: 13px;
+    -unity-font-style: normal;
+    -unity-text-align: upper-left;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    background-color: transparent;
+    -unity-font-definition: var(--font-monospace);
+}
+
+.snail-input {
+    flex-grow: 1;
+    min-width: 0;
+    color: rgb(192, 192, 192);
+    background-color: transparent;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    font-size: 13px;
+    -unity-font-style: normal;
+    -unity-text-align: upper-left;
+    -unity-font-definition: var(--font-monospace);
+}
+
+.snail-input .unity-text-input {
+    color: rgb(192, 192, 192);
+    background-color: transparent;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    font-size: 13px;
+    -unity-font-style: normal;
+    -unity-text-align: upper-left;
+    -unity-font-definition: var(--font-monospace);
+}
+
+.snail-input:focus,
+.snail-input .unity-text-input:focus {
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-color: transparent;
+}
+
+.snail-input .unity-base-text-field__input {
+    background-color: transparent;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    color: rgb(192, 192, 192);
+    --unity-cursor-color: rgb(192, 192, 192);
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    font-size: 13px;
+    -unity-font-style: normal;
+    -unity-text-align: upper-left;
+    -unity-font-definition: var(--font-monospace);
+}
+
+#snail-input, #unity-text-input :hover {
+    background-color: transparent;
+}
+
+TextElement .unity-text-element .unity-text-element__selectable .unity-text-element--inner-input-field-component {
+    -unity-font-definition: var(--font-monospace);
+}
+
+TextElement {
+    -unity-font-definition: var(--font-monospace);
+}

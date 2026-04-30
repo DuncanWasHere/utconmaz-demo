@@ -1,0 +1,117 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/ComputerCommon.uss" />
+    <Style src="../Styles/LoginMenu.uss" />
+
+    <ui:VisualElement name="login-screen" class="screen">
+        <ui:VisualElement name="login-background" class="background">
+            <ui:VisualElement name="login-wallpaper" class="wallpaper" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="window-root login-root">
+            <ui:VisualElement class="window login-window">
+                <ui:VisualElement name="login-title-bar" class="title-bar">
+                    <ui:VisualElement class="title-bar-left">
+                        <ui:Label name="login-system-name" class="title-bar-text" text="ADA OS" />
+                        <ui:Label name="login-system-version" class="title-bar-text text-muted" text="v6.1.3a" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement name="login-window-content" class="window-content">
+                    <ui:VisualElement name="login-form-panel" class="login-form-panel window-panel">
+                        <ui:VisualElement name="login-stage-account-select" class="login-stage login-stage-active">
+                            <ui:VisualElement name="login-account-select-content" class="login-stage-content">
+                                <ui:VisualElement name="login-welcome-block" class="login-welcome-block">
+                                    <ui:VisualElement name="login-welcome-copy" class="login-welcome-copy">
+                                        <ui:Label name="login-welcome-title" class="hero-title" text="welcome!" />
+                                        <ui:Label name="login-welcome-subtitle" class="hero-subtitle" text="Login to begin your session." />
+                                    </ui:VisualElement>
+                                    <ui:VisualElement name="login-welcome-logo" class="login-welcome-logo" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement name="login-account-list-panel" class="login-account-list-panel surface-0 bevel-inset">
+                                    <ui:ListView name="login-account-list" class="login-account-list" />
+
+                                    <ui:VisualElement name="login-account-item-template" class="login-account-item-template">
+                                        <ui:VisualElement name="login-account-item-root" class="login-account-item row row-odd">
+                                            <ui:VisualElement name="login-account-item-icon" class="login-account-item-icon surface-1 bevel-inset" />
+                                            <ui:VisualElement name="login-account-item-text-column" class="login-account-item-text-column">
+                                                <ui:Label name="login-account-item-name" class="text-muted" text="Account Name" />
+                                            </ui:VisualElement>
+                                            <ui:Button name="login-account-item-open" class="login-account-item-open" text="→" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+
+                                <ui:VisualElement name="login-account-select-footer" class="login-account-select-footer">
+                                    <ui:Button name="login-open-create-account" class="login-create-button" text="" />
+                                    <ui:Button name="login-shutdown" class="login-shutdown-button" text="" />
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement name="login-stage-password" class="login-stage login-password-stage">
+                            <ui:VisualElement name="login-password-stage-shell" class="login-stage-shell">
+                                <ui:VisualElement name="login-password-stage-nav" class="login-stage-nav">
+                                    <ui:Button name="login-password-back" class="login-stage-back-button" text="← BACK" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement name="login-password-stage-body" class="login-stage-body">
+                                    <ui:VisualElement name="login-user-hero" class="login-user-hero">
+                                        <ui:VisualElement name="login-active-user-icon" class="login-user-portrait surface-1 bevel-inset" />
+                                        <ui:Label name="login-active-user-name" class="login-user-name text-strong" text="USER" />
+                                    </ui:VisualElement>
+
+                                    <ui:VisualElement name="login-password-form-column" class="login-form-column">
+                                        <ui:VisualElement name="login-field-block-password" class="login-field-block">
+                                            <ui:Label name="login-password-label" class="login-field-label text-muted" text="PASSWORD" />
+                                            <ui:TextField name="login-password" class="login-input" />
+                                        </ui:VisualElement>
+
+                                        <ui:VisualElement name="login-password-button-row" class="login-form-actions">
+                                            <ui:Button name="login-submit" class="login-button" text="LOGIN" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement name="login-stage-create-account" class="login-stage login-create-stage">
+                            <ui:VisualElement name="login-create-stage-shell" class="login-stage-shell">
+                                <ui:VisualElement name="login-create-stage-nav" class="login-stage-nav">
+                                    <ui:Button name="login-create-account-back" class="login-stage-back-button" text="← BACK" />
+                                </ui:VisualElement>
+
+                                <ui:VisualElement name="login-create-stage-body" class="login-stage-body">
+                                    <ui:VisualElement name="login-create-stage-title-block" class="login-stage-title-block">
+                                        <ui:Label name="login-stage-create-account-title" class="login-stage-title text-strong" text="create account" />
+                                    </ui:VisualElement>
+
+                                    <ui:VisualElement name="login-create-form-column" class="login-form-column">
+                                        <ui:VisualElement name="login-field-block-new-username" class="login-field-block">
+                                            <ui:Label name="login-new-username-label" class="login-field-label text-muted" text="USER" />
+                                            <ui:TextField name="login-new-username" class="login-input" />
+                                        </ui:VisualElement>
+
+                                        <ui:VisualElement name="login-field-block-new-password" class="login-field-block">
+                                            <ui:Label name="login-new-password-label" class="login-field-label text-muted" text="PASSWORD" />
+                                            <ui:TextField name="login-new-password" class="login-input" />
+                                        </ui:VisualElement>
+
+                                        <ui:VisualElement name="login-field-block-confirm-password" class="login-field-block">
+                                            <ui:Label name="login-confirm-password-label" class="login-field-label text-muted" text="CONFIRM PASSWORD" />
+                                            <ui:TextField name="login-confirm-password" class="login-input" />
+                                        </ui:VisualElement>
+
+                                        <ui:VisualElement name="login-create-account-button-row" class="login-form-actions">
+                                            <ui:Button name="login-create-account-submit" class="login-button" text="CREATE" />
+                                        </ui:VisualElement>
+                                    </ui:VisualElement>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

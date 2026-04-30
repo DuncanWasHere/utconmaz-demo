@@ -1,0 +1,107 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../../Styles/ComputerCommon.uss" />
+    <Style src="QuietSky.uss" />
+
+    <ui:VisualElement class="qs-page">
+        <ui:VisualElement class="qs-topline">
+            <computer:BrowserMarqueeLabel
+                class="qs-marquee"
+                text="TRANQUILITY RELAY    WHY USE THAT WORD    WHO KNEW THE WORD    WHO VANISHED AFTERWARD    TRANSMISSION WINDOW"
+                speed="18"
+                gap="10" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-title-row">
+            <ui:Label class="qs-title" text="TRANQUILITY RELAY" />
+            <ui:Label class="qs-title-side" text="IT WAS NOT JUST A LANDING SITE" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-main">
+            <ui:VisualElement class="qs-left">
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-blue"
+                    text="BACK TO QUIET SKY"
+                    href="QuietSky.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-red"
+                    text="WHY USE RELAY IF NOTHING WAS BEING RELAYED" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-blue">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED MISSION LANGUAGE ]" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="THE IMPORTANT THING IS THE WORDING&#10;NOT THE NARRATIVE AROUND THE WORDING&#10;NOT THE RETROSPECTIVE EXPLANATION&#10;THE WORDING" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-green"
+                    text="ROSWELL TO SILICON"
+                    href="RoswellToSilicon.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-red qs-indent-a"
+                    text="SOFIA"
+                    href="Sofia.htm" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-center">
+                <ui:VisualElement class="qs-photo-wrap">
+                    <computer:BrowserImage
+                        class="qs-photo"
+                        src="/images/tranquility_relay.img" />
+                    <ui:Label class="qs-photo-over qs-red" text="THE WORD IS ON THE PAGE" />
+                    <ui:Label class="qs-photo-mid qs-magenta" text="THEY KEPT THE WORD AND CUT THE CONTEXT" />
+                    <ui:Label class="qs-photo-under qs-cyan" text="WHO AUTHORIZED THE TERM" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-blue"
+                    text="PUBLIC IMAGE IN FRONT&#10;SEALED COMMUNICATION PROBLEM BEHIND IT" />
+
+                <ui:VisualElement class="qs-paper qs-paper-offset-c">
+                    <ui:Label
+                        class="qs-paper-text"
+                        text="THE MOON PAGE IS THE SAFE PAGE&#10;THE RELAY PAGE IS THE UNSAFE PAGE" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="ISAIAH 24 20&#10;THE EARTH SHALL REEL TO AND FRO LIKE A DRUNKARD&#10;AND SHALL BE REMOVED LIKE A COTTAGE" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-magenta"
+                    text="COMPARE THE TRANSCRIPTS    COMPARE THE GAPS    COMPARE WHO STOPS APPEARING" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-red">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED TRANSCRIPT BLOCK ]" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-right">
+                <ui:VisualElement class="qs-note qs-note-yellow">
+                    <ui:Label class="qs-note-text qs-red" text="NO ORDINARY RELAY PRODUCES THIS MUCH SILENCE" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-green"
+                    text="THE SAME NAMES IN TECHNICAL FILES&#10;THE SAME NAMES IN MEMORIALS&#10;THE SAME NAMES MISSING LATER" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-blue"
+                    text="LAZARUS"
+                    href="Lazarus.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-magenta qs-indent-b"
+                    text="ATLANTIC FACTORY"
+                    href="AtlanticFactory.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-red"
+                    text="THE MOON WAS A DOOR" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

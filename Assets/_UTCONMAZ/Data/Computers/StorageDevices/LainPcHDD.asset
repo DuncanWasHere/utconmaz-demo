@@ -1,0 +1,209 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce91d5444e1c4da6b1861799e46a7163, type: 3}
+  m_Name: LainPcHDD
+  m_EditorClassIdentifier: Utconmaz.Computers::Utconmaz.Computers.StorageMedium
+  label: C
+  kind: 0
+  removable: 0
+  capacity: 1048576
+  directories:
+  - path: /bin
+    owner: {fileID: 0}
+    entryPermissions:
+      owner: -1
+      group: 5
+      other: 5
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  files:
+  - path: /bin/readme
+    file: {fileID: 11400000, guid: 63d8ec2c66d617449bfb6b2e0f110781, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/snail
+    file: {fileID: 11400000, guid: 0483ef4392f7f65468b37df97fd89b09, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/ping
+    file: {fileID: 11400000, guid: 69326c4ad2c9fed48abd2a2e04c1d49b, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/cowsay
+    file: {fileID: 11400000, guid: 86b3f4a9eb3b7624cac36d40796ea5a0, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/sl
+    file: {fileID: 11400000, guid: 42642de1c57c61849931f0448ec258eb, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/asciimation
+    file: {fileID: 11400000, guid: af0dc7c6879c5fd40b2c2cc2168315cb, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/matrix
+    file: {fileID: 11400000, guid: dd541aeee5edab54897797ceccbade93, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/serpent
+    file: {fileID: 11400000, guid: b1fab5db64f67f94b828ab63ee2a8d1e, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/snake
+    file: {fileID: 11400000, guid: 7a070c8153e1cfa43bcaf330fa9c3819, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/ponysay
+    file: {fileID: 11400000, guid: 01bb624826ca8864a8601a04c3392935, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/fortune
+    file: {fileID: 11400000, guid: 72745035bc005da44a5cec729f897c7d, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/soundplayer
+    file: {fileID: 11400000, guid: 6184a0c21e10f774cb8c9cecfd6676a3, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /adventure.dat
+    file: {fileID: 11400000, guid: 18dabc20c77545d409464bb740bfbd37, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/adventure
+    file: {fileID: 11400000, guid: 18dabc20c77545d409464bb740bfbd37, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/textedit
+    file: {fileID: 11400000, guid: 56af078b566db3c419882392c6bd427d, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/fileexplorer
+    file: {fileID: 11400000, guid: d425dd474ba2eb04db003d3a338a2aa4, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/gorilla
+    file: {fileID: 11400000, guid: 47e04c70fc24ca54ea80d5f0a938c04c, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 
+  - path: /bin/dhcpclient
+    file: {fileID: 11400000, guid: 20b62718f90cd5244bb53770de53562d, type: 2}
+    owner: {fileID: 11400000, guid: e58cf60cfc55708479e0a148c040a4e4, type: 2}
+    entryPermissions:
+      owner: -1
+      group: 4
+      other: 4
+      groupName: 
+    encrypted: 0
+    encryptionKey: 

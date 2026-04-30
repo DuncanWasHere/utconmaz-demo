@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_Name: Readme
+  m_Script: {fileID: 11500000, guid: 82a55afc3c1548d39a058b5e74d2fdc4, type: 3}
+  m_EditorClassIdentifier: Utconmaz.Computers::Utconmaz.Computers.TextFile
+  displayName: Readme
+  hidden: 0
+  size: 128
+  textContent: |
+    welcome to utconmaz
+    this is a test file

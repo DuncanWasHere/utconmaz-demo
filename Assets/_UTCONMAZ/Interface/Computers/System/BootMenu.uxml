@@ -1,0 +1,26 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/ComputerCommon.uss" />
+    <Style src="../Styles/BootMenu.uss" />
+
+    <ui:VisualElement name="boot-root" class="screen">
+        <ui:VisualElement name="boot-background" class="background">
+            <ui:VisualElement name="boot-bios-stage" class="boot-bios-stage">
+                <ui:Label name="boot-bios-text" class="boot-bios-text" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="boot-loading-stage" class="boot-loading-stage">
+                <ui:VisualElement name="boot-loading-shell" class="boot-loading-shell">
+                    <ui:VisualElement name="boot-loading-center" class="boot-loading-center">
+                        <ui:VisualElement name="boot-loading-logo" class="boot-loading-logo" />
+                        <ui:Label name="boot-loading-subtitle" class="boot-loading-subtitle text-muted" text="STARTING ADA OS" />
+                        <ui:VisualElement name="boot-progress-track" class="boot-progress-track">
+                            <ui:VisualElement name="boot-progress-viewport" class="boot-progress-viewport border">
+                                <ui:VisualElement name="boot-progress-stripe-scroller" class="boot-progress-stripe-scroller" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+
+    <Style src="../Styles/Common.uss"/>
+    <Style src="../Styles/LoadSaveGameMenu.uss"/>
+
+    <ui:VisualElement class="menu-overlay">
+        <ui:VisualElement name="loadMenuRoot" class="panel">
+            <ui:Label text="SAVE GAME" class="text-section-title"/>
+
+            <ui:ScrollView name="slotScrollView" class="slot-scroll-view">
+                <ui:VisualElement name="slotList" class="slot-list"/>
+            </ui:ScrollView>
+
+            <ui:VisualElement class="menu-buttons">
+                <ui:Button name="saveSelectedButton" text="SAVE" class="menu-button"/>
+                <ui:Button name="backButton" text="BACK" class="menu-button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+</ui:UXML>

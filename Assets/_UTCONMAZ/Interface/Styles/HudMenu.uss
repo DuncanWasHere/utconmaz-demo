@@ -1,0 +1,210 @@
+.hud-root {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    pointer-events: none;
+}
+
+.hud-overlay {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.hud-corner {
+    position: absolute;
+    bottom: 12px;
+    gap: 6px;
+}
+
+.hud-bottom-left {
+    left: 12px;
+    align-items: flex-start;
+}
+
+.hud-bottom-right {
+    right: 12px;
+    align-items: flex-end;
+}
+
+.hud-panel {
+    min-width: 180px;
+    max-width: 260px;
+    padding: 5px 7px 5px 7px;
+    background-color: rgba(0, 0, 0, 0.34);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: rgba(255, 255, 255, 0.10);
+    border-right-color: rgba(255, 255, 255, 0.10);
+    border-bottom-color: rgba(255, 255, 255, 0.10);
+    border-left-color: rgba(255, 255, 255, 0.10);
+}
+
+.hud-status-panel {
+    gap: 3px;
+}
+
+.hud-label {
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 9px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-left;
+}
+
+.hud-status-label {
+    margin-bottom: 1px;
+}
+
+.hud-bar-container {
+    height: 16px;
+    min-width: 180px;
+    position: relative;
+    justify-content: center;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+}
+
+.hud-health-bar-container {
+    background-color: rgba(24, 0, 0, 0.82);
+    border-top-color: rgba(255, 120, 120, 0.18);
+    border-right-color: rgba(255, 120, 120, 0.18);
+    border-bottom-color: rgba(255, 120, 120, 0.18);
+    border-left-color: rgba(255, 120, 120, 0.18);
+}
+
+.hud-stamina-bar-container {
+    background-color: rgba(0, 16, 0, 0.82);
+    border-top-color: rgba(140, 255, 140, 0.18);
+    border-right-color: rgba(140, 255, 140, 0.18);
+    border-bottom-color: rgba(140, 255, 140, 0.18);
+    border-left-color: rgba(140, 255, 140, 0.18);
+}
+
+.hud-bar-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+}
+
+.hud-health-bar-fill {
+    width: 100%;
+    background-color: rgba(185, 36, 36, 0.76);
+}
+
+.hud-stamina-bar-fill {
+    width: 100%;
+    background-color: rgba(78, 185, 78, 0.76);
+}
+
+.hud-bar-text {
+    position: relative;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 10px;
+    -unity-text-align: middle-center;
+    unity-font-style: bold;
+}
+
+.hud-weapon-panel {
+    gap: 3px;
+    min-width: 210px;
+}
+
+.hud-weapon-top-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hud-weapon-type {
+    color: rgba(255, 255, 255, 0.46);
+    font-size: 8px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-right;
+}
+
+.hud-weapon-main-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.hud-weapon-name {
+    flex-grow: 1;
+    color: rgba(255, 255, 255, 0.96);
+    font-size: 12px;
+    -unity-text-align: lower-left;
+    unity-font-style: bold;
+}
+
+.hud-ammo-block {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.hud-ammo-current {
+    color: rgba(255, 255, 255, 0.96);
+    font-size: 18px;
+    unity-font-style: bold;
+    -unity-text-align: lower-right;
+}
+
+.hud-ammo-separator {
+    margin-left: 2px;
+    margin-right: 2px;
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 12px;
+}
+
+.hud-ammo-reserve {
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 10px;
+    margin-bottom: 1px;
+}
+
+.hud-crosshair-container {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin-left: -7px;
+    margin-top: -7px;
+    width: 14px;
+    height: 14px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hud-crosshair {
+    width: 14px;
+    height: 14px;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+}
+
+.hud-crosshair-line {
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.82);
+}
+
+.hud-crosshair-line-horizontal {
+    width: 10px;
+    height: 1px;
+}
+
+.hud-crosshair-line-vertical {
+    width: 1px;
+    height: 10px;
+}
+
+.hud-crosshair-dot {
+    width: 2px;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.92);
+}

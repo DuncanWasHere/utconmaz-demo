@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94b0499862e04901afa1d3032792eca3, type: 3}
+  m_Name: ImpactSurfaceDatabase
+  m_EditorClassIdentifier: Utconmaz.Core::Utconmaz.Core.ImpactSurfaceDatabase
+  fallbackSurface: {fileID: 11400000, guid: d6ba2af486fe3c342834223237e00040, type: 2}
+  surfaces:
+  - {fileID: 11400000, guid: 276429d786b29c749978208a86fb6859, type: 2}
+  - {fileID: 11400000, guid: da2536b9132860741a9c1cc7a933c069, type: 2}
+  - {fileID: 11400000, guid: 892bdbc6a54f13e4da66f9d47ace8e49, type: 2}
+  - {fileID: 11400000, guid: a123d9b1c60ffb749947031e764d89d5, type: 2}
+  - {fileID: 11400000, guid: d6ba2af486fe3c342834223237e00040, type: 2}
+  - {fileID: 11400000, guid: fe6ab31d3b99ba24da434cec60102ac1, type: 2}

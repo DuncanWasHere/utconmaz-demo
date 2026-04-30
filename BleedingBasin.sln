@@ -1,0 +1,89 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DialogueSystem", "DialogueSystem.csproj", "{a08ed524-aa0a-d008-5a70-c15ac1f4dfaa}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Items", "Utconmaz.Items.csproj", "{57e54997-988a-101f-fda3-d2aca13c17e7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Computers", "Utconmaz.Computers.csproj", "{ae5be599-a33a-0a39-646a-9a928c8d329c}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Characters", "Utconmaz.Characters.csproj", "{322191c8-1b56-e385-d6e7-096fd27333b9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DialogueSystemEditor", "DialogueSystemEditor.csproj", "{7dbce9e3-34da-507b-0e19-6eb4a5be3371}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Interface", "Utconmaz.Interface.csproj", "{b7e0d5c3-2825-d1ca-b81c-6e0ed2045847}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PixelCrushers", "PixelCrushers.csproj", "{2f4b6904-7cf7-f2c1-122d-ebbfb1505c77}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PixelCrushersEditor", "PixelCrushersEditor.csproj", "{28d672bf-8a50-45ef-6f60-b1c030fab0dd}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{e14e59e5-edd1-d84f-6047-173367fff5c0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Renderer", "Utconmaz.Renderer.csproj", "{064f1e20-d3f5-cb31-dc0d-a5a523df0f44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Core", "Utconmaz.Core.csproj", "{4178d526-96e2-d26d-3729-c3a7992d36b9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{14e09865-141b-bb34-f5a4-dbffca59595f}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Lighting", "Utconmaz.Lighting.csproj", "{9e14c022-2b0d-ab12-fcd1-239131b87b82}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Dialogue", "Utconmaz.Dialogue.csproj", "{06acecbf-9b0e-dc3e-a347-5b1ba755eb1f}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.World", "Utconmaz.World.csproj", "{5793d07e-3831-334a-bb3b-36492d17212e}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PixelCrushersWrappersEditor", "PixelCrushersWrappersEditor.csproj", "{c96d3fd8-122f-1eeb-29fc-9130ae12af14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Settings", "Utconmaz.Settings.csproj", "{d7c49786-0390-9fa3-bc67-c05dd375a02e}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Utconmaz.Player", "Utconmaz.Player.csproj", "{d2535bd5-30b6-12a6-ee0f-c76d0a871c2d}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Voice", "Voice.csproj", "{93d48221-0671-a8de-4653-982460b8fe00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{a08ed524-aa0a-d008-5a70-c15ac1f4dfaa}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{a08ed524-aa0a-d008-5a70-c15ac1f4dfaa}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57e54997-988a-101f-fda3-d2aca13c17e7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57e54997-988a-101f-fda3-d2aca13c17e7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ae5be599-a33a-0a39-646a-9a928c8d329c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ae5be599-a33a-0a39-646a-9a928c8d329c}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{322191c8-1b56-e385-d6e7-096fd27333b9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{322191c8-1b56-e385-d6e7-096fd27333b9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7dbce9e3-34da-507b-0e19-6eb4a5be3371}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7dbce9e3-34da-507b-0e19-6eb4a5be3371}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{b7e0d5c3-2825-d1ca-b81c-6e0ed2045847}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b7e0d5c3-2825-d1ca-b81c-6e0ed2045847}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2f4b6904-7cf7-f2c1-122d-ebbfb1505c77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2f4b6904-7cf7-f2c1-122d-ebbfb1505c77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28d672bf-8a50-45ef-6f60-b1c030fab0dd}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28d672bf-8a50-45ef-6f60-b1c030fab0dd}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e14e59e5-edd1-d84f-6047-173367fff5c0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e14e59e5-edd1-d84f-6047-173367fff5c0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{064f1e20-d3f5-cb31-dc0d-a5a523df0f44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{064f1e20-d3f5-cb31-dc0d-a5a523df0f44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4178d526-96e2-d26d-3729-c3a7992d36b9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4178d526-96e2-d26d-3729-c3a7992d36b9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14e09865-141b-bb34-f5a4-dbffca59595f}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14e09865-141b-bb34-f5a4-dbffca59595f}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9e14c022-2b0d-ab12-fcd1-239131b87b82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9e14c022-2b0d-ab12-fcd1-239131b87b82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06acecbf-9b0e-dc3e-a347-5b1ba755eb1f}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06acecbf-9b0e-dc3e-a347-5b1ba755eb1f}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5793d07e-3831-334a-bb3b-36492d17212e}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5793d07e-3831-334a-bb3b-36492d17212e}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{c96d3fd8-122f-1eeb-29fc-9130ae12af14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{c96d3fd8-122f-1eeb-29fc-9130ae12af14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d7c49786-0390-9fa3-bc67-c05dd375a02e}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d7c49786-0390-9fa3-bc67-c05dd375a02e}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d2535bd5-30b6-12a6-ee0f-c76d0a871c2d}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d2535bd5-30b6-12a6-ee0f-c76d0a871c2d}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93d48221-0671-a8de-4653-982460b8fe00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93d48221-0671-a8de-4653-982460b8fe00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

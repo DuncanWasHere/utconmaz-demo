@@ -1,0 +1,59 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/ComputerCommon.uss" />
+    <Style src="../Styles/DesktopMenu.uss" />
+
+    <ui:VisualElement name="desktop-screen" class="screen">
+        <ui:VisualElement name="desktop-background" class="background">
+            <ui:VisualElement name="desktop-wallpaper" class="wallpaper" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="desktop-icons" class="desktop-icons" />
+        <ui:VisualElement name="desktop-window-layer" class="desktop-window-layer" />
+
+        <ui:VisualElement name="desktop-context-menu-layer" class="desktop-context-menu-layer">
+            <ui:VisualElement name="desktop-context-menu-shell" class="desktop-context-menu-shell">
+                <ui:VisualElement name="desktop-context-menu-items" class="desktop-context-menu window-panel bevel-raised desktop-context-menu-items" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="desktop-start-menu-layer" class="desktop-start-menu-layer">
+            <ui:VisualElement name="desktop-start-menu" class="desktop-start-menu window-panel bevel-raised">
+                <ui:VisualElement name="desktop-start-menu-header" class="desktop-start-menu-header border-bottom">
+                    <ui:Label name="desktop-start-menu-username" class="desktop-start-menu-username text-sm text-strong" text="USER" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="desktop-start-menu-items" class="desktop-start-menu-items">
+                    <ui:Button name="desktop-start-menu-log-out" class="desktop-start-menu-button" text="LOG OUT" />
+                    <ui:Button name="desktop-start-menu-power-off" class="desktop-start-menu-button" text="POWER OFF" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="desktop-notification-center-layer" class="desktop-notification-center-layer">
+            <ui:VisualElement name="desktop-notification-center" class="desktop-notification-center window-panel bevel-raised">
+                <ui:VisualElement name="desktop-notification-center-header" class="desktop-notification-center-header border-bottom">
+                    <ui:Label name="desktop-notification-center-title" class="desktop-notification-center-title text-sm text-strong" text="NOTIFICATIONS" />
+                </ui:VisualElement>
+
+                <ui:ScrollView name="desktop-notification-center-scroll" class="desktop-notification-center-scroll">
+                    <ui:VisualElement name="desktop-notification-center-items" class="desktop-notification-center-items" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="desktop-taskbar" class="desktop-taskbar window-panel border-top">
+            <ui:Button name="desktop-start-button" class="desktop-start-button" text="START" />
+            <ui:VisualElement name="desktop-taskbar-start-divider" class="desktop-taskbar-start-divider" />
+            <ui:VisualElement name="desktop-taskbar-apps" class="desktop-taskbar-apps" />
+            <ui:VisualElement name="desktop-taskbar-control-panel" class="desktop-taskbar-control-panel surface-0 bevel-inset">
+                <ui:VisualElement name="desktop-taskbar-tray-icons" class="desktop-taskbar-tray-icons">
+                    <ui:VisualElement name="desktop-network-status" class="desktop-tray-icon desktop-network-status" />
+                    <ui:Button name="desktop-notification-center-button" class="desktop-tray-button desktop-notification-center-button" text="" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="desktop-taskbar-clock-divider" class="desktop-taskbar-clock-divider" />
+                <ui:Label name="desktop-taskbar-clock" class="desktop-taskbar-clock text-sm" text="12:00 AM" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,37 @@
+.status-effect-tray {
+    flex-direction: row;
+    display: none;
+}
+
+.status-effect {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    margin-right: 3px;
+    padding: 2px;
+    background-color: var(--hud-bezel-bg);
+    border-top-width: 1px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 1px;
+    border-top-color: var(--hud-bezel-border-light);
+    border-right-color: var(--hud-bezel-border-dark);
+    border-bottom-color: var(--hud-bezel-border-dark);
+    border-left-color: var(--hud-bezel-border-light);
+}
+
+.status-effect__icon {
+    width: 100%;
+    height: 100%;
+    background-color: var(--hud-lens-bg);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.status-effect__timer {
+    --radial-overlay-color: var(--hud-timer-mask);
+    position: absolute;
+    left: 2px;
+    top: 2px;
+    right: 2px;
+    bottom: 2px;
+}

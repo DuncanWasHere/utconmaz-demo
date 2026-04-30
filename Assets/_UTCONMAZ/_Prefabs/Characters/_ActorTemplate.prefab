@@ -1,0 +1,430 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4344391931531977704
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 753902094259736697}
+  - component: {fileID: 2395017208801161583}
+  - component: {fileID: 5880461354063837291}
+  - component: {fileID: 1449109544204319345}
+  - component: {fileID: 9030355898057058757}
+  - component: {fileID: 6399440921943348582}
+  - component: {fileID: 262227332482016081}
+  - component: {fileID: 2589064000574097494}
+  - component: {fileID: 5924396277770028585}
+  - component: {fileID: 6449025379981755841}
+  - component: {fileID: 4055030806503255274}
+  m_Layer: 7
+  m_Name: _ActorTemplate
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &753902094259736697
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5263684179112191903}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!143 &2395017208801161583
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 1.8
+  m_Radius: 0.28
+  m_SlopeLimit: 45
+  m_StepOffset: 0.25
+  m_SkinWidth: 0.02
+  m_MinMoveDistance: 0
+  m_Center: {x: 0, y: 0.93, z: 0}
+--- !u!95 &5880461354063837291
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 6ff98783d10689e4199627949324d20f, type: 3}
+  m_Controller: {fileID: 9100000, guid: 40db3173a05ae3242b1c182a09b0a183, type: 2}
+  m_CullingMode: 1
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1449109544204319345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3604846b49940c9acc363365fedff08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Utconmaz.Core::Utconmaz.Core.PersistentSceneObject
+  guid: dad4bb17814f41b28f8ba52bf4409baf
+  stringId: 
+--- !u!114 &9030355898057058757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2f62260f33c48c5af11ea8d24fb3451, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Utconmaz.Core::Utconmaz.Core.Health
+  currentHealth: 100
+  maxHealth: 100
+--- !u!114 &6399440921943348582
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc0e964cd636d174581df25a2243db06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Items.InventoryComponent
+  inventoryData:
+    capacity: 32
+    entries: []
+  lootTable: {fileID: 0}
+  persistent: 1
+  generated: 0
+  dirty: 0
+  saveKey: 
+--- !u!114 &262227332482016081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 666560a9bc439b749ad03018510190d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ActorComponent
+  equippedSlots:
+  - slot: 0
+    hasItem: 0
+    stack:
+      item: {fileID: 0}
+      quantity: 0
+      condition: 0
+  - slot: 1
+    hasItem: 0
+    stack:
+      item: {fileID: 0}
+      quantity: 0
+      condition: 0
+  - slot: 2
+    hasItem: 0
+    stack:
+      item: {fileID: 0}
+      quantity: 0
+      condition: 0
+  - slot: 3
+    hasItem: 0
+    stack:
+      item: {fileID: 0}
+      quantity: 0
+      condition: 0
+  - slot: 4
+    hasItem: 0
+    stack:
+      item: {fileID: 0}
+      quantity: 0
+      condition: 0
+  - slot: 5
+    hasItem: 0
+    stack:
+      item: {fileID: 0}
+      quantity: 0
+      condition: 0
+  - slot: 6
+    hasItem: 0
+    stack:
+      item: {fileID: 0}
+      quantity: 0
+      condition: 0
+  - slot: 7
+    hasItem: 0
+    stack:
+      item: {fileID: 0}
+      quantity: 0
+      condition: 0
+--- !u!114 &2589064000574097494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc1446ec44296af42b4756e34d289423, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Utconmaz.Characters::Utconmaz.Characters.Actor
+  displayName:
+    m_TableReference:
+      m_TableCollectionName: 
+    m_TableEntryReference:
+      m_KeyId: 0
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  gender: 0
+  factions: []
+  knockdownsEnabled: 1
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &5924396277770028585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 731e48e106c248f3988ac1064c0b3bc6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Utconmaz.Characters::Utconmaz.Characters.ActorMotor
+  moveSpeed: 4
+  groundAcceleration: 20
+  airAcceleration: 8
+  deceleration: 16
+  jumpForce: 5
+  gravity: 20
+  groundedForce: 2
+  canPushActors: 1
+  canBePushedByActors: 1
+  canPushRigidbodies: 1
+  actorPushStrength: 2
+  rigidbodyPushStrength: 1.5
+  externalVelocityRecovery: 8
+  ragdollImpulse: 18
+  upwardRagdollImpulse: 1.5
+--- !u!114 &6449025379981755841
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88f75ef73afc428d8ed05290a20f5c60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Utconmaz.Characters::Utconmaz.Characters.ActorCombatController
+  hitLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  builtInWeapon:
+    displayName: Fists
+    damage: 8
+    range: 1.35
+    radius: 0.35
+    attackDelay: 0.55
+    recoil: 0
+--- !u!114 &4055030806503255274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4344391931531977704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36e10c07de31496bac1ad10bebb8a8a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Utconmaz.Characters::Utconmaz.Characters.ActorStats
+  stamina: 100
+  maxStamina: 100
+  moveSpeed: 4
+  stats:
+  - statId: 5
+    baseValue: 100
+    wholeNumber: 0
+  - statId: 6
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 7
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 8
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 9
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 10
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 11
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 12
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 13
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 14
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 15
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 16
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 17
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 18
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 19
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 20
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 21
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 22
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 23
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 24
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 25
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 26
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 27
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 28
+    baseValue: 0
+    wholeNumber: 1
+  - statId: 29
+    baseValue: 0
+    wholeNumber: 1
+  startingStatusEffects: []
+--- !u!1001 &5658462466178154612
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 753902094259736697}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: b5888b1efe540624097e511538dc4090, type: 3}
+      propertyPath: m_Name
+      value: _Male
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b5888b1efe540624097e511538dc4090, type: 3}
+--- !u!4 &5263684179112191903 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b5888b1efe540624097e511538dc4090, type: 3}
+  m_PrefabInstance: {fileID: 5658462466178154612}
+  m_PrefabAsset: {fileID: 0}

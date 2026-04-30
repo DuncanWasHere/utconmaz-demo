@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/_UTCONMAZ/Interface/Computers/Styles/ShellWindow.uss?fileID=7433441132597879392&amp;guid=0e30fcc3ff464fe49f2f4ebe3ddd4216&amp;type=3#ShellWindow"/>
+    <ui:VisualElement name="snail-root" class="snail-root">
+        <ui:ScrollView name="snail-output-scroll" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden" mode="VerticalAndHorizontal" class="snail-output-scroll">
+            <ui:Label name="snail-output" text="" class="snail-output"/>
+            <ui:VisualElement name="snail-input-row" class="snail-input-row">
+                <ui:Label name="snail-prompt" text="" class="snail-prompt"/>
+                <ui:TextField name="snail-input" class="snail-input"/>
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

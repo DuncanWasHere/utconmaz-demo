@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/Common.uss"/>
+    <Style src="../Styles/DialogueMenu.uss"/>
+
+    <ui:VisualElement name="dialogueOverlay" class="dialogue-overlay">
+        <ui:VisualElement name="dialogueColumn" class="dialogue-column panel">
+            <ui:ScrollView name="conversationScrollView" class="conversation-scroll-view">
+                <ui:VisualElement name="conversationContent" class="conversation-content"/>
+            </ui:ScrollView>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    
+    <ui:VisualElement class="subtitle-entry npc">
+        <ui:VisualElement class="subtitle-portrait" />
+        <ui:VisualElement class="subtitle-text-block">
+            <ui:Label class="SUBTITLE" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+    <ui:VisualElement class="response-row">
+        <ui:Label class="response-prefix" text=">"/>
+        <ui:Button class="response-entry" text="CHOICE"/>
+    </ui:VisualElement>
+</ui:UXML>

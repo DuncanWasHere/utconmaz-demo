@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/ComputerCommon.uss" />
+
+    <ui:VisualElement class="window-root window-shell">
+        <ui:VisualElement class="window">
+            <ui:VisualElement name="app-window-title-bar" class="title-bar">
+                <ui:VisualElement class="title-bar-left">
+                    <ui:VisualElement name="app-window-icon" class="window-icon" />
+                    <ui:Label name="app-window-title" class="title-bar-text" text="Application" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="title-bar-right">
+                    <ui:Button name="app-window-minimize" class="window-title-button" text="-" />
+                    <ui:Button name="app-window-maximize" class="window-title-button" text="□" />
+                    <ui:Button name="app-window-close" class="window-title-button close" text="X" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="app-window-content" class="window-content" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

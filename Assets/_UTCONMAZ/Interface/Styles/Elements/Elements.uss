@@ -1,0 +1,723 @@
+/* ==========================================================================
+   Elements
+   --------------------------------------------------------------------------
+   Default styling for built-in UI Toolkit elements.
+   No menu-specific layout or component classes.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Text
+   -------------------------------------------------------------------------- */
+
+Label,
+TextElement {
+    color: var(--ui-text);
+    font-size: var(--text-md);
+    white-space: normal;
+}
+
+Label:disabled,
+TextElement:disabled {
+    color: var(--ui-text-disabled);
+}
+
+
+/* --------------------------------------------------------------------------
+   Buttons
+   -------------------------------------------------------------------------- */
+
+Button,
+RepeatButton,
+RadioButton {
+    min-height: var(--size-control-md);
+    padding: var(--space-2) var(--space-5);
+    background-color: var(--ui-surface);
+    color: var(--ui-text);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-highlight);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-border-dark);
+    border-left-color: var(--ui-border);
+    border-radius: var(--radius-sm);
+    transition-property: background-color, border-top-color, border-right-color, border-bottom-color, border-left-color, color, translate;
+    transition-duration: 0s;
+}
+
+Button:hover,
+RepeatButton:hover,
+RadioButton:hover {
+    background-color: var(--ui-surface-raised);
+    color: var(--ui-text-strong);
+    border-top-color: var(--ui-border-light);
+    border-right-color: var(--ui-border-light);
+    border-bottom-color: var(--ui-border);
+    border-left-color: var(--ui-border-light);
+    translate: 0 -1px;
+}
+
+Button:focus,
+RepeatButton:focus,
+RadioButton:focus {
+    background-color: var(--ui-surface-raised);
+    color: var(--ui-text-strong);
+    border-color: var(--ui-border-focused);
+}
+
+Button:active,
+RepeatButton:active,
+RadioButton:active {
+    background-color: var(--ui-surface-sunken);
+    color: var(--ui-active);
+    border-top-color: var(--ui-border-dark);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-highlight);
+    border-left-color: var(--ui-border-dark);
+    translate: 0 0;
+}
+
+Button:disabled,
+RepeatButton:disabled,
+RadioButton:disabled {
+    background-color: var(--ui-surface-disabled);
+    color: var(--ui-text-disabled);
+    border-color: var(--ui-border-disabled);
+    translate: 0 0;
+}
+
+RadioButton:checked {
+    background-color: var(--ui-surface-selected);
+    color: var(--ui-text-strong);
+    border-color: var(--ui-border-active);
+}
+
+
+/* --------------------------------------------------------------------------
+   Base fields
+   -------------------------------------------------------------------------- */
+
+TextField,
+IntegerField,
+LongField,
+UnsignedIntegerField,
+UnsignedLongField,
+FloatField,
+DoubleField,
+Vector2Field,
+Vector2IntField,
+Vector3Field,
+Vector3IntField,
+Vector4Field,
+RectField,
+RectIntField,
+BoundsField,
+BoundsIntField,
+Hash128Field,
+DropdownField,
+EnumField {
+    min-height: var(--size-control-md);
+    background-color: var(--ui-surface-sunken);
+    color: var(--ui-text);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-border-dark);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-highlight);
+    border-left-color: var(--ui-border-dark);
+    border-radius: var(--radius-sm);
+    transition-property: background-color, border-top-color, border-right-color, border-bottom-color, border-left-color, color;
+    transition-duration: 0s;
+}
+
+TextField:hover,
+IntegerField:hover,
+LongField:hover,
+UnsignedIntegerField:hover,
+UnsignedLongField:hover,
+FloatField:hover,
+DoubleField:hover,
+Vector2Field:hover,
+Vector2IntField:hover,
+Vector3Field:hover,
+Vector3IntField:hover,
+Vector4Field:hover,
+RectField:hover,
+RectIntField:hover,
+BoundsField:hover,
+BoundsIntField:hover,
+Hash128Field:hover,
+DropdownField:hover,
+EnumField:hover {
+    background-color: var(--ui-bg-raised);
+    color: var(--ui-text-strong);
+}
+
+TextField:focus,
+IntegerField:focus,
+LongField:focus,
+UnsignedIntegerField:focus,
+UnsignedLongField:focus,
+FloatField:focus,
+DoubleField:focus,
+Vector2Field:focus,
+Vector2IntField:focus,
+Vector3Field:focus,
+Vector3IntField:focus,
+Vector4Field:focus,
+RectField:focus,
+RectIntField:focus,
+BoundsField:focus,
+BoundsIntField:focus,
+Hash128Field:focus,
+DropdownField:focus,
+EnumField:focus {
+    background-color: var(--ui-bg-raised);
+    color: var(--ui-text-strong);
+    border-color: var(--ui-border-focused);
+}
+
+TextField:disabled,
+IntegerField:disabled,
+LongField:disabled,
+UnsignedIntegerField:disabled,
+UnsignedLongField:disabled,
+FloatField:disabled,
+DoubleField:disabled,
+Vector2Field:disabled,
+Vector2IntField:disabled,
+Vector3Field:disabled,
+Vector3IntField:disabled,
+Vector4Field:disabled,
+RectField:disabled,
+RectIntField:disabled,
+BoundsField:disabled,
+BoundsIntField:disabled,
+Hash128Field:disabled,
+DropdownField:disabled,
+EnumField:disabled {
+    background-color: var(--ui-surface-disabled);
+    color: var(--ui-text-disabled);
+    border-color: var(--ui-border-disabled);
+}
+
+TextField .unity-text-field__input,
+IntegerField .unity-text-field__input,
+LongField .unity-text-field__input,
+UnsignedIntegerField .unity-text-field__input,
+UnsignedLongField .unity-text-field__input,
+FloatField .unity-text-field__input,
+DoubleField .unity-text-field__input,
+TextField .unity-text-input,
+IntegerField .unity-text-input,
+LongField .unity-text-input,
+UnsignedIntegerField .unity-text-input,
+UnsignedLongField .unity-text-input,
+FloatField .unity-text-input,
+DoubleField .unity-text-input {
+    -unity-font-definition: var(--ui-font);
+    color: var(--ui-text);
+    font-size: var(--text-md);
+    background-color: transparent;
+    border-width: 0;
+    margin: 0;
+    padding: var(--space-2) var(--space-4);
+}
+
+TextField:focus .unity-text-field__input,
+IntegerField:focus .unity-text-field__input,
+LongField:focus .unity-text-field__input,
+UnsignedIntegerField:focus .unity-text-field__input,
+UnsignedLongField:focus .unity-text-field__input,
+FloatField:focus .unity-text-field__input,
+DoubleField:focus .unity-text-field__input,
+TextField:focus .unity-text-input,
+IntegerField:focus .unity-text-input,
+LongField:focus .unity-text-input,
+UnsignedIntegerField:focus .unity-text-input,
+UnsignedLongField:focus .unity-text-input,
+FloatField:focus .unity-text-input,
+DoubleField:focus .unity-text-input {
+    color: var(--ui-text-strong);
+}
+
+TextField:disabled .unity-text-field__input,
+IntegerField:disabled .unity-text-field__input,
+LongField:disabled .unity-text-field__input,
+UnsignedIntegerField:disabled .unity-text-field__input,
+UnsignedLongField:disabled .unity-text-field__input,
+FloatField:disabled .unity-text-field__input,
+DoubleField:disabled .unity-text-field__input,
+TextField:disabled .unity-text-input,
+IntegerField:disabled .unity-text-input,
+LongField:disabled .unity-text-input,
+UnsignedIntegerField:disabled .unity-text-input,
+UnsignedLongField:disabled .unity-text-input,
+FloatField:disabled .unity-text-input,
+DoubleField:disabled .unity-text-input {
+    color: var(--ui-text-disabled);
+}
+
+
+/* --------------------------------------------------------------------------
+   Field labels
+   -------------------------------------------------------------------------- */
+
+TextField .unity-base-field__label,
+IntegerField .unity-base-field__label,
+LongField .unity-base-field__label,
+UnsignedIntegerField .unity-base-field__label,
+UnsignedLongField .unity-base-field__label,
+FloatField .unity-base-field__label,
+DoubleField .unity-base-field__label,
+Vector2Field .unity-base-field__label,
+Vector2IntField .unity-base-field__label,
+Vector3Field .unity-base-field__label,
+Vector3IntField .unity-base-field__label,
+Vector4Field .unity-base-field__label,
+RectField .unity-base-field__label,
+RectIntField .unity-base-field__label,
+BoundsField .unity-base-field__label,
+BoundsIntField .unity-base-field__label,
+Hash128Field .unity-base-field__label,
+DropdownField .unity-base-field__label,
+EnumField .unity-base-field__label,
+Slider .unity-base-field__label,
+SliderInt .unity-base-field__label,
+MinMaxSlider .unity-base-field__label,
+Toggle .unity-base-field__label,
+RadioButton .unity-base-field__label,
+Foldout .unity-foldout__text {
+    color: var(--ui-text-muted);
+    font-size: var(--text-sm);
+}
+
+TextField:focus .unity-base-field__label,
+IntegerField:focus .unity-base-field__label,
+LongField:focus .unity-base-field__label,
+UnsignedIntegerField:focus .unity-base-field__label,
+UnsignedLongField:focus .unity-base-field__label,
+FloatField:focus .unity-base-field__label,
+DoubleField:focus .unity-base-field__label,
+Vector2Field:focus .unity-base-field__label,
+Vector2IntField:focus .unity-base-field__label,
+Vector3Field:focus .unity-base-field__label,
+Vector3IntField:focus .unity-base-field__label,
+Vector4Field:focus .unity-base-field__label,
+RectField:focus .unity-base-field__label,
+RectIntField:focus .unity-base-field__label,
+BoundsField:focus .unity-base-field__label,
+BoundsIntField:focus .unity-base-field__label,
+Hash128Field:focus .unity-base-field__label,
+DropdownField:focus .unity-base-field__label,
+EnumField:focus .unity-base-field__label,
+Slider:focus .unity-base-field__label,
+SliderInt:focus .unity-base-field__label,
+MinMaxSlider:focus .unity-base-field__label,
+Toggle:focus .unity-base-field__label,
+RadioButton:focus .unity-base-field__label {
+    color: var(--ui-text-strong);
+}
+
+
+/* --------------------------------------------------------------------------
+   Dropdowns and popup rows
+   -------------------------------------------------------------------------- */
+
+.unity-base-popup-field__input {
+    min-height: var(--size-control-md);
+    margin: 0;
+    padding: var(--space-2) var(--space-4);
+    background-color: transparent;
+    color: var(--ui-text);
+    border-width: 0;
+}
+
+.unity-base-popup-field__text {
+    color: var(--ui-text);
+}
+
+.unity-base-popup-field__arrow {
+    color: var(--ui-text-muted);
+}
+
+DropdownField:hover .unity-base-popup-field__text,
+EnumField:hover .unity-base-popup-field__text,
+DropdownField:focus .unity-base-popup-field__text,
+EnumField:focus .unity-base-popup-field__text {
+    color: var(--ui-text-strong);
+}
+
+DropdownField:hover .unity-base-popup-field__arrow,
+EnumField:hover .unity-base-popup-field__arrow,
+DropdownField:focus .unity-base-popup-field__arrow,
+EnumField:focus .unity-base-popup-field__arrow {
+    color: var(--ui-active);
+}
+
+.unity-base-dropdown-element {
+    min-height: var(--size-control-md);
+    padding: var(--space-2) var(--space-4);
+    background-color: var(--ui-surface);
+    color: var(--ui-text);
+    border-width: var(--border-width);
+    border-color: transparent;
+}
+
+.unity-base-dropdown-element:hover {
+    background-color: var(--ui-surface-raised);
+    color: var(--ui-text-strong);
+    border-color: var(--ui-border-light);
+}
+
+.unity-base-dropdown-element--selected {
+    background-color: var(--ui-surface-selected);
+    color: var(--ui-selection-text);
+    border-color: var(--ui-border-active);
+}
+
+
+/* --------------------------------------------------------------------------
+   Toggles and foldouts
+   -------------------------------------------------------------------------- */
+
+Toggle,
+Foldout {
+    min-height: var(--size-control-md);
+    color: var(--ui-text);
+}
+
+Toggle:hover,
+Foldout:hover {
+    color: var(--ui-text-strong);
+}
+
+Toggle:focus,
+Foldout:focus {
+    color: var(--ui-text-strong);
+}
+
+Toggle:disabled,
+Foldout:disabled {
+    color: var(--ui-text-disabled);
+}
+
+Toggle > .unity-toggle__input {
+    width: var(--size-icon-md);
+    height: var(--size-icon-md);
+    background-color: var(--ui-surface-sunken);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-border-dark);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-highlight);
+    border-left-color: var(--ui-border-dark);
+    border-radius: var(--radius-sm);
+    margin: 0 var(--space-2) 0 0;
+    padding: 0;
+}
+
+Toggle:hover > .unity-toggle__input {
+    background-color: var(--ui-bg-raised);
+    border-color: var(--ui-border-light);
+}
+
+Toggle:focus > .unity-toggle__input {
+    border-color: var(--ui-border-focused);
+}
+
+Toggle:checked > .unity-toggle__input {
+    background-color: var(--ui-primary);
+    border-color: var(--ui-border-active);
+}
+
+Toggle:disabled > .unity-toggle__input {
+    background-color: var(--ui-surface-disabled);
+    border-color: var(--ui-border-disabled);
+}
+
+Foldout > Toggle {
+    min-height: var(--size-control-md);
+}
+
+Foldout .unity-foldout__checkmark {
+    color: var(--ui-text-muted);
+}
+
+Foldout:hover .unity-foldout__checkmark,
+Foldout:focus .unity-foldout__checkmark {
+    color: var(--ui-active);
+}
+
+
+/* --------------------------------------------------------------------------
+   Sliders and progress
+   -------------------------------------------------------------------------- */
+
+Slider,
+SliderInt,
+MinMaxSlider {
+    min-height: var(--size-control-md);
+}
+
+Slider > .unity-base-slider__input,
+SliderInt > .unity-base-slider__input,
+MinMaxSlider > .unity-base-slider__input {
+    min-height: var(--size-control-md);
+    margin: 0;
+}
+
+Slider .unity-base-slider__tracker,
+SliderInt .unity-base-slider__tracker,
+MinMaxSlider .unity-base-slider__tracker {
+    height: var(--space-2);
+    background-color: var(--ui-surface-sunken);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-border-dark);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-highlight);
+    border-left-color: var(--ui-border-dark);
+}
+
+Slider .unity-base-slider__dragger,
+SliderInt .unity-base-slider__dragger,
+MinMaxSlider .unity-base-slider__dragger {
+    width: var(--size-icon-md);
+    height: var(--size-icon-md);
+    background-color: var(--ui-primary);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-highlight);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-border-dark);
+    border-left-color: var(--ui-border);
+}
+
+Slider:hover .unity-base-slider__dragger,
+SliderInt:hover .unity-base-slider__dragger,
+MinMaxSlider:hover .unity-base-slider__dragger {
+    background-color: var(--ui-primary-hover);
+    border-color: var(--ui-border-light);
+}
+
+Slider:focus .unity-base-slider__dragger,
+SliderInt:focus .unity-base-slider__dragger,
+MinMaxSlider:focus .unity-base-slider__dragger {
+    border-color: var(--ui-border-focused);
+}
+
+ProgressBar {
+    min-height: var(--size-control-md);
+    background-color: var(--ui-surface-sunken);
+    color: var(--ui-text);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-border-dark);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-highlight);
+    border-left-color: var(--ui-border-dark);
+}
+
+ProgressBar .unity-progress-bar__background {
+    background-color: var(--ui-surface-sunken);
+}
+
+ProgressBar .unity-progress-bar__progress {
+    background-color: var(--ui-primary-muted);
+}
+
+ProgressBar .unity-progress-bar__title {
+    color: var(--ui-text-strong);
+}
+
+
+/* --------------------------------------------------------------------------
+   Scroll views and scrollers
+   -------------------------------------------------------------------------- */
+
+ScrollView {
+    background-color: var(--ui-surface-sunken);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-border-dark);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-highlight);
+    border-left-color: var(--ui-border-dark);
+    border-radius: var(--radius-sm);
+}
+
+ScrollView > .unity-scroll-view__content-viewport {
+    background-color: transparent;
+}
+
+ScrollView > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container {
+    background-color: transparent;
+}
+
+Scroller {
+    min-width: var(--size-control-sm);
+    min-height: var(--size-control-sm);
+    background-color: var(--ui-surface-sunken);
+    border-width: var(--border-width);
+    border-color: var(--ui-border-dark);
+}
+
+Scroller > .unity-scroller__slider {
+    background-color: transparent;
+    border-width: 0;
+}
+
+Scroller > .unity-scroller__low-button,
+Scroller > .unity-scroller__high-button {
+    min-width: var(--size-control-sm);
+    min-height: var(--size-control-sm);
+    padding: 0;
+    background-color: var(--ui-surface);
+    color: var(--ui-text-muted);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-highlight);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-border-dark);
+    border-left-color: var(--ui-border);
+}
+
+Scroller > .unity-scroller__low-button:hover,
+Scroller > .unity-scroller__high-button:hover {
+    background-color: var(--ui-surface-raised);
+    color: var(--ui-text-strong);
+    border-color: var(--ui-border-light);
+}
+
+Scroller .unity-slider__tracker {
+    background-color: var(--ui-surface-sunken);
+    border-width: var(--border-width);
+    border-color: var(--ui-border-dark);
+}
+
+Scroller .unity-slider__dragger {
+    background-color: var(--ui-surface-raised);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-highlight);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-border-dark);
+    border-left-color: var(--ui-border);
+}
+
+Scroller .unity-slider__dragger:hover {
+    background-color: var(--ui-primary-muted);
+    border-color: var(--ui-border-light);
+}
+
+Scroller .unity-slider__dragger:active {
+    background-color: var(--ui-primary-active);
+    border-color: var(--ui-border-active);
+}
+
+.unity-scroll-view__vertical-scroller {
+    width: var(--size-control-sm);
+}
+
+.unity-scroll-view__horizontal-scroller {
+    height: var(--size-control-sm);
+}
+
+
+/* --------------------------------------------------------------------------
+   Lists, trees, tables
+   -------------------------------------------------------------------------- */
+
+ListView,
+TreeView,
+MultiColumnListView,
+MultiColumnTreeView {
+    background-color: var(--ui-surface-sunken);
+    color: var(--ui-text);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-border-dark);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-highlight);
+    border-left-color: var(--ui-border-dark);
+    border-radius: var(--radius-sm);
+}
+
+.unity-list-view__item,
+.unity-tree-view__item,
+.unity-collection-view__item {
+    min-height: var(--size-control-md);
+    padding: var(--space-2) var(--space-4);
+    background-color: transparent;
+    color: var(--ui-text);
+    border-width: var(--border-width);
+    border-color: transparent;
+}
+
+.unity-list-view__item:hover,
+.unity-tree-view__item:hover,
+.unity-collection-view__item:hover {
+    background-color: var(--ui-highlight);
+    color: var(--ui-text-strong);
+    border-color: var(--ui-border-light);
+}
+
+.unity-list-view__item--alternative-background,
+.unity-tree-view__item--alternative-background,
+.unity-collection-view__item--alternative-background,
+.row-odd {
+    background-color: var(--ui-overlay-soft);
+}
+
+.row-even {
+    background-color: transparent;
+}
+
+.unity-list-view__item--selected,
+.unity-tree-view__item--selected,
+.unity-collection-view__item--selected {
+    background-color: var(--ui-selection-bg);
+    color: var(--ui-selection-text);
+    border-color: var(--ui-border-active);
+}
+
+.unity-list-view__item--selected Label,
+.unity-tree-view__item--selected Label,
+.unity-collection-view__item--selected Label {
+    color: var(--ui-selection-text);
+}
+
+
+/* --------------------------------------------------------------------------
+   Containers
+   -------------------------------------------------------------------------- */
+
+GroupBox,
+Box,
+HelpBox,
+PopupWindow,
+TwoPaneSplitView {
+    background-color: var(--ui-surface);
+    color: var(--ui-text);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-highlight);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-border-dark);
+    border-left-color: var(--ui-border);
+    border-radius: var(--radius-sm);
+}
+
+GroupBox:disabled,
+Box:disabled,
+HelpBox:disabled,
+PopupWindow:disabled,
+TwoPaneSplitView:disabled {
+    background-color: var(--ui-surface-disabled);
+    color: var(--ui-text-disabled);
+    border-color: var(--ui-border-disabled);
+}
+
+
+/* --------------------------------------------------------------------------
+   Images and templates
+   -------------------------------------------------------------------------- */
+
+Image {
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+TemplateContainer {
+    overflow: hidden;
+    flex-grow: 1;
+    background-color: transparent;
+}

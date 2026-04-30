@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: cc21580b93fcf0e45b3d9b515cf69f58
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 245054
+  packageName: First Person Arms
+  packageVersion: 1.0
+  assetPath: Assets/ProgramandoGames/FirstPersonArms/Scenes/FPS_Profiles/Postprocess
+    Profile.asset
+  uploadId: 557706

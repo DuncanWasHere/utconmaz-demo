@@ -1,0 +1,94 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../../Styles/ComputerCommon.uss" />
+    <Style src="QuietSky.uss" />
+
+    <ui:VisualElement class="qs-page">
+        <ui:VisualElement class="qs-topline">
+            <computer:BrowserMarqueeLabel
+                class="qs-marquee"
+                text="LAZARUS    THEY DID NOT START WITH THE MIND    THEY ARRIVED THERE    WRONG WORDS FOR DEATH    SUBJECT CONTINUITY"
+                speed="18"
+                gap="10" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-title-row">
+            <ui:Label class="qs-title qs-title-red" text="LAZARUS" />
+            <ui:Label class="qs-title-side" text="THEY DID NOT GO FROM CHIP TO PERSON BY ACCIDENT" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-main">
+            <ui:VisualElement class="qs-left">
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-blue"
+                    text="BACK TO QUIET SKY"
+                    href="QuietSky.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-red"
+                    text="THEY WERE ALREADY USING THE WRONG WORDS FOR DEATH" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-green">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED SUBJECT MATERIAL ]" />
+                </ui:VisualElement>
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-red"
+                    text="SOFIA"
+                    href="Sofia.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-green qs-indent-a"
+                    text="ROSWELL TO SILICON"
+                    href="RoswellToSilicon.htm" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-center">
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-magenta"
+                    text="THE MIND WAS ALWAYS NEXT" />
+
+                <ui:VisualElement class="qs-paper qs-paper-offset-a">
+                    <ui:Label
+                        class="qs-paper-text"
+                        text="FIRST MATERIALS&#10;THEN CIRCUITS&#10;THEN SYSTEMS&#10;THEN NETWORKS&#10;THEN PERSONS" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="JOHN 11 25&#10;I AM THE RESURRECTION AND THE LIFE&#10;HE THAT BELIEVETH IN ME THOUGH HE WERE DEAD YET SHALL HE LIVE" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-red">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED PROCEDURAL LANGUAGE ]" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-blue"
+                    text="PROGRAM NAME AS BLASPHEMY    PROGRAM NAME AS PROMISE    PROGRAM NAME AS THREAT" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-right">
+                <ui:VisualElement class="qs-note qs-note-yellow">
+                    <ui:Label class="qs-note-text qs-red" text="THE PROBLEM IS NOT COPYING    THE PROBLEM IS CLAIMING CONTINUITY" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-green"
+                    text="A HOST DIES&#10;THE SIGNAL PERSISTS&#10;WHAT DO THEY CALL THAT" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-blue"
+                    text="TRANQUILITY RELAY"
+                    href="TranquilityRelay.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-magenta qs-indent-b"
+                    text="ATLANTIC FACTORY"
+                    href="AtlanticFactory.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-red"
+                    text="THEY FED PEOPLE INTO IT" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

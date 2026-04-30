@@ -1,0 +1,32 @@
+:root {
+    --space-0: 0;
+    --space-1: 2px;
+    --space-2: 4px;
+    --space-3: 6px;
+    --space-4: 8px;
+    --space-5: 12px;
+    --space-6: 16px;
+    --space-7: 24px;
+    --space-8: 32px;
+    --space-9: 48px;
+
+    --size-control-sm: 18px;
+    --size-control-md: 24px;
+    --size-control-lg: 32px;
+
+    --size-icon-sm: 12px;
+    --size-icon-md: 16px;
+    --size-icon-lg: 24px;
+    --size-icon-xl: 32px;
+
+    --size-tab-height: 22px;
+    --size-window-header: 28px;
+    --size-inventory-cell: 30px;
+    --size-equipment-slot: 34px;
+
+    --width-menu-sm: 320px;
+    --width-menu-md: 480px;
+    --width-menu-lg: 720px;
+
+    --inventory-cell-gap: var(--space-1);
+}

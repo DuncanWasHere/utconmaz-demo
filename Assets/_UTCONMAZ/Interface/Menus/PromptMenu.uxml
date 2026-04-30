@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/Common.uss" />
+    <Style src="../Styles/PromptMenu.uss" />
+
+    <ui:VisualElement name="prompt-root" class="ui-root-fill">
+        <ui:VisualElement name="prompt-overlay" class="ui-overlay prompt-overlay">
+            <ui:VisualElement name="prompt-frame-layer" class="ui-layer" />
+            <ui:VisualElement name="prompt-line-layer" class="ui-layer" />
+            <ui:VisualElement name="prompt-container" class="prompt-container column gap-6 align-start" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

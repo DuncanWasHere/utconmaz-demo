@@ -1,0 +1,808 @@
+:root {
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-bg-root);
+    color: var(--color-text);
+    -unity-font-definition: var(--font-serif);
+}
+
+
+/* ===================================================== */
+/* TYPOGRAPHY */
+/* ===================================================== */
+
+.text-xs {
+    font-size: 10px;
+}
+
+.text-sm {
+    font-size: 11px;
+}
+
+.text-md {
+    font-size: 12px;
+}
+
+.text-lg {
+    font-size: 14px;
+}
+
+.text-xl {
+    font-size: 18px;
+}
+
+.text-2xl {
+    font-size: 24px;
+}
+
+.font-ui {
+    -unity-font-definition: var(--font-serif);
+}
+
+.font-display {
+    -unity-font-definition: var(--font-display, var(--font-serif));
+}
+
+.font-mono {
+    -unity-font-definition: var(--font-mono, var(--font-serif));
+}
+
+.text-strong {
+    color: var(--color-text-strong);
+}
+
+.text-muted {
+    color: var(--color-text-muted);
+}
+
+.text-accent {
+    color: var(--color-text-accent);
+}
+
+.hero-title {
+    color: var(--color-text-accent);
+    -unity-font-definition: var(--font-display, var(--font-serif));
+    font-size: 48px;
+    letter-spacing: 12px;
+    -unity-font-style: italic;
+    padding: 1px;
+    margin: 2px;
+}
+
+.hero-subtitle {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    -unity-font-style: bold;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+
+/* ===================================================== */
+/* GLOBAL RUNTIME ELEMENT DEFAULTS */
+/* ===================================================== */
+
+Label,
+TextElement,
+Button,
+RepeatButton,
+Toggle,
+RadioButton,
+DropdownField,
+EnumField,
+TextField,
+IntegerField,
+LongField,
+UnsignedIntegerField,
+UnsignedLongField,
+FloatField,
+DoubleField,
+Vector2Field,
+Vector2IntField,
+Vector3Field,
+Vector3IntField,
+Vector4Field,
+RectField,
+RectIntField,
+BoundsField,
+BoundsIntField,
+Hash128Field,
+Slider,
+SliderInt,
+MinMaxSlider,
+Foldout,
+ListView,
+TreeView,
+MultiColumnListView,
+MultiColumnTreeView,
+ScrollView,
+Scroller,
+ProgressBar,
+HelpBox,
+GroupBox,
+Box,
+PopupWindow,
+TwoPaneSplitView,
+Image,
+TemplateContainer {
+    color: var(--color-text);
+    -unity-font-definition: var(--font-serif);
+    font-size: 12px;
+}
+
+Label,
+TextElement {
+    white-space: normal;
+}
+
+Image {
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+TemplateContainer {
+    overflow: hidden;
+    flex-grow: 1;
+}
+
+
+/* ===================================================== */
+/* SHARED BORDER / BEVEL HELPERS */
+/* ===================================================== */
+
+.border {
+    border-width: 1px;
+    border-top-color: var(--color-border-neutral);
+    border-right-color: var(--color-border-neutral);
+    border-bottom-color: var(--color-border-neutral);
+    border-left-color: var(--color-border-neutral);
+}
+
+.bevel-raised {
+    border-width: 1px;
+    border-top-color: var(--color-border-raised-top);
+    border-right-color: var(--color-border-raised-right);
+    border-bottom-color: var(--color-border-raised-bottom);
+    border-left-color: var(--color-border-raised-left);
+}
+
+.bevel-inset {
+    border-width: 1px;
+    border-top-color: var(--color-border-inset-top);
+    border-right-color: var(--color-border-inset-right);
+    border-bottom-color: var(--color-border-inset-bottom);
+    border-left-color: var(--color-border-inset-left);
+}
+
+.border-top {
+    border-top-width: 1px;
+    border-top-color: var(--color-border-neutral);
+}
+
+.border-bottom {
+    border-bottom-width: 1px;
+    border-bottom-color: var(--color-border-neutral);
+}
+
+
+/* ===================================================== */
+/* SURFACES */
+/* ===================================================== */
+
+.screen {
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-bg-root);
+}
+
+.background {
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-bg-root);
+}
+
+.wallpaper {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    background-image: var(--wallpaper);
+}
+
+.surface-0 {
+    background-color: var(--color-surface-0);
+}
+
+.surface-1 {
+    background-color: var(--color-surface-1);
+}
+
+.surface-2 {
+    background-color: var(--color-surface-2);
+}
+
+.surface-3 {
+    background-color: var(--color-surface-3);
+}
+
+.surface-inset {
+    background-color: var(--color-surface-inset);
+}
+
+.surface-raised {
+    background-color: var(--color-surface-raised);
+}
+
+.window-panel {
+    background-color: var(--color-surface-1);
+}
+
+.window-panel-dark {
+    background-color: var(--color-surface-0);
+    border-radius: var(--radius-xs);
+}
+
+.surface {
+    background-color: var(--color-surface-1);
+    border-radius: var(--radius-sm);
+}
+
+.accent-surface {
+    background-color: var(--color-accent);
+}
+
+.input-surface {
+    --unity-cursor-color: var(--color-focus-ring);
+    background-color: var(--color-input-bg);
+}
+
+
+/* ===================================================== */
+/* BUTTONS */
+/* ===================================================== */
+
+Button,
+RepeatButton,
+RadioButton {
+    min-height: 20px;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    background-color: var(--color-control-bg);
+    color: var(--color-control-text);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--color-border-raised-top);
+    border-right-color: var(--color-border-raised-right);
+    border-bottom-color: var(--color-border-raised-bottom);
+    border-left-color: var(--color-border-raised-left);
+    border-radius: var(--radius-xs);
+    transition-property: background-color, border-top-color, border-right-color, border-bottom-color, border-left-color, color, translate;
+    transition-duration: 0s;
+}
+
+Button:hover,
+RepeatButton:hover,
+RadioButton:hover {
+    background-color: var(--color-control-bg-hover);
+    translate: 0 -1px;
+}
+
+Button:active,
+RepeatButton:active,
+RadioButton:active {
+    background-color: var(--color-control-bg-active);
+    border-top-color: var(--color-border-inset-top);
+    border-right-color: var(--color-border-inset-right);
+    border-bottom-color: var(--color-border-inset-bottom);
+    border-left-color: var(--color-border-inset-left);
+    translate: 0 0;
+}
+
+Button:focus,
+RepeatButton:focus,
+RadioButton:focus {
+    background-color: var(--color-control-bg-hover);
+    border-top-color: var(--color-focus-ring);
+    border-right-color: var(--color-focus-ring);
+    border-bottom-color: var(--color-focus-ring);
+    border-left-color: var(--color-focus-ring);
+}
+
+Button:disabled,
+RepeatButton:disabled,
+RadioButton:disabled {
+    background-color: var(--color-control-bg-disabled);
+    color: var(--color-control-text-disabled);
+    translate: 0 0;
+}
+
+
+/* ===================================================== */
+/* TOGGLES / FOLDOUTS */
+/* ===================================================== */
+
+Toggle,
+Foldout {
+    min-height: 22px;
+    color: var(--color-text);
+}
+
+Toggle:hover,
+Foldout:hover {
+    color: var(--color-text-strong);
+}
+
+Toggle:focus,
+Foldout:focus {
+    color: var(--color-text-strong);
+}
+
+Toggle:checked,
+RadioButton:checked {
+    color: var(--color-text-strong);
+}
+
+
+/* ===================================================== */
+/* FIELDS */
+/* ===================================================== */
+
+TextField,
+IntegerField,
+LongField,
+UnsignedIntegerField,
+UnsignedLongField,
+FloatField,
+DoubleField,
+Vector2Field,
+Vector2IntField,
+Vector3Field,
+Vector3IntField,
+Vector4Field,
+RectField,
+RectIntField,
+BoundsField,
+BoundsIntField,
+Hash128Field,
+DropdownField,
+EnumField {
+    min-height: 24px;
+    background-color: var(--color-input-bg);
+    color: var(--color-input-text);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--color-border-inset-top);
+    border-right-color: var(--color-border-inset-right);
+    border-bottom-color: var(--color-border-inset-bottom);
+    border-left-color: var(--color-border-inset-left);
+    border-radius: var(--radius-xs);
+    transition-property: background-color, border-top-color, border-right-color, border-bottom-color, border-left-color;
+    transition-duration: 0s;
+}
+
+TextField:hover,
+IntegerField:hover,
+LongField:hover,
+UnsignedIntegerField:hover,
+UnsignedLongField:hover,
+FloatField:hover,
+DoubleField:hover,
+Vector2Field:hover,
+Vector2IntField:hover,
+Vector3Field:hover,
+Vector3IntField:hover,
+Vector4Field:hover,
+RectField:hover,
+RectIntField:hover,
+BoundsField:hover,
+BoundsIntField:hover,
+Hash128Field:hover,
+DropdownField:hover,
+EnumField:hover {
+    background-color: var(--color-input-bg-hover);
+}
+
+TextField:focus,
+IntegerField:focus,
+LongField:focus,
+UnsignedIntegerField:focus,
+UnsignedLongField:focus,
+FloatField:focus,
+DoubleField:focus,
+Vector2Field:focus,
+Vector2IntField:focus,
+Vector3Field:focus,
+Vector3IntField:focus,
+Vector4Field:focus,
+RectField:focus,
+RectIntField:focus,
+BoundsField:focus,
+BoundsIntField:focus,
+Hash128Field:focus,
+DropdownField:focus,
+EnumField:focus {
+    background-color: var(--color-input-bg-focus);
+    border-top-color: var(--color-focus-ring);
+    border-right-color: var(--color-focus-ring);
+    border-bottom-color: var(--color-focus-ring);
+    border-left-color: var(--color-focus-ring);
+}
+
+TextField:disabled,
+IntegerField:disabled,
+LongField:disabled,
+UnsignedIntegerField:disabled,
+UnsignedLongField:disabled,
+FloatField:disabled,
+DoubleField:disabled,
+Vector2Field:disabled,
+Vector2IntField:disabled,
+Vector3Field:disabled,
+Vector3IntField:disabled,
+Vector4Field:disabled,
+RectField:disabled,
+RectIntField:disabled,
+BoundsField:disabled,
+BoundsIntField:disabled,
+Hash128Field:disabled,
+DropdownField:disabled,
+EnumField:disabled {
+    color: var(--color-text-disabled);
+    background-color: var(--color-control-bg-disabled);
+}
+
+TextField .unity-text-field__input,
+IntegerField .unity-text-field__input,
+LongField .unity-text-field__input,
+UnsignedIntegerField .unity-text-field__input,
+UnsignedLongField .unity-text-field__input,
+FloatField .unity-text-field__input,
+DoubleField .unity-text-field__input {
+    background-color: transparent;
+    color: var(--color-input-text);
+    -unity-font-definition: var(--font-serif);
+    font-size: 15px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+TextField:focus .unity-text-field__input,
+IntegerField:focus .unity-text-field__input,
+LongField:focus .unity-text-field__input,
+UnsignedIntegerField:focus .unity-text-field__input,
+UnsignedLongField:focus .unity-text-field__input,
+FloatField:focus .unity-text-field__input,
+DoubleField:focus .unity-text-field__input {
+    color: var(--color-text-strong);
+}
+
+TextField .unity-base-field__label,
+IntegerField .unity-base-field__label,
+LongField .unity-base-field__label,
+UnsignedIntegerField .unity-base-field__label,
+UnsignedLongField .unity-base-field__label,
+FloatField .unity-base-field__label,
+DoubleField .unity-base-field__label,
+Vector2Field .unity-base-field__label,
+Vector2IntField .unity-base-field__label,
+Vector3Field .unity-base-field__label,
+Vector3IntField .unity-base-field__label,
+Vector4Field .unity-base-field__label,
+RectField .unity-base-field__label,
+RectIntField .unity-base-field__label,
+BoundsField .unity-base-field__label,
+BoundsIntField .unity-base-field__label,
+Hash128Field .unity-base-field__label,
+DropdownField .unity-base-field__label,
+EnumField .unity-base-field__label,
+Slider .unity-base-field__label,
+SliderInt .unity-base-field__label,
+MinMaxSlider .unity-base-field__label,
+Toggle .unity-base-field__label,
+RadioButton .unity-base-field__label,
+Foldout .unity-foldout__text {
+    color: var(--color-text-muted);
+    -unity-font-definition: var(--font-serif);
+}
+
+.unity-base-popup-field__input {
+    margin-left: 0;
+}
+
+.unity-base-popup-field__input,
+.unity-base-dropdown-element {
+    background-color: var(--color-input-bg);
+    color: var(--color-input-text);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--color-border-inset-top);
+    border-right-color: var(--color-border-inset-right);
+    border-bottom-color: var(--color-border-inset-bottom);
+    border-left-color: var(--color-border-inset-left);
+    border-radius: var(--radius-sm);
+}
+
+.unity-base-dropdown-element:hover {
+    background-color: var(--color-input-bg-hover);
+    color: var(--color-text-strong);
+}
+
+.unity-base-dropdown-element--selected {
+    background-color: var(--color-selection);
+    color: var(--color-text-strong);
+}
+
+
+/* ===================================================== */
+/* SLIDERS / SCROLLERS / PROGRESS */
+/* ===================================================== */
+
+Slider,
+SliderInt,
+MinMaxSlider,
+ProgressBar,
+Scroller {
+    min-height: 18px;
+}
+
+Slider:hover,
+SliderInt:hover,
+MinMaxSlider:hover,
+ProgressBar:hover,
+Scroller:hover {
+    background-color: var(--color-surface-1);
+}
+
+
+/* ===================================================== */
+/* CONTAINERS */
+/* ===================================================== */
+
+ListView,
+TreeView,
+MultiColumnListView,
+MultiColumnTreeView,
+ScrollView,
+GroupBox,
+Box,
+HelpBox,
+PopupWindow,
+TwoPaneSplitView {
+    background-color: var(--color-list-bg);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--color-border-inset-top);
+    border-right-color: var(--color-border-inset-right);
+    border-bottom-color: var(--color-border-inset-bottom);
+    border-left-color: var(--color-border-inset-left);
+    border-radius: var(--radius-sm);
+}
+
+
+/* ===================================================== */
+/* ROWS / LIST ITEMS */
+/* ===================================================== */
+
+.row {
+    border-width: 1px;
+    border-color: transparent;
+    border-radius: var(--radius-xs);
+    transition-property: background-color, border-top-color, border-right-color, border-bottom-color, border-left-color, translate;
+    transition-duration: 0s;
+}
+
+.row-odd {
+    background-color: var(--color-row-odd);
+}
+
+.row-even {
+    background-color: var(--color-row-even);
+}
+
+.row:hover,
+.soft-row:hover {
+    background-color: var(--color-row-hover);
+    border-top-color: var(--color-border-raised-top);
+    border-right-color: var(--color-border-raised-right);
+    border-bottom-color: var(--color-border-raised-bottom);
+    border-left-color: var(--color-border-raised-left);
+    translate: 0 -1px;
+}
+
+.row:focus,
+.row.selected,
+.soft-row:focus {
+    background-color: var(--color-row-selected);
+    border-top-color: var(--color-focus-ring);
+    border-right-color: var(--color-focus-ring);
+    border-bottom-color: var(--color-focus-ring);
+    border-left-color: var(--color-focus-ring);
+}
+
+.row.selected:hover {
+    background-color: var(--color-row-selected-hover);
+}
+
+.soft-row {
+    background-color: var(--color-row-odd);
+    border-width: 1px;
+    border-color: transparent;
+    border-radius: var(--radius-xs);
+    transition-property: background-color, border-top-color, border-right-color, border-bottom-color, border-left-color, translate;
+    transition-duration: 0s;
+}
+
+
+/* ===================================================== */
+/* WINDOWS */
+/* ===================================================== */
+
+.window-root {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.window-shell {
+    position: absolute;
+}
+
+.window {
+    width: 100%;
+    height: 100%;
+    min-width: 10px;
+    min-height: 10px;
+    overflow: hidden;
+    position: absolute;
+    flex-direction: column;
+    background-color: var(--color-window-bg);
+    border-width: 1px;
+    border-top-color: var(--color-border-raised-top);
+    border-right-color: var(--color-border-raised-right);
+    border-bottom-color: var(--color-border-raised-bottom);
+    border-left-color: var(--color-border-raised-left);
+    border-radius: var(--radius-sm);
+}
+
+.window.inactive {
+    background-color: var(--color-window-bg-inactive);
+}
+
+.window-content {
+    flex-grow: 1;
+    min-width: 0;
+    min-height: 0;
+    flex-direction: column;
+}
+
+.window-footer {
+    min-height: 24px;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color: var(--color-surface-1);
+    border-top-width: 1px;
+    border-top-color: var(--color-border-neutral);
+}
+
+.window-placeholder-label {
+    white-space: normal;
+}
+
+
+/* ===================================================== */
+/* TITLE BAR */
+/* ===================================================== */
+
+.title-bar {
+    min-height: 22px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 8px;
+    padding-right: 6px;
+    background-color: var(--color-titlebar-bg);
+    border-bottom-width: 1px;
+    border-bottom-color: var(--color-window-frame-shadow);
+    border-top-left-radius: var(--radius-sm);
+    border-top-right-radius: var(--radius-sm);
+}
+
+.window.inactive .title-bar {
+    background-color: var(--color-titlebar-bg-inactive);
+}
+
+.title-bar-left,
+.title-bar-right {
+    flex-direction: row;
+    align-items: center;
+}
+
+.window-icon {
+    width: 12px;
+    height: 12px;
+    min-width: 0;
+    min-height: 0;
+    margin-right: 6px;
+    padding: 0;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.title-bar-text {
+    color: var(--color-titlebar-text);
+    -unity-font-definition: var(--font-serif);
+    font-size: 11px;
+    letter-spacing: 0.8px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 3px 3px 0 3px;
+}
+
+.window.inactive .title-bar-text {
+    color: var(--color-titlebar-text-inactive);
+}
+
+.window-title-button {
+    min-width: 0;
+    min-height: 0;
+    width: 12px;
+    height: 12px;
+    margin: 0;
+    margin-left: 4px;
+    padding: 0;
+    background-color: transparent;
+    color: var(--color-titlebutton-text);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: transparent;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+    border-left-color: transparent;
+    border-radius: var(--radius-xs);
+    transition-property: background-color, border-top-color, border-right-color, border-bottom-color, border-left-color;
+    transition-duration: 0s;
+}
+
+.window-title-button:hover {
+    background-color: var(--color-titlebutton-bg-hover);
+    border-top-color: var(--color-border-raised-top);
+    border-right-color: var(--color-border-raised-right);
+    border-bottom-color: var(--color-border-raised-bottom);
+    border-left-color: var(--color-border-raised-left);
+}
+
+.window-title-button:active,
+.window-title-button:focus {
+    background-color: var(--color-titlebutton-bg-active);
+    border-top-color: var(--color-border-inset-top);
+    border-right-color: var(--color-border-inset-right);
+    border-bottom-color: var(--color-border-inset-bottom);
+    border-left-color: var(--color-border-inset-left);
+}
+
+.window-title-button.close:hover {
+    background-color: var(--color-titlebutton-close-bg-hover);
+    color: var(--color-titlebutton-close-text);
+}
+
+.window-title-button.close:active,
+.window-title-button.close:focus {
+    background-color: var(--color-titlebutton-close-bg-active);
+    color: var(--color-titlebutton-close-text);
+}

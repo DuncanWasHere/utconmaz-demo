@@ -1,0 +1,15 @@
+.crosshair {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+}
+
+.crosshair__arm,
+.crosshair__dot {
+    background-color: var(--hud-readout-text);
+}
+
+.crosshair__dot {
+    border-width: 1px;
+    border-color: var(--hud-lens-black);
+}

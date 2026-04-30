@@ -1,0 +1,176 @@
+:root {
+    /* ===================================================== */
+    /* CORE PALETTE */
+    /* ===================================================== */
+
+    --color-bg-root: rgb(10, 16, 28);
+
+    --color-surface-0: rgb(14, 20, 34);
+    --color-surface-1: rgb(22, 32, 50);
+    --color-surface-2: rgb(32, 46, 70);
+    --color-surface-3: rgb(46, 64, 94);
+
+    --color-surface-inset: rgb(12, 18, 30);
+    --color-surface-raised: rgb(210, 222, 240);
+
+    --color-text: rgb(232, 239, 248);
+    --color-text-strong: rgb(248, 251, 255);
+    --color-text-muted: rgb(174, 188, 208);
+    --color-text-disabled: rgb(116, 128, 146);
+    --color-text-onlight: rgb(20, 28, 42);
+    --color-text-accent: rgb(118, 232, 255);
+
+    --color-accent: rgb(90, 204, 255);
+    --color-accent-soft: rgb(150, 226, 255);
+    --color-focus-ring: rgb(196, 244, 255);
+
+    --color-selection: rgb(56, 92, 154);
+    --color-selection-hover: rgb(72, 112, 178);
+
+    --color-separator: rgb(58, 74, 102);
+    --color-shadow: rgb(8, 10, 18);
+
+    /* ===================================================== */
+    /* BEVEL */
+    /* ===================================================== */
+
+    --color-bevel-light: rgb(238, 244, 255);
+    --color-bevel-mid: rgb(138, 158, 190);
+    --color-bevel-dark: rgb(42, 56, 82);
+    --color-bevel-deep: rgb(18, 26, 40);
+
+    /* Raised surface */
+    --color-border-raised-top: var(--color-bevel-light);
+    --color-border-raised-left: var(--color-bevel-light);
+    --color-border-raised-right: var(--color-bevel-dark);
+    --color-border-raised-bottom: var(--color-bevel-dark);
+
+    /* Inset surface: reversed */
+    --color-border-inset-top: var(--color-bevel-deep);
+    --color-border-inset-left: var(--color-bevel-deep);
+    --color-border-inset-right: var(--color-bevel-mid);
+    --color-border-inset-bottom: var(--color-bevel-mid);
+
+    /* Neutral outline / separators */
+    --color-border-neutral: var(--color-bevel-mid);
+
+    /* ===================================================== */
+    /* CONTROLS */
+    /* ===================================================== */
+
+    --color-control-bg: rgb(34, 48, 74);
+    --color-control-bg-hover: rgb(46, 62, 92);
+    --color-control-bg-active: rgb(24, 34, 54);
+    --color-control-bg-disabled: rgb(24, 30, 42);
+
+    --color-control-text: var(--color-text);
+    --color-control-text-disabled: var(--color-text-disabled);
+
+    --color-input-bg: rgb(14, 20, 32);
+    --color-input-bg-hover: rgb(18, 26, 40);
+    --color-input-bg-focus: rgb(20, 30, 48);
+    --color-input-text: var(--color-text);
+
+    /* ===================================================== */
+    /* WINDOWS / TITLEBARS */
+    /* ===================================================== */
+
+    --color-window-bg: var(--color-surface-1);
+    --color-window-bg-inactive: rgb(18, 24, 38);
+
+    --color-titlebar-bg: rgb(30, 46, 74);
+    --color-titlebar-bg-inactive: rgb(26, 34, 50);
+    --color-titlebar-text: var(--color-text-strong);
+    --color-titlebar-text-inactive: var(--color-text-muted);
+
+    --color-window-frame-highlight: var(--color-bevel-light);
+    --color-window-frame-shadow: var(--color-bevel-dark);
+
+    /* ===================================================== */
+    /* TITLEBAR BUTTONS */
+    /* ===================================================== */
+
+    --color-titlebutton-bg: transparent;
+    --color-titlebutton-bg-hover: rgb(58, 78, 112);
+    --color-titlebutton-bg-active: rgb(36, 50, 76);
+    --color-titlebutton-text: var(--color-text-strong);
+
+    --color-titlebutton-close-bg-hover: rgb(196, 72, 96);
+    --color-titlebutton-close-bg-active: rgb(150, 50, 72);
+    --color-titlebutton-close-text: rgb(255, 244, 246);
+
+    /* ===================================================== */
+    /* MENUS / POPUPS */
+    /* ===================================================== */
+
+    --color-menu-bg: rgb(20, 28, 44);
+    --color-menu-text: var(--color-text);
+    --color-menu-item-hover: rgb(44, 62, 94);
+    --color-menu-item-active: rgb(30, 44, 68);
+    --color-menu-separator: var(--color-separator);
+
+    /* ===================================================== */
+    /* LISTS / TABLES */
+    /* ===================================================== */
+
+    --color-list-bg: rgb(14, 20, 34);
+    --color-row-odd: rgb(18, 26, 42);
+    --color-row-even: rgb(22, 30, 48);
+    --color-row-hover: rgb(34, 48, 74);
+    --color-row-selected: rgb(56, 92, 154);
+    --color-row-selected-hover: rgb(72, 112, 178);
+
+    /* ===================================================== */
+    /* TASKBAR / TRAY / NOTIFICATIONS */
+    /* ===================================================== */
+
+    --color-taskbar-bg: rgb(24, 34, 54);
+    --color-taskbar-highlight: rgb(54, 74, 108);
+    --color-taskbar-text: var(--color-text);
+
+    --color-tray-item-hover: rgb(44, 60, 88);
+    --color-tray-item-active: rgb(28, 40, 62);
+
+    --color-notification-bg: rgb(22, 30, 48);
+    --color-notification-border: var(--color-border-neutral);
+    --color-notification-title: var(--color-text-strong);
+    --color-notification-text: var(--color-text);
+
+    /* ===================================================== */
+    /* DECORATIVE TONES */
+    /* ===================================================== */
+
+    --color-glow-soft: rgba(150, 228, 255, 0.14);
+    --color-glow-strong: rgba(150, 228, 255, 0.26);
+
+    --radius-xs: 2px;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+
+    --font-serif: url("../../../../Fonts/CenturySchL-Roma.otf");
+    --font-serif-bold: url("../../../../Fonts/CenturySchL-Bold.otf");
+    --font-serif-ital: url("../../../../Fonts/CenturySchL-Ital.otf");
+    --font-serif-bold-ital: url("../../../../Fonts/CenturySchL-BoldItal.otf");
+    
+    --font-serif2: url("../../../../Fonts/Palatino.ttf");
+    
+    --font-monospace: url("../../../../Fonts/VGA437.ttf");
+
+    --os-logo: url("../../../../Textures/Interface/Computers/System/AdaOSLogo.png");
+
+    --wallpaper: url("../../../../Textures/Interface/Computers/System/AdaOsDefaultWallpaper.png");
+    --default-user-icon: url("../../../../Textures/Interface/Computers/Icons/Users/Default.png");
+
+    --icon-file-default: url("../../../../Textures/Interface/Computers/Icons/FileDefault.png");
+    --icon-folder: url("../../../../Textures/Interface/Computers/Icons/Folder.png");
+    --icon-start-menu: url("../../../../Textures/Interface/Computers/Icons/StartMenu.png");
+    --icon-power: url("../../../../Textures/Interface/Computers/System/Power.png");
+    --icon-new-user: url("../../../../Textures/Interface/Computers/System/NewUser.png");
+    --icon-notification-center-read: url("../../../../Textures/Interface/Computers/Icons/NotificationCenterRead.png");
+    --icon-notification-center-unread: url("../../../../Textures/Interface/Computers/Icons/NotificationCenterUnread.png");
+    --icon-network-status-offline: url("../../../../Textures/Interface/Computers/Icons/NetworkStatusOffline.png");
+    --icon-network-status-online: url("../../../../Textures/Interface/Computers/Icons/NetworkStatusOnline.png");
+    
+    --cursor-select: url("../../../../Textures/Interface/Computers/Cursors/Dark/Select.png");
+    --cursor-text-select:  url("../../../../Textures/Interface/Computers/Cursors/Dark/TextSelect.png");
+}

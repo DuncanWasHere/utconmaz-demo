@@ -1,0 +1,44 @@
+:root {
+    --font-sans: url("../../Fonts/IBMPlexSans.ttf");
+    --font-sans-ital: url("../../Fonts/IBMPlexSans-Italic.ttf");
+
+    --font-serif: url("../../Fonts/CenturySchoolbook.otf");
+    --font-serif-bold: url("../../Fonts/CenturySchoolbook-Bold.otf");
+    --font-serif-ital: url("../../Fonts/CenturySchoolbook-Italic.otf");
+    --font-serif-bold-ital: url("../../Fonts/CenturySchoolbook-Bold-Italic.otf");
+
+    --font-display: url("../../Fonts/Michroma.ttf");
+    --font-typewriter: url("../../Fonts/SpecialElite.ttf");
+    --font-machine: url("../../Fonts/OCRA.otf");
+    --font-legacy: url("../../Fonts/VGA437.ttf");
+
+    --ui-font: var(--font-sans);
+    --ui-font-ital: var(--font-sans-ital);
+
+    --ui-font-document: var(--font-serif);
+    --ui-font-document-bold: var(--font-serif-bold);
+    --ui-font-document-ital: var(--font-serif-ital);
+    --ui-font-document-bold-ital: var(--font-serif-bold-ital);
+
+    --ui-font-display: var(--font-display);
+    --ui-font-typewriter: var(--font-typewriter);
+    --ui-font-machine: var(--font-machine);
+    --ui-font-legacy: var(--font-legacy);
+
+    --text-xs: 8px;
+    --text-sm: 10px;
+    --text-md: 16px;
+    --text-lg: 18px;
+    --text-xl: 24px;
+    --text-xxl: 32px;
+    --text-title: 48px;
+
+    --line-tight: 1.05;
+    --line-normal: 1.25;
+    --line-loose: 1.45;
+
+    --tracking-tight: 0px;
+    --tracking-normal: 1px;
+    --tracking-wide: 2px;
+    --tracking-wider: 4px;
+}

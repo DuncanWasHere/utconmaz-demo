@@ -1,0 +1,124 @@
+.prompt-stack {
+    --prompt-frame-color: #d8ddd4cc;
+    --prompt-connector-color: #d8ddd4b8;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    display: none;
+}
+
+.prompt-stack__frame-layer,
+.prompt-stack__line-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.prompt-stack__target-frame,
+.prompt-stack__connector {
+    --prompt-frame-color: #d8ddd4cc;
+    --prompt-connector-color: #d8ddd4b8;
+}
+
+.prompt-stack__frame-label-shell {
+    position: absolute;
+    left: 0;
+    top: 0;
+    min-height: 18px;
+    padding: 0;
+    justify-content: center;
+    background-color: #17181bcc;
+    border-top-width: 1px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 1px;
+    border-top-color: #d8ddd499;
+    border-right-color: #050507cc;
+    border-bottom-color: #050507cc;
+    border-left-color: #d8ddd499;
+}
+
+.prompt-stack__frame-label {
+    -unity-font-definition: var(--ui-font-typewriter);
+    color: #d8ddd4;
+    font-size: 9px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-left;
+}
+
+.prompt-stack__container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    max-width: 320px;
+    align-items: flex-start;
+}
+
+.prompt-row {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 3px;
+}
+
+.prompt-row__keycap {
+    min-width: 23px;
+    height: 17px;
+    justify-content: center;
+    align-items: center;
+    margin-right: 4px;
+    padding: 1px 4px;
+    overflow: hidden;
+    background-color: var(--hud-bezel-bg-raised);
+    border-top-width: 1px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 1px;
+    border-top-color: var(--hud-bezel-border-light);
+    border-right-color: var(--hud-bezel-border-dark);
+    border-bottom-color: var(--hud-bezel-border-dark);
+    border-left-color: var(--hud-bezel-border-light);
+}
+
+.prompt-row__progress {
+    --prompt-progress-stroke-color: #efe8c8cc;
+    --prompt-progress-fill-color: #efe8c84d;
+    position: absolute;
+    left: 2px;
+    top: 1px;
+    right: 5px;
+    bottom: 1px;
+    background-color: transparent;
+}
+
+.prompt-row__binding {
+    -unity-font-definition: var(--ui-font-typewriter);
+    color: var(--hud-readout-text);
+    font-size: 8px;
+    -unity-text-align: middle-center;
+}
+
+.prompt-row__label-shell {
+    min-height: 16px;
+    justify-content: center;
+    background-color: var(--hud-lcd-bg);
+    border-top-width: 2px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 2px;
+    border-top-color: var(--hud-lcd-glass-shadow);
+    border-right-color: var(--hud-lcd-glass-bright);
+    border-bottom-color: var(--hud-lcd-glass-bright);
+    border-left-color: var(--hud-lcd-glass-shadow);
+    padding: 1px 4px 1px 4px;
+}
+
+.prompt-row__label {
+    -unity-font-definition: var(--ui-font-typewriter);
+    color: var(--hud-lcd-text);
+    font-size: 10px;
+    -unity-text-align: middle-left;
+    padding: 0;
+    margin: 0;
+}

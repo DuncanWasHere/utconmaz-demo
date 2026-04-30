@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e39338049374ddf9d3611e72504662e, type: 3}
+  m_Name: LainPc
+  m_EditorClassIdentifier: Utconmaz.Computers::Utconmaz.Computers.NetworkDevice
+  hostName: 
+  dnsHostNames: []
+  forwardingEnabled: 0
+  onlineByDefault: 0
+  startupPrograms:
+  - programId: DhcpClient
+    arguments: []
+  prefersPublicAddress: 0
+  gatewayCandidate: 0
+  storageMedia:
+  - {fileID: 11400000, guid: c02ae532219e1b648906a7a6ffa582d4, type: 2}
+  connections:
+  - device: {fileID: 11400000, guid: 04183d0d4bbcbdc45a21b771792f5ccb, type: 2}
+    pointToPoint: 0
+    segmentLabel: L2A
+  authorizedSshUsers: []
+  downstreamRate: 100000000
+  upstreamRate: 100000000
+  interfaceLatency: 0
+  transitRate: 0
+  transitLatency: 0
+  generationSeed: 932ca22e950063c4daa945a91da525c5

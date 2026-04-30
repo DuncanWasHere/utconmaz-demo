@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db238340001b416b94444d58987aa0d6, type: 3}
+  m_Name: WoodImpactSurface
+  m_EditorClassIdentifier: Utconmaz.Core::Utconmaz.Core.ImpactSurface
+  physicsMaterial: {fileID: 13400000, guid: 73a7935cd3bd52a4e9131400492e9e50, type: 2}
+  decalTexture: {fileID: 2800000, guid: 074142fe32dffb94a906f2a4ae4f167c, type: 3}
+  impactEffectPrefab: {fileID: 1031560401822814, guid: e0ab2fad8f4d5404eab118e5a01e03b2, type: 3}
+  impactSounds: []
+  footstepSounds:
+  - {fileID: 8300000, guid: 04e4402f821e6471094d05dd86ce31bf, type: 3}
+  - {fileID: 8300000, guid: 3b1990ebab39340b1b5b9868797919fc, type: 3}
+  - {fileID: 8300000, guid: fca8f0e6e6dee4a74ad60a9818eaa84e, type: 3}
+  - {fileID: 8300000, guid: 0014d196cabeb47c090691ff38da85fa, type: 3}
+  - {fileID: 8300000, guid: 83a657a7bb8d34d32925009e759abc8c, type: 3}
+  - {fileID: 8300000, guid: c8fb00ca048674372b2223b7378f4460, type: 3}
+  - {fileID: 8300000, guid: 6355f914973924103b21e248444ecfb5, type: 3}
+  - {fileID: 8300000, guid: 14473cf0621f64832b30c822c759815e, type: 3}
+  landingSounds:
+  - {fileID: 8300000, guid: 989c645726cca46c090eaf9f914579ed, type: 3}
+  minSize: 0.1
+  maxSize: 0.15
+  lifetime: 60

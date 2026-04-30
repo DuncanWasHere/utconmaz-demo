@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/ComputerCommon.uss" />
+    <Style src="../Styles/WebBrowserWindow.uss" />
+
+    <ui:VisualElement name="browser-root" class="browser-root">
+        <ui:VisualElement class="browser-toolbar window-panel border-bottom">
+            <ui:Button name="browser-back" class="browser-nav-button" text="←" />
+            <ui:TextField name="browser-address" class="browser-address" />
+            <ui:Button name="browser-go" class="browser-go-button" text="GO" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="browser-titlebar surface-0 border-bottom">
+            <ui:Label name="browser-title" class="browser-title text-strong text-sm" text="Browser" />
+            <ui:Label name="browser-status" class="browser-status text-muted text-sm" text="ENTER ADDRESS." />
+        </ui:VisualElement>
+
+        <ui:ScrollView name="browser-page-scroll" class="browser-page-scroll surface-0 bevel-inset">
+            <ui:VisualElement name="browser-page-host" class="browser-page-host" />
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

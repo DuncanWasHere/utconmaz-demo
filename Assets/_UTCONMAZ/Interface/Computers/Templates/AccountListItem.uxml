@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement name="login-account-item-root" class="login-account-item soft-row">
+        <ui:VisualElement name="login-account-item-icon" class="login-account-item-icon window-panel-dark border" />
+        <ui:VisualElement name="login-account-item-text-column" class="login-account-item-text-column">
+            <ui:Label name="login-account-item-name" text="Account Name" class="text-muted" />
+        </ui:VisualElement>
+        <ui:Button name="login-account-item-open" text="→" class="icon-button" />
+    </ui:VisualElement>
+</ui:UXML>

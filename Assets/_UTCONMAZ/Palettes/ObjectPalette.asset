@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf7b2d35feb9455aac950068c186fe45, type: 3}
+  m_Name: ObjectPalette
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Utconmaz.Core.ObjectPalette
+  entries:
+  - enabled: 1
+    label: AmbushTestNPC
+    prefab: {fileID: 1697549230158705230, guid: 1752ec00fb807d741b88e4d181959422, type: 3}
+    angle: {x: 0, y: 0, z: 0}
+    angleRandom: {x: 0, y: 0, z: 0}
+    sink: 0
+    sinkRandom: 0
+    scale: 1
+    scaleRandom: 0
+    conformToSlope: 1
+  - enabled: 1
+    label: DialogueTestNPC
+    prefab: {fileID: 1697549230158705230, guid: a015f1d9b696bf942a007ba126b4d49a, type: 3}
+    angle: {x: 0, y: 0, z: 0}
+    angleRandom: {x: 0, y: 360, z: 0}
+    sink: 0
+    sinkRandom: 0
+    scale: 1
+    scaleRandom: 0
+    conformToSlope: 1
+  - enabled: 1
+    label: EnemyTestNPC
+    prefab: {fileID: 1697549230158705230, guid: d317bc9444b3b5f42bfc9059147de308, type: 3}
+    angle: {x: 0, y: 0, z: 0}
+    angleRandom: {x: 0, y: 0, z: 0}
+    sink: 0
+    sinkRandom: 0
+    scale: 1
+    scaleRandom: 0
+    conformToSlope: 1
+  - enabled: 1
+    label: FollowTestNPC
+    prefab: {fileID: 1697549230158705230, guid: d19b50e7b9332c54cbd4500e7ddc9824, type: 3}
+    angle: {x: 0, y: 0, z: 0}
+    angleRandom: {x: 0, y: 0, z: 0}
+    sink: 0
+    sinkRandom: 0
+    scale: 1
+    scaleRandom: 0
+    conformToSlope: 1
+  - enabled: 1
+    label: GuardTestNPC
+    prefab: {fileID: 1697549230158705230, guid: b36fcf68440a86747a89e79c7df44f52, type: 3}
+    angle: {x: 0, y: 0, z: 0}
+    angleRandom: {x: 0, y: 0, z: 0}
+    sink: 0
+    sinkRandom: 0
+    scale: 1
+    scaleRandom: 0
+    conformToSlope: 1
+  - enabled: 1
+    label: PatrolTestNPC
+    prefab: {fileID: 1697549230158705230, guid: 7c8763b404d71cf4d84f14b7b11210fb, type: 3}
+    angle: {x: 0, y: 0, z: 0}
+    angleRandom: {x: 0, y: 0, z: 0}
+    sink: 0
+    sinkRandom: 0
+    scale: 1
+    scaleRandom: 0
+    conformToSlope: 1
+  - enabled: 1
+    label: SandboxTestNPC
+    prefab: {fileID: 1697549230158705230, guid: d11db81d76ba43a4d9aa7da62ba5db28, type: 3}
+    angle: {x: 0, y: 0, z: 0}
+    angleRandom: {x: 0, y: 0, z: 0}
+    sink: 0
+    sinkRandom: 0
+    scale: 1
+    scaleRandom: 0
+    conformToSlope: 1

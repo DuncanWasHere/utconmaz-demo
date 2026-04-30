@@ -1,0 +1,232 @@
+/* ==========================================================================
+   Utilities
+   --------------------------------------------------------------------------
+   Single-purpose helpers.
+   Keep this small. No component styling and no menu-specific styling.
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   Font families
+   -------------------------------------------------------------------------- */
+
+.font-ui {
+    -unity-font-definition: var(--ui-font);
+}
+
+.font-ui-ital {
+    -unity-font-definition: var(--ui-font-ital);
+}
+
+.font-display {
+    -unity-font-definition: var(--ui-font-display);
+}
+
+.font-document {
+    -unity-font-definition: var(--ui-font-document);
+}
+
+.font-document-bold {
+    -unity-font-definition: var(--ui-font-document-bold);
+}
+
+.font-document-ital {
+    -unity-font-definition: var(--ui-font-document-ital);
+}
+
+.font-typewriter {
+    -unity-font-definition: var(--ui-font-typewriter);
+}
+
+.font-machine {
+    -unity-font-definition: var(--ui-font-machine);
+}
+
+.font-legacy {
+    -unity-font-definition: var(--ui-font-legacy);
+}
+
+
+/* --------------------------------------------------------------------------
+   Font sizes
+   -------------------------------------------------------------------------- */
+
+.text-xs {
+    font-size: var(--text-xs);
+}
+
+.text-sm {
+    font-size: var(--text-sm);
+}
+
+.text-md {
+    font-size: var(--text-md);
+}
+
+.text-lg {
+    font-size: var(--text-lg);
+}
+
+.text-xl {
+    font-size: var(--text-xl);
+}
+
+.text-xxl {
+    font-size: var(--text-xxl);
+}
+
+.text-title {
+    font-size: var(--text-title);
+}
+
+
+/* --------------------------------------------------------------------------
+   Text color
+   -------------------------------------------------------------------------- */
+
+.text {
+    color: var(--ui-text);
+}
+
+.text-strong {
+    color: var(--ui-text-strong);
+}
+
+.text-muted {
+    color: var(--ui-text-muted);
+}
+
+.text-faint {
+    color: var(--ui-text-faint);
+}
+
+.text-inverted {
+    color: var(--ui-text-inverted);
+}
+
+.text-disabled {
+    color: var(--ui-text-disabled);
+}
+
+.text-primary {
+    color: var(--ui-primary);
+}
+
+.text-secondary {
+    color: var(--ui-secondary);
+}
+
+.text-active {
+    color: var(--ui-active);
+}
+
+.text-inactive {
+    color: var(--ui-inactive);
+}
+
+.text-danger {
+    color: var(--ui-danger);
+}
+
+.text-warning {
+    color: var(--ui-warning);
+}
+
+.text-success {
+    color: var(--ui-success);
+}
+
+.text-info {
+    color: var(--ui-info);
+}
+
+
+/* --------------------------------------------------------------------------
+   Semantic emphasis
+   -------------------------------------------------------------------------- */
+
+.title {
+    -unity-font-definition: var(--ui-font-display);
+    color: var(--ui-text-strong);
+    font-size: var(--text-title);
+    -unity-text-align: middle-left;
+}
+
+.heading {
+    -unity-font-definition: var(--ui-font-display);
+    color: var(--ui-text-strong);
+    font-size: var(--text-xl);
+    -unity-text-align: middle-left;
+}
+
+.subheading {
+    -unity-font-definition: var(--ui-font-machine);
+    color: var(--ui-primary);
+    font-size: var(--text-md);
+    -unity-text-align: middle-left;
+}
+
+.caption {
+    color: var(--ui-text-muted);
+    font-size: var(--text-sm);
+}
+
+.microcopy {
+    color: var(--ui-text-faint);
+    font-size: var(--text-xs);
+}
+
+
+/* --------------------------------------------------------------------------
+   Widths
+   -------------------------------------------------------------------------- */
+
+.width-sm {
+    width: var(--width-menu-sm);
+}
+
+.width-md {
+    width: var(--width-menu-md);
+}
+
+.width-lg {
+    width: var(--width-menu-lg);
+}
+
+.width-full {
+    width: 100%;
+}
+
+.height-full {
+    height: 100%;
+}
+
+
+/* --------------------------------------------------------------------------
+   Opacity
+   -------------------------------------------------------------------------- */
+
+.opacity-faint {
+    opacity: 0.35;
+}
+
+.opacity-muted {
+    opacity: 0.6;
+}
+
+.opacity-full {
+    opacity: 1;
+}
+
+
+/* --------------------------------------------------------------------------
+   Overflow
+   -------------------------------------------------------------------------- */
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.overflow-visible {
+    overflow: visible;
+}

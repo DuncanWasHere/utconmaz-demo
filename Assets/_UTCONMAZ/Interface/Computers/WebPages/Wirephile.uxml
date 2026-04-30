@@ -1,0 +1,97 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../Styles/ComputerCommon.uss" />
+    <Style src="../Styles/Wirephile.uss" />
+
+    <ui:VisualElement class="warez-page">
+        <ui:VisualElement class="warez-top-strip">
+            <ui:Label class="warez-top-strip-text" text="*** WIREPHILE 2003 *** SNDZ / APPZ / CRACKZ / DIRECT DL / NO WAIT / NO BS / BEST VIEWED AT 800x600 ***" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="warez-hero">
+            <ui:VisualElement class="warez-hero-copy">
+                <ui:Label class="warez-kicker" text="FILE EXCHANGE / UNOFFICIAL ARCHIVE / 2003" />
+                <ui:Label class="warez-title" text="wirephile // sndz + appz + crackz" />
+                <ui:Label class="warez-subtitle" text="totally real high speed direct download mirror for scene releases and rare snd files // no fake files // no snitches // no corporate trash" />
+                <ui:Label class="warez-tagline" text=":: YOU WANT IT? WE GOT IT. ::" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="warez-nav">
+                <computer:BrowserHyperlink
+                    class="warez-nav-link"
+                    text="[ home ]"
+                    href="/" />
+                <computer:BrowserHyperlink
+                    class="warez-nav-link"
+                    text="[ featured dl ]"
+                    href="/downloads/Linkin Park - Crawling.snd"
+                    download="true" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="warez-columns">
+            <ui:VisualElement class="warez-column warez-column-main">
+                <ui:Label class="warez-section-title" text="*** featured snd ***" />
+
+                <ui:VisualElement class="warez-card">
+                    <ui:Label class="warez-card-title" text="linkin park - crawling" />
+                    <ui:Label class="warez-card-meta" text="3.6 MB / stereo snd / verified by uploader xX_djp155_Xx" />
+                    <ui:Label class="warez-card-body" text="guaranteed clean real studio rip. no fake. no speech intro. no ad. direct scene mirror. click fast before delete." />
+                    <computer:BrowserHyperlink
+                        class="warez-download-link"
+                        text="))) download linkin park - crawling.snd ((("
+                        href="/downloads/Linkin Park - Crawling.snd"
+                        download="true" />
+                </ui:VisualElement>
+
+                <ui:Label class="warez-section-title" text="*** other hot files ***" />
+
+                <ui:VisualElement class="warez-link-list">
+                    <computer:BrowserHyperlink
+                        class="warez-file-link"
+                        text="wamp 2.91 full.exe"
+                        href="/downloads/wamp 2.91 full.exe"
+                        download="true" />
+                    <computer:BrowserHyperlink
+                        class="warez-file-link"
+                        text="devilszip99 crack.exe"
+                        href="/downloads/devilszip99 crack.exe"
+                        download="true" />
+                    <computer:BrowserHyperlink
+                        class="warez-file-link"
+                        text="scene_readme.txt"
+                        href="/downloads/scene_readme.txt"
+                        download="true" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="warez-mini-box">
+                    <ui:Label class="warez-mini-title" text="file rules" />
+                    <ui:Label class="warez-mini-text" text="1. dont ask dumb questions&#10;2. if a file says verified it is probably real&#10;3. if its fake that is not my fault&#10;4. no crying in guestbook&#10;5. no asking dumb questionzzz!! ;)" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="warez-column warez-column-side">
+                <ui:Label class="warez-section-title" text="*** news ***" />
+                <ui:Label class="warez-news" text="03/07/03 - more mirrors online after last takedown&#10;03/06/03 - shout out to anglezwomb&#10;03/05/03 - if a file says verified, it probably is&#10;03/04/03 - guestbook wiped by hater lol" />
+
+                <ui:Label class="warez-section-title" text="*** site info ***" />
+                <ui:Label class="warez-news" text="all files hosted by random cool person on the net (not mE L0L NOT.TODAY.FBI). click a listing to open the direct file resource in your browser." />
+
+                <ui:VisualElement class="warez-mini-box">
+                    <ui:Label class="warez-mini-title" text="awards" />
+                    <ui:Label class="warez-mini-text" text="TOP 5 SND SITE ??&#10;COOL LINK OF THE WEEK ??&#10;100% LEGIT SEXY DESKTOP ??" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="warez-mini-box">
+                    <ui:Label class="warez-mini-title" text="stats" />
+                    <ui:Label class="warez-mini-text" text="online now: 08&#10;files mirrored: 143&#10;last update: 3 mins ago&#10;web ring rank: #12" />
+                </ui:VisualElement>
+
+                <ui:Label class="warez-warning" text="!!WARNING: some snd uploads may be mislabeled by uploader. download at ur own risk." />
+
+                <ui:VisualElement class="warez-footer-line">
+                    <ui:Label class="warez-footer-text" text="best viewed with 800x600 / no java / no qixview / no corpo sellout browser" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

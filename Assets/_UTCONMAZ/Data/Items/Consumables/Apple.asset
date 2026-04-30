@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ce5787f27a054a45b65eef5d00edcf8, type: 3}
+  m_Name: Apple
+  m_EditorClassIdentifier: Assembly-CSharp::Items.ConsumableItem
+  id: apple
+  displayName:
+    m_TableReference:
+      m_TableCollectionName: GUID:23945bcdc52d47f42b45196dbfbcebbb
+    m_TableEntryReference:
+      m_KeyId: 3774981443178496
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  description:
+    m_TableReference:
+      m_TableCollectionName: GUID:23945bcdc52d47f42b45196dbfbcebbb
+    m_TableEntryReference:
+      m_KeyId: 3775026041212928
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  icon: {fileID: 0}
+  model: {fileID: 7861206081329920295, guid: 078ae21d36809b04aabad2f99fd09e69, type: 3}
+  weight: 0
+  value: 0
+  stackSize: 1
+  references:
+    version: 2
+    RefIds: []

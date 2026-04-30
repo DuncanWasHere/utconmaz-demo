@@ -1,0 +1,16 @@
+{
+  "name": "Utconmaz.World",
+  "rootNamespace": "Utconmaz.World",
+  "references": [
+    "GUID:df1561d9cbd15c84b85d9d57e2b913cb"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

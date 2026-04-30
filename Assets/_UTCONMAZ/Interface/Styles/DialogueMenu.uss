@@ -1,0 +1,176 @@
+.dialogue-overlay {
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: stretch;
+    background-color: rgba(0, 0, 0, 0.0);
+}
+
+.dialogue-column {
+    position: absolute;
+    right: 64px;
+    top: 48px;
+    bottom: 48px;
+    width: 540px;
+
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
+    padding-right: 18px;
+
+    background-color: rgba(0, 0, 0, 0.74);
+    border-top-color: rgba(220, 220, 220, 0.14);
+    border-bottom-color: rgba(220, 220, 220, 0.14);
+    border-left-color: rgba(220, 220, 220, 0.10);
+    border-right-color: rgba(220, 220, 220, 0.10);
+}
+
+.conversation-scroll-view {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+
+    background-color: rgba(0, 0, 0, 0.0);
+}
+
+.conversation-scroll-view > .unity-scroll-view__content-container {
+    flex-direction: column;
+    padding-right: 8px;
+}
+
+.conversation-content {
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ---------- Base row ---------- */
+
+.dialogue-row {
+    flex-direction: row;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* ---------- Subtitle / spoken line ---------- */
+
+.subtitle-entry {
+    flex-direction: row;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 4px;
+}
+
+.subtitle-entry.npc {
+    padding-left: 0;
+}
+
+.subtitle-entry.pc {
+    padding-left: 18px;
+}
+
+.subtitle-portrait {
+    width: 78px;
+    min-width: 78px;
+    height: 156px;
+    margin-right: 14px;
+
+    background-color: rgba(255,255,255,0.04);
+    background-repeat: no-repeat;
+    background-position: center center;
+    -unity-background-scale-mode: scale-and-crop;
+
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+
+    border-top-color: rgba(220,220,220,0.18);
+    border-bottom-color: rgba(220,220,220,0.18);
+    border-left-color: rgba(220,220,220,0.10);
+    border-right-color: rgba(220,220,220,0.10);
+}
+
+.subtitle-text-block {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    padding-top: 1px;
+}
+
+.subtitle-line {
+    color: rgb(214, 214, 214);
+    font-size: 18px;
+    white-space: normal;
+    -unity-font-definition: url("../../Fonts/SpecialElite.ttf");
+}
+
+.subtitle-line .speaker {
+    color: rgb(242, 242, 242);
+}
+
+.subtitle-line.pc-text {
+    color: rgb(196, 214, 230);
+}
+
+/* ---------- Response / choice ---------- */
+
+.response-entry {
+    width: 100%;
+    min-height: 28px;
+
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 10px;
+    padding-right: 8px;
+
+    background-color: rgba(0,0,0,0);
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+
+    unity-text-align: upper-left;
+    -unity-text-align: upper-left;
+
+    color: rgb(196, 196, 196);
+    font-size: 18px;
+    -unity-font-definition: url("../../Fonts/SpecialElite.ttf");
+
+    transition-property: background-color, color, translate;
+    transition-duration: 0.08s;
+}
+
+.response-entry:hover {
+    background-color: rgba(255,255,255,0.05);
+    color: rgb(255, 255, 255);
+    translate: 6px 0;
+}
+
+.response-entry.current {
+    color: rgb(220, 220, 220);
+}
+
+.response-prefix {
+    color: rgb(214, 214, 214);
+}
+
+/* ---------- Optional separators ---------- */
+
+.dialogue-gap-small {
+    height: 6px;
+}
+
+.dialogue-gap-medium {
+    height: 12px;
+}
+
+/* ---------- Hide scrollbars unless needed ---------- */
+
+.conversation-scroll-view .unity-scroller--vertical {
+    opacity: 0.55;
+}

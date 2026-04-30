@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce91d5444e1c4da6b1861799e46a7163, type: 3}
+  m_Name: InternetRootHDD
+  m_EditorClassIdentifier: Utconmaz.Computers::Utconmaz.Computers.StorageDevice
+  label: Disk
+  kind: 0
+  removable: 0
+  capacity: 1048576
+  directories:
+  - path: /bin
+    owner: {fileID: 11400000, guid: 68acfe9822aa9b741bba26303d49d145, type: 2}
+    entryPermissions:
+      owner: -1
+      defaults: 0
+    encrypted: 0
+    encryptionKey: 
+  files:
+  - path: /bin/dnsd
+    file: {fileID: 11400000, guid: eb4cc66dd9dab1e4e979189ec870c180, type: 2}
+    owner: {fileID: 11400000, guid: 68acfe9822aa9b741bba26303d49d145, type: 2}
+    entryPermissions:
+      owner: -1
+      defaults: 0
+    encrypted: 0
+    encryptionKey: 

@@ -1,0 +1,257 @@
+/* ==========================================================================
+   Components / Menu
+   --------------------------------------------------------------------------
+   Reusable menu composition components.
+   This is for normal game menus generally, not one specific menu.
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   Menu containers
+   -------------------------------------------------------------------------- */
+
+.menu {
+    background-color: var(--ui-surface);
+    color: var(--ui-text);
+    border-width: var(--border-width);
+    border-top-color: var(--ui-highlight);
+    border-right-color: var(--ui-border);
+    border-bottom-color: var(--ui-border-dark);
+    border-left-color: var(--ui-border);
+    border-radius: var(--radius-sm);
+    padding: var(--space-7);
+}
+
+.menu-compact {
+    padding: var(--space-5);
+}
+
+.menu-wide {
+    width: var(--width-menu-lg);
+}
+
+.menu-medium {
+    width: var(--width-menu-md);
+}
+
+.menu-small {
+    width: var(--width-menu-sm);
+}
+
+.menu-centered {
+    align-self: center;
+}
+
+
+/* --------------------------------------------------------------------------
+   Menu regions
+   -------------------------------------------------------------------------- */
+
+.menu-header {
+    flex-direction: column;
+    margin-bottom: var(--space-6);
+}
+
+.menu-body {
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.menu-footer {
+    flex-direction: column;
+    margin-top: var(--space-6);
+}
+
+.menu-section {
+    flex-direction: column;
+    margin-bottom: var(--space-6);
+}
+
+.menu-section-final {
+    margin-bottom: 0;
+}
+
+.menu-actions {
+    flex-direction: column;
+}
+
+.menu-action {
+    margin-bottom: var(--space-3);
+}
+
+.menu-action-final {
+    margin-bottom: 0;
+}
+
+.menu-actions-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.menu-action-row {
+    margin-right: var(--space-3);
+}
+
+.menu-action-row-final {
+    margin-right: 0;
+}
+
+.menu-option {
+    flex-direction: row;
+    align-items: center;
+    min-height: var(--size-control-lg);
+    padding: var(--space-3) 0;
+    border-bottom-width: var(--border-width);
+    border-bottom-color: var(--ui-border-dark);
+}
+
+.menu-option-final {
+    border-bottom-width: 0;
+}
+
+
+/* --------------------------------------------------------------------------
+   Menu typography
+   -------------------------------------------------------------------------- */
+
+.menu-title {
+    -unity-font-definition: var(--ui-font-display);
+    color: var(--ui-text-strong);
+    font-size: var(--text-xxl);
+    -unity-text-align: middle-left;
+    margin-bottom: var(--space-3);
+}
+
+.menu-title-large {
+    font-size: var(--text-title);
+}
+
+.menu-subtitle {
+    -unity-font-definition: var(--ui-font-machine);
+    color: var(--ui-primary);
+    font-size: var(--text-md);
+    -unity-text-align: middle-left;
+}
+
+.menu-description {
+    color: var(--ui-text-muted);
+    font-size: var(--text-sm);
+    margin-top: var(--space-3);
+}
+
+
+/* --------------------------------------------------------------------------
+   Menu actions
+   -------------------------------------------------------------------------- */
+
+.menu-actions {
+    flex-direction: column;
+}
+
+.menu-actions > Button {
+    margin-bottom: var(--space-3);
+}
+
+.menu-actions-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.menu-actions-row > Button {
+    margin-right: var(--space-3);
+}
+
+.menu-primary-action {
+    background-color: var(--ui-primary-muted);
+    color: var(--ui-text-strong);
+    border-top-color: var(--ui-primary-hover);
+    border-right-color: var(--ui-primary);
+    border-bottom-color: var(--ui-primary-active);
+    border-left-color: var(--ui-primary);
+}
+
+.menu-primary-action:hover {
+    background-color: var(--ui-primary);
+    color: var(--ui-text-strong);
+    border-color: var(--ui-primary-hover);
+}
+
+.menu-danger-action {
+    color: var(--ui-danger);
+}
+
+.menu-danger-action:hover {
+    background-color: var(--ui-danger);
+    color: var(--ui-text-strong);
+    border-color: var(--ui-danger);
+}
+
+
+/* --------------------------------------------------------------------------
+   Menu option rows
+   -------------------------------------------------------------------------- */
+
+.menu-option {
+    flex-direction: row;
+    align-items: center;
+    min-height: var(--size-control-lg);
+    padding: var(--space-3) 0;
+    border-bottom-width: var(--border-width);
+    border-bottom-color: var(--ui-border-dark);
+}
+
+.menu-option-label {
+    flex-grow: 1;
+    color: var(--ui-text);
+    font-size: var(--text-md);
+}
+
+.menu-option-description {
+    color: var(--ui-text-muted);
+    font-size: var(--text-sm);
+    margin-top: var(--space-1);
+}
+
+.menu-option-control {
+    min-width: 180px;
+    margin-left: var(--space-5);
+}
+
+
+/* --------------------------------------------------------------------------
+   Menu status text
+   -------------------------------------------------------------------------- */
+
+.menu-status {
+    color: var(--ui-text-muted);
+    font-size: var(--text-sm);
+}
+
+.menu-status-active {
+    color: var(--ui-active);
+}
+
+.menu-status-warning {
+    color: var(--ui-warning);
+}
+
+.menu-status-danger {
+    color: var(--ui-danger);
+}
+
+
+/* --------------------------------------------------------------------------
+   Menu dividers
+   -------------------------------------------------------------------------- */
+
+.menu-divider {
+    height: var(--border-width);
+    background-color: var(--ui-border);
+    margin: var(--space-5) 0;
+}
+
+.menu-divider-soft {
+    height: var(--border-width);
+    background-color: var(--ui-border-dark);
+    margin: var(--space-4) 0;
+}

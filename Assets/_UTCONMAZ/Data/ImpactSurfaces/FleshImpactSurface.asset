@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db238340001b416b94444d58987aa0d6, type: 3}
+  m_Name: FleshImpactSurface
+  m_EditorClassIdentifier: Utconmaz.Core::Utconmaz.Core.ImpactSurface
+  physicsMaterial: {fileID: 13400000, guid: 44816a51113be50439fae1908986bbee, type: 2}
+  soft: 1
+  decalTexture: {fileID: 2800000, guid: 7ca3348afe492f7478ae6531cdc63414, type: 3}
+  slashDecalTexture: {fileID: 0}
+  impactEffectPrefab: {fileID: 1096893136476370, guid: fe3b9e16882d5e142bc34c5d898aa3d0, type: 3}
+  impactSounds:
+  - {fileID: 8300000, guid: 2b27e06ddbeba9747a779d2258caca05, type: 3}
+  footstepSounds: []
+  landingSounds: []
+  minSize: 0.1
+  maxSize: 0.15
+  lifetime: 60

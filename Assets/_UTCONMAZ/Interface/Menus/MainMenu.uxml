@@ -1,0 +1,44 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+
+    <Style src="../Styles/Common.uss"/>
+    <Style src="../Styles/MainMenu.uss"/>
+
+    <ui:VisualElement name="mainMenuRoot">
+
+        <ui:VisualElement name="backgroundContainer">
+            <ui:VisualElement name="backgroundA"/>
+            <ui:VisualElement name="backgroundB"/>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="bootScreen">
+            <ui:Label name="bootText" class="text-mono text-terminal-boot"/>
+            <ui:VisualElement name="logoSplash">
+                <ui:VisualElement name="logoImage"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="menuLayer">
+
+            <ui:VisualElement name="titleContainer">
+                <ui:Label name="title" text="UTCONMAZ" class="text-title-main"/>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="menu" class="menu-column">
+                <ui:Button name="continueButton" text="CONTINUE" class="menu-button"/>
+                <ui:Button name="newGameButton" text="NEW GAME" class="menu-button"/>
+                <ui:Button name="loadButton" text="LOAD GAME" class="menu-button"/>
+                <ui:Button name="optionsButton" text="OPTIONS" class="menu-button"/>
+                <ui:Button name="quitButton" text="QUIT" class="menu-button"/>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="statusPanel">
+                <ui:Label name="terminalLine" text="> CONNECTING_" class="text-mono text-terminal-prompt"/>
+                <ui:Label name="systemStatus" class="text-mono text-terminal-log"/>
+                <ui:Label name="packetNoise" text="[PACKET LOSS]" class="text-mono text-terminal-warning"/>
+            </ui:VisualElement>
+
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+
+</ui:UXML>

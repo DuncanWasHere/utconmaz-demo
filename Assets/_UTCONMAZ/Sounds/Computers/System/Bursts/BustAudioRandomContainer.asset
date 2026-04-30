@@ -1,0 +1,214 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1233149941 &-8989507168380697085
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_3_{-8989507168380697085}
+  m_AudioClip: {fileID: 8300000, guid: 10fb239e00bbff241a6e85c3c7843fd2, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-7565480629906153739
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_14_{-7565480629906153739}
+  m_AudioClip: {fileID: 8300000, guid: ed1779a14adb029428b4bd460ceadfa4, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-5021864555226974102
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_8_{-5021864555226974102}
+  m_AudioClip: {fileID: 8300000, guid: 0a842f968672cd04d8a1eed585569f19, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-4363381838346953268
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_5_{-4363381838346953268}
+  m_AudioClip: {fileID: 8300000, guid: aa4f8ad60addc6644aba10a49f2efb3f, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3791793712633594159
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_16_{-3791793712633594159}
+  m_AudioClip: {fileID: 8300000, guid: 5306a065e0d3a2b4183249f4a905c04e, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-3570046250247263292
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_7_{-3570046250247263292}
+  m_AudioClip: {fileID: 8300000, guid: 6f4dd02c098ae0249801e8c62cb2c08a, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-2539735750823678861
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_12_{-2539735750823678861}
+  m_AudioClip: {fileID: 8300000, guid: 7d826d43dcd838844802115a08ea167c, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &-1994285473114093863
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_2_{-1994285473114093863}
+  m_AudioClip: {fileID: 8300000, guid: efb107fc215b0d441959998f5e6b8608, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1530954910925262366
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_17_{1530954910925262366}
+  m_AudioClip: {fileID: 8300000, guid: cfac69b5900848341970505a92e6a2ac, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1703978916698726061
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_13_{1703978916698726061}
+  m_AudioClip: {fileID: 8300000, guid: 1aa222e41c6a1d445a78189eadfcd0d3, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &1815017446011200751
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_10_{1815017446011200751}
+  m_AudioClip: {fileID: 8300000, guid: 58a10f26f3ebdbe40bedb69aac00db14, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &2895881795407736996
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_4_{2895881795407736996}
+  m_AudioClip: {fileID: 8300000, guid: 2fae1058b6da2b146b33dafb65be626d, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &5005371984896306570
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_6_{5005371984896306570}
+  m_AudioClip: {fileID: 8300000, guid: d788baa9dbe81e64580108762f22bd5b, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &5691514966009085082
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_11_{5691514966009085082}
+  m_AudioClip: {fileID: 8300000, guid: 5c1c6cc142c3f114688f4eaa78ffc601, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &6390725947419534550
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_9_{6390725947419534550}
+  m_AudioClip: {fileID: 8300000, guid: 382fd647eeb36384ab8e948b2f74595f, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1307931743 &6418180475301049370
+AudioRandomContainer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: BustAudioRandomContainer
+  m_Volume: -2.8
+  m_Pitch: 0
+  m_AutomaticTriggerTime: 6.6
+  m_LoopCount: 1
+  m_VolumeRandomizationRange: {x: 0, y: 0}
+  m_PitchRandomizationRange: {x: 0, y: 0}
+  m_AutomaticTriggerTimeRandomizationRange: {x: -3.2558086, y: 6.511624}
+  m_LoopCountRandomizationRange: {x: 0, y: 0}
+  m_Elements:
+  - {fileID: 7248607697275360888}
+  - {fileID: -1994285473114093863}
+  - {fileID: -8989507168380697085}
+  - {fileID: 2895881795407736996}
+  - {fileID: -4363381838346953268}
+  - {fileID: 5005371984896306570}
+  - {fileID: -3570046250247263292}
+  - {fileID: -5021864555226974102}
+  - {fileID: 6390725947419534550}
+  - {fileID: 1815017446011200751}
+  - {fileID: 5691514966009085082}
+  - {fileID: -2539735750823678861}
+  - {fileID: 1703978916698726061}
+  - {fileID: -7565480629906153739}
+  - {fileID: 7895436546249731977}
+  - {fileID: -3791793712633594159}
+  - {fileID: 1530954910925262366}
+  m_AvoidRepeatingLast: 0
+  m_PlaybackMode: 1
+  m_TriggerMode: 1
+  m_AutomaticTriggerMode: 0
+  m_LoopMode: 0
+  m_VolumeRandomizationEnabled: 0
+  m_PitchRandomizationEnabled: 0
+  m_AutomaticTriggerTimeRandomizationEnabled: 1
+  m_LoopCountRandomizationEnabled: 0
+--- !u!1233149941 &7248607697275360888
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_1_{7248607697275360888}
+  m_AudioClip: {fileID: 8300000, guid: 28158d6321916a44aa2faf4e950539d9, type: 3}
+  m_Volume: 0
+  m_Enabled: 1
+--- !u!1233149941 &7895436546249731977
+AudioContainerElement:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI_PipBoy_BurstStatic_15_{7895436546249731977}
+  m_AudioClip: {fileID: 8300000, guid: 47fa87ef34ed24349af2efedd84f9f0a, type: 3}
+  m_Volume: 0
+  m_Enabled: 1

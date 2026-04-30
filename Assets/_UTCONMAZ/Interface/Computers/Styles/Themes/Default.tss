@@ -1,0 +1,4 @@
+@import url("/Assets/Plugins/Pixel Crushers/Dialogue System/Prefabs/UIToolkit UI Prefabs/Basic/UnityDefaultRuntimeTheme.tss");
+
+@import url("Default.uss");
+VisualElement {}

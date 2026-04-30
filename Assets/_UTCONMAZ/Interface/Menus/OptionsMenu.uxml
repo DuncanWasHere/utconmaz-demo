@@ -1,0 +1,37 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+
+    <Style src="../Styles/Common.uss"/>
+    <Style src="../Styles/OptionsMenu.uss"/>
+
+    <ui:VisualElement class="menu-overlay">
+        <ui:VisualElement name="optionsRoot" class="panel">
+            <ui:Label text="OPTIONS" class="text-section-title"/>
+
+            <ui:VisualElement class="option-row">
+                <ui:Label text="MASTER VOLUME" class="field-label"/>
+                <ui:SliderInt name="masterVolumeSlider" low-value="0" high-value="100" class="option-slider"/>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="option-row">
+                <ui:Label text="MUSIC VOLUME" class="field-label"/>
+                <ui:SliderInt name="musicVolumeSlider" low-value="0" high-value="100" class="option-slider"/>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="option-row">
+                <ui:Label text="SFX VOLUME" class="field-label"/>
+                <ui:SliderInt name="sfxVolumeSlider" low-value="0" high-value="100" class="option-slider"/>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="option-row">
+                <ui:Label text="DISPLAY MODE" class="field-label"/>
+                <ui:DropdownField name="displayModeDropdown" class="option-dropdown"/>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="menu-buttons">
+                <ui:Button name="applyOptionsButton" text="APPLY" class="menu-button"/>
+                <ui:Button name="backOptionsButton" text="BACK" class="menu-button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+
+</ui:UXML>

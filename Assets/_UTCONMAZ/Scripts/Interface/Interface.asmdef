@@ -1,0 +1,26 @@
+{
+    "name": "Utconmaz.Interface",
+    "rootNamespace": "Utconmaz.Interface",
+    "references": [
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+        "GUID:cd0624525ae0db442b9d3d7f27953406",
+        "GUID:25bb11dd35c063e4aa2c7cccc0212586",
+        "GUID:5b8693d8d878ea148824a69df64edfc3",
+        "GUID:f4894cff2c15dcf42b262904d6f5ba39",
+        "GUID:b87c0f0c962e9db4f8b3d993affc05f3",
+        "GUID:b3a79d15c7d6ba64a94d1bb194a13e55",
+        "GUID:df1561d9cbd15c84b85d9d57e2b913cb",
+        "GUID:0b3dca1d87ce7464ea033b44f0a7310c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

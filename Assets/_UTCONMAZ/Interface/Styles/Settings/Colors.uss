@@ -1,0 +1,104 @@
+:root {
+    /* Raw palette
+       Purple identity: 6 distinct colors, not a full ramp.
+       Neutrals carry most structure; purple carries identity and selection.
+    */
+    --color-void: #040308;
+    --color-bakelite: #0b0810;
+    --color-smoked-plastic: #17141d;
+    --color-charcoal-metal: #24232b;
+    --color-gunmetal: #3a3943;
+    --color-dull-steel: #696a73;
+    --color-cold-steel: #a0a1a8;
+    --color-bleached-plastic: #d7d3dc;
+
+    --color-blackberry: #10071a;
+    --color-aubergine: #241233;
+    --color-bruised-violet: #3b2455;
+    --color-signal-violet: #6746a0;
+    --color-lavender: #a58bd8;
+    --color-hot-lavender: #d7c3ff;
+
+    --color-cathode-blue: #426f9e;
+    --color-glass-cyan: #4e9a91;
+    --color-phosphor-green: #70a05a;
+    --color-warning-amber: #b98632;
+    --color-danger-wine: #8b3453;
+    --color-rust-orange: #a7552b;
+
+    /* Semantic surfaces */
+    --ui-bg: var(--color-void);
+    --ui-bg-raised: var(--color-bakelite);
+
+    --ui-panel: var(--color-smoked-plastic);
+    --ui-panel-raised: var(--color-charcoal-metal);
+    --ui-panel-inset: var(--color-bakelite);
+    --ui-panel-deep: var(--color-void);
+    --ui-panel-tab: var(--color-aubergine);
+    --ui-panel-tab-active: var(--color-blackberry);
+    --ui-panel-slot: var(--color-blackberry);
+
+    --ui-surface: var(--ui-panel);
+    --ui-surface-raised: var(--ui-panel-raised);
+    --ui-surface-sunken: var(--ui-panel-inset);
+    --ui-surface-selected: var(--color-bruised-violet);
+    --ui-surface-disabled: var(--color-charcoal-metal);
+
+    --ui-overlay: #040308bf;
+    --ui-overlay-soft: #0b0810b3;
+    --ui-overlay-strong: #040308e8;
+
+    /* Semantic linework */
+    --ui-outline-outer: var(--color-gunmetal);
+    --ui-outline-bright: var(--color-cold-steel);
+    --ui-outline-inner: var(--color-signal-violet);
+    --ui-outline-inner-muted: var(--color-bruised-violet);
+    --ui-outline-soft: var(--color-charcoal-metal);
+
+    --ui-border: var(--ui-outline-inner-muted);
+    --ui-border-light: var(--ui-outline-bright);
+    --ui-border-dark: var(--ui-outline-soft);
+    --ui-border-disabled: var(--color-gunmetal);
+    --ui-border-active: var(--color-hot-lavender);
+    --ui-border-focused: var(--color-hot-lavender);
+    --ui-highlight: var(--color-hot-lavender);
+
+    /* Text */
+    --ui-text: var(--color-bleached-plastic);
+    --ui-text-strong: var(--color-hot-lavender);
+    --ui-text-muted: var(--color-cold-steel);
+    --ui-text-faint: var(--color-dull-steel);
+    --ui-text-active: var(--color-hot-lavender);
+    --ui-text-inverted: var(--color-blackberry);
+    --ui-text-disabled: var(--color-gunmetal);
+
+    /* State / intent */
+    --ui-primary: var(--color-lavender);
+    --ui-primary-muted: var(--color-signal-violet);
+    --ui-primary-hover: var(--color-hot-lavender);
+    --ui-primary-active: var(--color-bruised-violet);
+
+    --ui-secondary: var(--color-cathode-blue);
+    --ui-active: var(--color-hot-lavender);
+    --ui-inactive: var(--color-dull-steel);
+
+    --ui-danger: var(--color-danger-wine);
+    --ui-danger-muted: #451827;
+    --ui-warning: var(--color-warning-amber);
+    --ui-success: var(--color-glass-cyan);
+    --ui-success-muted: #24544f;
+    --ui-info: var(--color-cathode-blue);
+
+    --ui-selection-bg: var(--color-bruised-violet);
+    --ui-selection-text: var(--ui-text-active);
+
+    /* Meters */
+    --ui-health: var(--color-danger-wine);
+    --ui-health-preview: #451827;
+    --ui-stamina: var(--color-cathode-blue);
+    --ui-stamina-preview: #233d5c;
+    --ui-segment-empty: var(--color-blackberry);
+    --ui-meter-track: var(--color-bakelite);
+
+    --ui-hud-opacity: 1;
+}

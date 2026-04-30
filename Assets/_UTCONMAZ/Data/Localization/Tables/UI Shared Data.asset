@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UI
+  m_TableCollectionNameGuidString: 23945bcdc52d47f42b45196dbfbcebbb
+  m_Entries:
+  - m_Id: 17670669094912
+    m_Key: stats.health.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17729171247104
+    m_Key: stats.maxhealth.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17768543178752
+    m_Key: stats.speed.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17612611538944
+    m_Key: stats.chemistry.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 408541220864
+    m_Key: stats.computers.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1146499649536
+    m_Key: stats.mechanics.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1242591154176
+    m_Key: stats.survival.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 43986449616896
+    m_Key: player.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3774981443178496
+    m_Key: items.apple.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3775026041212928
+    m_Key: "items.apple.description\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24152967992332288
+    m_Key: items.weapons.gun.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24153004054958080
+    m_Key: items.weapons.gun.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24798224526364672
+    m_Key: interactions.use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24798773149716480
+    m_Key: interactions.power_on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24799174867570688
+    m_Key: interactions.power_off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24840474002214912
+    m_Key: interactions.computer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34235458866401280
+    m_Key: interactions.take
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34235526528913408
+    m_Key: interactions.equip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34237208402874368
+    m_Key: items.weapons.pistol.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34237767893667840
+    m_Key: items.weapons.pistol.description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34544026056413184
+    m_Key: interactions.talk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34544157195522048
+    m_Key: characters.names.default
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34749235810553856
+    m_Key: items.ammo.10mm.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34749283629813760
+    m_Key: items.magazines.10mm.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34749329024765952
+    m_Key: items.weapons.10mm_pistol.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34749552644083712
+    m_Key: items.weapons.10mm_pistol.description
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6210173006818050340
+  references:
+    version: 2
+    RefIds:
+    - rid: 6210173006818050340
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1769016580061

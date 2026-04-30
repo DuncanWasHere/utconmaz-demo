@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3efb24abd48f2564f9be74353183eb05, type: 3}
+  m_Name: DefaultWeather
+  m_EditorClassIdentifier: Assembly-CSharp::Lighting.Weather
+  day: {fileID: 11400000, guid: 3150cb3a221122543871103315124e75, type: 2}
+  night: {fileID: 11400000, guid: 0460e90e5a2b6b04b8bf0edb19637baa, type: 2}
+  dawn: {fileID: 11400000, guid: eaec9385f18652540921c5ca2aaefd27, type: 2}
+  sunrise: {fileID: 11400000, guid: 0095db2559b35774c8f424ba72d73f53, type: 2}
+  noon: {fileID: 11400000, guid: 161e4707a597f844aa8630c0140451e4, type: 2}
+  sunset: {fileID: 11400000, guid: 33ea9dc3694ca1548b7292649e17269b, type: 2}
+  dusk: {fileID: 11400000, guid: f8781d5266dc1004f960c5351dca87b2, type: 2}
+  midnight: {fileID: 11400000, guid: e901f0884eade2a46abcbf84db55e019, type: 2}
+  useClouds: 1
+  cloudHeightThresholds: {x: 0.1, y: 0.6}
+  cloudDensityThresholds: {x: 0.35, y: 0.75}
+  cloudSizes: {x: 5, y: 25}
+  cloudVelocity: {x: 0.1, y: 0.25}
+  sunSize: 0.53
+  sunIntensity: 1
+  moonSize: 0.53
+  moonIntensity: 1

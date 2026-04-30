@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/ComputerCommon.uss" />
+    <Style src="../Styles/GorillaDesktopJungleAssistantWindow.uss" />
+
+    <ui:VisualElement name="gorilla-root" class="gorilla-root">
+        <ui:VisualElement class="gorilla-banner">
+            <ui:Label name="gorilla-title" class="gorilla-title" text="GORILLA DESKTOP JUNGLE ASSISTANT 2004" />
+            <ui:Label name="gorilla-subtitle" class="gorilla-subtitle" text="official ADA OS desktop fun companion" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="gorilla-body">
+            <ui:VisualElement class="gorilla-left-column">
+                <ui:VisualElement name="gorilla-hero-image" class="gorilla-hero-image" />
+                <ui:Label name="gorilla-admin-status" class="gorilla-admin-status" text="ADA OS privilege level: LIMITED USER" />
+                <ui:Button name="gorilla-install-button" class="gorilla-install-button" text="INSTALL FULL JUNGLE EDITION" />
+                <ui:Button name="gorilla-jungle-button" class="gorilla-jungle-button" text="WELCOME TO THE JUNGLE" />
+                <ui:Button name="gorilla-close-hint-button" class="gorilla-close-hint-button" text="WHY IS ADMIN ACCESS BETTER?" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="gorilla-right-column">
+                <ui:Label class="gorilla-output-title" text="SETUP STATUS" />
+                <ui:ScrollView class="gorilla-output-scroll">
+                    <ui:Label name="gorilla-output" class="gorilla-output" text="loading setup wizard..." />
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

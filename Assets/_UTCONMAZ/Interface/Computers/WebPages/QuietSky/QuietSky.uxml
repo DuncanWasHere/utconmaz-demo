@@ -1,0 +1,168 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../../Styles/ComputerCommon.uss" />
+    <Style src="QuietSky.uss" />
+
+    <ui:VisualElement class="qs-page">
+        <ui:VisualElement class="qs-topline">
+            <computer:BrowserMarqueeLabel
+                class="qs-marquee"
+                text="QUIET SKY    TRANQUILITY    ROSWELL    SOFIA    LAZARUS    ATLANTIC FLOOR    BERMUDA GRID    UTCONMAZ    SAME DATES    SAME NAMES"
+                speed="18"
+                gap="10" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-title-row">
+            <ui:Label class="qs-title" text="QUIET SKY" />
+            <ui:Label class="qs-title-side" text="THE MOON WAS NOT THE FIRST TIME&#10;THE EMAIL WAS NOT THE LAST TIME" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-main">
+            <ui:VisualElement class="qs-left">
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-large qs-link-blue"
+                    text="TRANQUILITY RELAY"
+                    href="TranquilityRelay.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-large qs-link-red"
+                    text="SOFIA"
+                    href="Sofia.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-green"
+                    text="ROSWELL TO SILICON"
+                    href="RoswellToSilicon.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="THEY KEEP THE DESERT IN ONE FILE&#10;THE MOON IN ANOTHER FILE&#10;THE DEAD IN ANOTHER FILE&#10;THE OCEAN IN ANOTHER FILE&#10;THE MACHINE IN ANOTHER FILE" />
+
+                <ui:VisualElement class="qs-note qs-note-yellow">
+                    <ui:Label class="qs-note-text qs-red" text="COMPARE THE DATES AGAIN" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-magenta"
+                    text="DO NOT LET THEM CUT IT INTO PIECES" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-blue">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED CLIPPING BLOCK ]" />
+                </ui:VisualElement>
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-blue qs-indent-a"
+                    text="WHO WAS MISSING FIRST"
+                    href="UtconmazDisappearances.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-green qs-indent-b"
+                    text="ATLANTIC FACTORY"
+                    href="AtlanticFactory.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-magenta qs-indent-c"
+                    text="LAZARUS"
+                    href="Lazarus.htm" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-center">
+                <ui:VisualElement class="qs-photo-wrap">
+                    <computer:BrowserImage
+                        class="qs-photo"
+                        src="/images/quietsky_hero.img" />
+                    <ui:Label class="qs-photo-over qs-red" text="LOOK AT THE DARK AREA" />
+                    <ui:Label class="qs-photo-under qs-cyan" text="THIS CROP GOES MISSING" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-red"
+                    text="THE CHIP STORY IS WRONG AT THE ROOT" />
+
+                <ui:VisualElement class="qs-paper qs-paper-offset-a">
+                    <ui:Label
+                        class="qs-paper-text"
+                        text="THEY DID NOT GO FROM RADIOS TO MINDS BY ACCIDENT&#10;SAME CORRIDORS&#10;SAME CONTRACTORS&#10;SAME SILENCES" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="qs-paper qs-paper-offset-b">
+                    <ui:Label
+                        class="qs-paper-text qs-blue"
+                        text="NO NEW TEXT AFTER SOFIA" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="JOHN 1 5&#10;AND THE LIGHT SHINETH IN DARKNESS&#10;AND THE DARKNESS COMPREHENDED IT NOT" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-magenta"
+                    text="BERMUDA GRID"
+                    href="BermudaGrid.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-red qs-indent-d"
+                    text="UTCONMAZ DISAPPEARANCES"
+                    href="UtconmazDisappearances.htm" />
+
+                <ui:VisualElement class="qs-shot-row">
+                    <ui:VisualElement class="qs-shot">
+                        <computer:BrowserImage
+                            class="qs-shot-image"
+                            src="/images/quietsky_moon.img" />
+                        <ui:Label class="qs-shot-caption" text="LUNAR FRAME" />
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="qs-shot qs-shot-offset">
+                        <computer:BrowserImage
+                            class="qs-shot-image"
+                            src="/images/quietsky_news.img" />
+                        <ui:Label class="qs-shot-caption" text="TRANSCRIPT FIELD" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-right">
+                <ui:VisualElement class="qs-note qs-note-cyan qs-note-shift-a">
+                    <ui:Label class="qs-note-text qs-blue" text="THE BERMUDA MAPS MATTER" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-green"
+                    text="REGULAR GEOMETRY UNDER DISTORTION IS STILL REGULAR GEOMETRY" />
+
+                <ui:VisualElement class="qs-note qs-note-pink qs-note-shift-b">
+                    <ui:Label class="qs-note-text qs-black" text="WHY DID THE SAME PEOPLE TOUCH BOTH THALES AND LAZARUS" />
+                </ui:VisualElement>
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-blue"
+                    text="NAMES TO COMPARE"
+                    href="/files/names_to_compare.txt"
+                    download="true" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-red qs-indent-e"
+                    text="SOFIA_LAST_MESSAGE.TXT"
+                    href="/files/sofia_last_message.txt"
+                    download="true" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-blue"
+                    text="MISSING ASTRONAUTS&#10;SOUTHWEST RESEARCHERS&#10;CORRIDOR WOMEN&#10;SUBMERSIBLE STAFF&#10;MAINTENANCE WITNESSES" />
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="THOMAS 77&#10;I AM THE LIGHT THAT IS OVER ALL THINGS&#10;I AM ALL&#10;FROM ME ALL CAME FORTH&#10;AND TO ME ALL ATTAINED" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-bottom">
+            <ui:Label class="qs-bottom-line qs-red" text="THE WORST POSSIBILITY IS NOT VISITATION    IT IS INHERITANCE" />
+            <computer:BrowserMarqueeLabel
+                class="qs-marquee"
+                text="QUIET SKY    CHECKSUM MISMATCH    TRANQUILITY    ATLANTIC FLOOR    NO NEW TEXT AFTER SOFIA    QUIET SKY"
+                speed="12"
+                gap="8" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

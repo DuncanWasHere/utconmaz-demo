@@ -1,0 +1,20 @@
+{
+    "name": "Utconmaz.Core",
+    "rootNamespace": "Utconmaz.Core",
+    "references": [
+        "GUID:84651a3751eca9349aac36a66bba901b",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+        "GUID:15fc0a57446b3144c949da3e2b9737a9",
+        "GUID:cd0624525ae0db442b9d3d7f27953406"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

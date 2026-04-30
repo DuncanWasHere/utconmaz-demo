@@ -1,0 +1,121 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../Styles/ComputerCommon.uss" />
+    <Style src="../Styles/JungleAssistant.uss" />
+
+    <ui:VisualElement class="jungle-page">
+        <computer:BrowserAutoSound
+            src="/media/ape_scream.snd"
+            autoplay="true"
+            loop="true"
+            volume="0.95" />
+
+        <ui:VisualElement class="jungle-top-line">
+            <computer:BrowserMarqueeLabel
+                class="jungle-marquee"
+                text="!!! WELCOME TO THE JUNGLE !!! FREE ADA OS DESKTOP HELPER !!! FREE CHAT PAL !!! FREE WEB PAL !!! FREE FUNNY GORILLA FRIEND !!!"
+                speed="22"
+                gap="14" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="jungle-header">
+            <ui:VisualElement class="jungle-header-left">
+                <computer:BrowserBlinkLabel
+                    class="jungle-danger-blink"
+                    text="LIVE ADA OS COMPATIBILITY ALERT" />
+                <ui:Label class="jungle-title" text="GORILLA DESKTOP JUNGLE ASSISTANT" />
+                <ui:Label class="jungle-subtitle" text="the #1 talking ape pal for ADA OS // jokes, reminders, desktop cleanup, jungle sounds, smart helper tips and total browser happiness" />
+                <computer:BrowserBlinkLabel
+                    class="jungle-tagline"
+                    text="WELCOME 2 THE JUNGLE NET FRIEND !!!" />
+            </ui:VisualElement>
+
+            <computer:BrowserImage
+                class="jungle-hero-image"
+                src="/images/gorilla_hero.img" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="jungle-main">
+            <ui:VisualElement class="jungle-left-column">
+                <ui:VisualElement class="jungle-big-box jungle-rainbow-box">
+                    <computer:BrowserBlinkLabel
+                        class="jungle-big-alert"
+                        text="YOUR ADA OS DESKTOP IS MISSING A JUNGLE FRIEND" />
+                    <ui:Label class="jungle-box-copy" text="good news: you have been selected for a FREE gorilla desktop companion download. gorilla desktop jungle assistant improves web fun, talks to you, watches for danger, helps organize files and adds premium jungle energy to your daily computer use." />
+
+                    <computer:BrowserHyperlink
+                        class="jungle-big-download"
+                        text="))) CLICK HERE FOR FREE VANILLA GORILLA DESKTOP JUNGLE ASSISTANT ((("
+                        href="/downloads/Gorilla Desktop Jungle Assistant.exe"
+                        download="true" />
+
+                    <ui:Label class="jungle-install-note" text="important: run with administrator rights so the assistant can install full ADA OS desktop features." />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="jungle-screens-row">
+                    <computer:BrowserImage
+                        class="jungle-shot-image"
+                        src="/images/gorilla_shot_1.img" />
+                    <computer:BrowserImage
+                        class="jungle-shot-image"
+                        src="/images/gorilla_shot_2.img" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="jungle-box">
+                    <ui:Label class="jungle-section-title" text="FEATURES" />
+                    <ui:Label class="jungle-box-copy" text="+ talks right from your desktop&#10;+ makes cool jungle noises&#10;+ tells funny jokes&#10;+ adds helper tools to ADA OS&#10;+ improves startup friendliness&#10;+ watches for boring computer moments" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="jungle-box">
+                    <ui:Label class="jungle-section-title" text="REAL USER REVIEWS" />
+                    <ui:Label class="jungle-box-copy" text="&quot;my desktop was lonely before gorilla helper&quot;&#10;&quot;he screamed and then my whole family laughed&quot;&#10;&quot;best ada os add-on ever made&quot;&#10;&quot;i trust him completely&quot;" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="jungle-right-column">
+                <ui:VisualElement class="jungle-box jungle-warning-box">
+                    <computer:BrowserBlinkLabel
+                        class="jungle-warning-title"
+                        text="ADA OS FUN SCAN COMPLETE" />
+                    <ui:Label class="jungle-box-copy" text="status: desktop mood LOW&#10;status: jungle level CRITICAL&#10;status: assistant installed NO&#10;recommended action: install gorilla helper immediately" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="jungle-box">
+                    <ui:Label class="jungle-section-title" text="OFFICIAL MIRRORS" />
+                    <computer:BrowserHyperlink
+                        class="jungle-file-link"
+                        text="gorilla_helper_full.exe"
+                        href="/downloads/Gorilla Desktop Jungle Assistant.exe"
+                        download="true" />
+                    <computer:BrowserHyperlink
+                        class="jungle-file-link"
+                        text="gorilla_jungle_pal.exe"
+                        href="/downloads/Gorilla Desktop Jungle Assistant.exe"
+                        download="true" />
+                    <computer:BrowserHyperlink
+                        class="jungle-file-link"
+                        text="ada_fun_companion.exe"
+                        href="/downloads/Gorilla Desktop Jungle Assistant.exe"
+                        download="true" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="jungle-box jungle-green-box">
+                    <ui:Label class="jungle-section-title" text="WHY ADA OS USERS LOVE IT" />
+                    <ui:Label class="jungle-box-copy" text="made just for ADA OS machines&#10;safe desktop integration&#10;fun jungle visuals&#10;works with chat, browser and startup tools&#10;family friendly ape energy" />
+                </ui:VisualElement>
+
+                <ui:VisualElement class="jungle-box">
+                    <ui:Label class="jungle-section-title" text="BEST VIEWED WITH" />
+                    <ui:Label class="jungle-box-copy" text="ADA OS browser&#10;800x600 or better&#10;speakers turned UP&#10;open mind&#10;strong jungle spirit" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="jungle-bottom-line">
+            <computer:BrowserMarqueeLabel
+                class="jungle-footer-marquee"
+                text="FREE GORILLA DESKTOP JUNGLE ASSISTANT !!! OFFICIAL ADA OS FUN TOOL !!! SMART APE INSIDE !!!"
+                speed="16"
+                gap="10" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,19 @@
+{
+    "name": "Utconmaz.Dialogue",
+    "rootNamespace": "Utconmaz.Dialogue",
+    "references": [
+        "GUID:25bb11dd35c063e4aa2c7cccc0212586",
+        "GUID:5b8693d8d878ea148824a69df64edfc3",
+        "GUID:cd49d0c941e000f4ca8fb60707b015e3",
+        "GUID:0b3dca1d87ce7464ea033b44f0a7310c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

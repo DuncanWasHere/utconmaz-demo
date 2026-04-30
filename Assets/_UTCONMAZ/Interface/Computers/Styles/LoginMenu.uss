@@ -1,0 +1,281 @@
+.login-root {
+    justify-content: center;
+    align-items: center;
+}
+
+.login-window {
+    width: 380px;
+    height: 80%;
+}
+
+.login-form-panel {
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    flex-grow: 1;
+}
+
+.login-stage {
+    display: none;
+    flex-grow: 1;
+    opacity: 0;
+    translate: 12px 0;
+    transition-property: opacity, translate;
+    transition-duration: 0s;
+}
+
+.login-stage-active {
+    display: flex;
+    opacity: 1;
+    translate: 0 0;
+}
+
+.login-stage-content {
+    flex-grow: 1;
+}
+
+.login-welcome-block {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+.login-welcome-copy {
+    flex-grow: 1;
+}
+
+.login-welcome-logo {
+    width: 48px;
+    height: 48px;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.login-account-list-panel {
+    flex-grow: 1;
+    min-height: 190px;
+    padding: 10px;
+}
+
+.login-account-list {
+    flex-grow: 1;
+    min-height: 170px;
+    background-color: transparent;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.login-account-item-template {
+    display: none;
+}
+
+.login-account-item {
+    min-height: 46px;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 12px;
+    padding-right: 8px;
+    border-width: 0;
+}
+
+.login-account-item-icon {
+    width: 28px;
+    height: 28px;
+}
+
+.login-account-item-text-column {
+    flex-grow: 1;
+    justify-content: center;
+    margin-left: 10px;
+}
+
+.login-account-item-open {
+    width: 24px;
+    height: 24px;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    margin-left: 8px;
+    unity-text-align: middle-center;
+}
+
+#login-account-list .unity-list-view__item {
+    min-height: 48px;
+    background-color: transparent;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+#login-account-list .unity-list-view__item:hover {
+    background-color: var(--color-row-hover);
+}
+
+.login-stage-shell {
+    flex-grow: 1;
+    justify-content: flex-start;
+}
+
+.login-stage-nav {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 18px;
+}
+
+.login-stage-nav .login-stage-back-button {
+    margin-right: 0;
+}
+
+.login-stage-body {
+    flex-grow: 1;
+    align-items: center;
+}
+
+.login-user-hero {
+    width: 100%;
+    align-items: center;
+    margin-top: 6px;
+    margin-bottom: 1px;
+}
+
+.login-user-portrait {
+    width: 112px;
+    height: 112px;
+    border-radius: 999px;
+    background-image: var(--default-user-icon);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 14px;
+}
+
+.login-user-name {
+    font-size: 22px;
+    -unity-font-style: italic;
+    letter-spacing: 0.5px;
+    -unity-text-align: middle-center;
+    margin-bottom: 2px;
+}
+
+.login-form-column {
+    width: 100%;
+    max-width: 300px;
+    align-self: center;
+}
+
+.login-field-block {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.login-field-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 3px;
+}
+
+.login-input {
+    min-height: 30px;
+}
+
+#login-password,
+#login-new-username,
+#login-new-password,
+#login-confirm-password {
+    min-height: 30px;
+}
+
+#login-password .unity-text-field__input,
+#login-new-username .unity-text-field__input,
+#login-new-password .unity-text-field__input,
+#login-confirm-password .unity-text-field__input {
+    font-size: 15px;
+}
+
+.login-form-actions {
+    width: 100%;
+    flex-direction: row;
+    margin-top: 4px;
+    justify-content: flex-end;
+}
+
+.login-form-actions .login-button {
+    min-width: 90px;
+}
+
+.login-stage-title-block {
+    width: 100%;
+    max-width: 300px;
+    align-self: flex-start;
+    margin-top: 4px;
+    margin-bottom: 20px;
+}
+
+.login-stage-title {
+    font-size: 28px;
+    -unity-font-style: italic;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.login-password-stage {
+    padding-top: 2px;
+}
+
+.login-create-stage {
+    padding-top: 2px;
+}
+
+.login-create-stage .login-stage-body {
+    align-items: flex-start;
+}
+
+.login-create-stage .login-form-column {
+    max-width: 320px;
+}
+
+.login-account-select-footer {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 8px;
+    justify-content: flex-end;
+}
+
+.login-account-select-footer {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 8px;
+    justify-content: flex-end;
+}
+
+.login-shutdown-button {
+    margin-left: 6px;
+}
+
+.login-shutdown-button,
+.login-create-button {
+    width: 28px;
+    height: 28px;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    border-radius: var(--radius-xs);
+    background-repeat: no-repeat;
+    background-size: 14px 14px;
+    color: transparent;
+}
+
+.login-shutdown-button {
+    background-image: var(--icon-power);
+}
+
+.login-create-button {
+    background-image: var(--icon-new-user);
+}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ed6ab8e65477624aa706baa8208ec34, type: 3}
+  m_Name: DefaultLightingProfileDusk
+  m_EditorClassIdentifier: Assembly-CSharp::Lighting.LightingProfile
+  ambientColor: {r: 0.16470589, g: 0.16470589, b: 0.20784314, a: 1}
+  ambientStrength: 1
+  fogColor: {r: 0.033, g: 0.033, b: 0.038, a: 1}
+  fogExponent: 1.05
+  fogStart: 350
+  fogEnd: 1700
+  sunlightColor: {r: 0.16, g: 0.17, b: 0.18, a: 1}
+  sunlightStrength: 0.35
+  horizonColor: {r: 0.035, g: 0.035, b: 0.04, a: 1}
+  skyLowerColor: {r: 0.06, g: 0.06, b: 0.07, a: 1}
+  skyUpperColor: {r: 0.09, g: 0.095, b: 0.11, a: 1}
+  cloudLayerColor: {r: 0.065, g: 0.065, b: 0.07, a: 1}
+  starsColor: {r: 0.25, g: 0.3, b: 0.4, a: 1}
+  moonColor: {r: 0.52, g: 0.55, b: 0.65, a: 0}
+  sunColor: {r: 10, g: 10, b: 10, a: 1}

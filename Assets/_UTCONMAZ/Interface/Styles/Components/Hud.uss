@@ -1,0 +1,276 @@
+@import url("./Compass.uss");
+@import url("./Crosshair.uss");
+@import url("./EquipmentPanel.uss");
+@import url("./InteractionPrompt.uss");
+@import url("./StatusEffectTray.uss");
+
+.hud {
+    /* HUD-specific raw palette: late-90s pager plastic, smoked lens, and LCD glass. */
+    --hud-plastic-black: #070608;
+    --hud-plastic-deep: #111014;
+    --hud-plastic-mid: #222129;
+    --hud-plastic-raised: #34333d;
+    --hud-plastic-highlight: #5a5864;
+    --hud-plastic-shadow: #020203;
+    --hud-rubber: #151418;
+    --hud-lens-black: #030305;
+    --hud-lens-gloss: #1d1a21;
+    --hud-lcd-glass: #aebcaf;
+    --hud-lcd-glass-bright: #d3ddcf;
+    --hud-lcd-glass-shadow: #6f7d72;
+    --hud-lcd-ink: #24302a;
+    --hud-lcd-ink-faint: #63705f;
+    --hud-lcd-empty: #879381;
+    --hud-lcd-preview: #55624f;
+    --hud-indicator-red: #b33642;
+    --hud-indicator-blue: #3f77aa;
+    --hud-indicator-amber: #c28b2f;
+    --hud-indicator-green: #74a65f;
+    --hud-text-glow: #efe8c8;
+
+    /* HUD semantic palette. These can be swapped for image backgrounds later. */
+    --hud-bezel-bg: var(--hud-plastic-mid);
+    --hud-bezel-bg-raised: var(--hud-plastic-raised);
+    --hud-bezel-bg-inset: var(--hud-plastic-deep);
+    --hud-bezel-border-dark: var(--hud-plastic-shadow);
+    --hud-bezel-border-mid: var(--hud-rubber);
+    --hud-bezel-border-light: var(--hud-plastic-highlight);
+    --hud-lens-bg: var(--hud-lens-black);
+    --hud-lcd-bg: var(--hud-lcd-glass);
+    --hud-lcd-text: var(--hud-lcd-ink);
+    --hud-lcd-text-muted: var(--hud-lcd-ink-faint);
+    --hud-lcd-segment-empty: var(--hud-lcd-empty);
+    --hud-lcd-segment-preview: var(--hud-lcd-preview);
+    --hud-readout-text: var(--hud-text-glow);
+    --hud-readout-muted: #aaa28a;
+    --hud-prompt-stroke: #d7c3ff;
+    --hud-prompt-fill: #6746a080;
+    --hud-timer-mask: #030305a6;
+
+    background-color: transparent;
+    opacity: var(--ui-hud-opacity);
+}
+
+.hud-world-layer,
+.hud-overlay-layer {
+    width: 100%;
+    height: 100%;
+}
+
+.hud-top-center {
+    position: absolute;
+    left: 0;
+    top: 6px;
+    right: 0;
+    align-items: center;
+}
+
+.hud-bottom-left {
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    align-items: flex-start;
+}
+
+.hud-bottom-right {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    align-items: flex-end;
+}
+
+/* ==========================================================================
+   Attribute meter bank
+   ========================================================================== */
+
+.attribute-meter-bank {
+    flex-direction: column;
+    padding: 7px 8px 8px 8px;
+    background-color: var(--hud-plastic-deep);
+    border-top-width: 2px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 2px;
+    border-top-color: var(--hud-bezel-border-light);
+    border-right-color: var(--hud-bezel-border-dark);
+    border-bottom-color: var(--hud-bezel-border-dark);
+    border-left-color: var(--hud-bezel-border-light);
+    border-radius: 11px;
+}
+
+.attribute-meter-bank .attribute-meter {
+    margin-bottom: 3px;
+}
+
+.attribute-meter-bank .attribute-meter__device {
+    border-radius: 4px;
+}
+
+.attribute-meter {
+    margin-bottom: 3px;
+}
+
+.attribute-meter__device {
+    padding: 3px;
+    background-color: var(--hud-plastic-mid);
+    border-top-width: 1px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 1px;
+    border-top-color: var(--hud-plastic-highlight);
+    border-right-color: var(--hud-plastic-shadow);
+    border-bottom-color: var(--hud-plastic-shadow);
+    border-left-color: var(--hud-plastic-highlight);
+    border-radius: 7px;
+}
+
+.attribute-meter__body {
+    flex-direction: row;
+    align-items: center;
+    padding: 3px 4px 4px 4px;
+    background-color: var(--hud-bezel-bg);
+    border-top-width: 1px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 1px;
+    border-top-color: var(--hud-bezel-border-light);
+    border-right-color: var(--hud-bezel-border-dark);
+    border-bottom-color: var(--hud-bezel-border-dark);
+    border-left-color: var(--hud-bezel-border-light);
+    border-radius: 5px;
+}
+
+.attribute-meter__left-hardware {
+    width: 14px;
+    height: 28px;
+    margin-right: 4px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.attribute-meter__right-hardware {
+    width: 24px;
+    height: 28px;
+    margin-left: 5px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.attribute-meter__screw {
+    width: 5px;
+    height: 5px;
+    background-color: var(--hud-plastic-raised);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--hud-plastic-highlight);
+    border-right-color: var(--hud-plastic-shadow);
+    border-bottom-color: var(--hud-plastic-shadow);
+    border-left-color: var(--hud-plastic-highlight);
+    border-radius: 3px;
+}
+
+.attribute-meter__indicator {
+    width: 5px;
+    height: 14px;
+    background-color: var(--hud-indicator-green);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #e4ecd8;
+    border-right-color: var(--hud-plastic-shadow);
+    border-bottom-color: var(--hud-plastic-shadow);
+    border-left-color: #e4ecd8;
+    border-radius: 2px;
+}
+
+.health .attribute-meter__indicator {
+    background-color: var(--hud-indicator-red);
+}
+
+.stamina .attribute-meter__indicator {
+    background-color: var(--hud-indicator-blue);
+}
+
+.attribute-meter__knob {
+    width: 17px;
+    height: 17px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--hud-rubber);
+    border-top-width: 2px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 2px;
+    border-top-color: var(--hud-plastic-highlight);
+    border-right-color: var(--hud-plastic-shadow);
+    border-bottom-color: var(--hud-plastic-shadow);
+    border-left-color: var(--hud-plastic-highlight);
+    border-radius: 9px;
+}
+
+.attribute-meter__knob-slot {
+    width: 9px;
+    height: 2px;
+    background-color: var(--hud-plastic-shadow);
+    border-top-width: 1px;
+    border-top-color: #4d4b55;
+}
+
+.attribute-meter__bar-shell {
+    height: 24px;
+    padding: 2px;
+    background-color: var(--hud-lens-bg);
+    border-top-width: 2px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 2px;
+    border-top-color: var(--hud-bezel-border-dark);
+    border-right-color: var(--hud-bezel-border-light);
+    border-bottom-color: var(--hud-bezel-border-light);
+    border-left-color: var(--hud-bezel-border-dark);
+    border-radius: 3px;
+}
+
+.attribute-meter__segments {
+    width: 100%;
+    height: 100%;
+    flex-direction: row;
+    padding: 2px;
+    background-color: var(--hud-lcd-bg);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--hud-lcd-glass-shadow);
+    border-right-color: var(--hud-lcd-glass-bright);
+    border-bottom-color: var(--hud-lcd-glass-bright);
+    border-left-color: var(--hud-lcd-glass-shadow);
+    border-radius: 2px;
+}
+
+.attribute-meter__segment {
+    flex-grow: 1;
+    height: 100%;
+    background-color: var(--hud-lcd-segment-empty);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #707b6f;
+    border-right-color: #bec9b8;
+    border-bottom-color: #bec9b8;
+    border-left-color: #707b6f;
+}
+
+.health .attribute-meter__segment.is-filled,
+.stamina .attribute-meter__segment.is-filled {
+    background-color: var(--hud-lcd-text);
+}
+
+.health .attribute-meter__segment.is-preview,
+.stamina .attribute-meter__segment.is-preview {
+    background-color: var(--hud-lcd-segment-preview);
+}

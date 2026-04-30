@@ -1,0 +1,90 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../../Styles/ComputerCommon.uss" />
+    <Style src="QuietSky.uss" />
+
+    <ui:VisualElement class="qs-page">
+        <ui:VisualElement class="qs-topline">
+            <computer:BrowserMarqueeLabel
+                class="qs-marquee"
+                text="UTCONMAZ DISAPPEARANCES    WHO WAS MISSING FIRST    WHO KNEW WHAT    WHICH NAMES CROSS OVER"
+                speed="18"
+                gap="10" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-title-row">
+            <ui:Label class="qs-title qs-title-red" text="UTCONMAZ DISAPPEARANCES" />
+            <ui:Label class="qs-title-side" text="THE LOCAL PART IS NOT THE SMALL PART" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-main">
+            <ui:VisualElement class="qs-left">
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-blue"
+                    text="BACK TO QUIET SKY"
+                    href="QuietSky.htm" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-red">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED LOCAL REPORTS ]" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="THE LOCAL FILES MATTER BECAUSE THEY ARE LATE ENOUGH TO NAME THINGS WRONG IN FAMILIAR LANGUAGE" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-green"
+                    text="SOFIA"
+                    href="Sofia.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-blue qs-indent-a"
+                    text="LAZARUS"
+                    href="Lazarus.htm" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-center">
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-magenta"
+                    text="THEY DID NOT ONLY TAKE SCIENTISTS" />
+
+                <ui:VisualElement class="qs-paper qs-paper-offset-a">
+                    <ui:Label
+                        class="qs-paper-text"
+                        text="MISSING ASTRONAUTS&#10;SOUTHWEST RESEARCHERS&#10;CORRIDOR WOMEN&#10;SUBMERSIBLE STAFF&#10;MAINTENANCE WITNESSES&#10;LOCALS" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="MARK 13 12&#10;AND THE BROTHER SHALL BETRAY THE BROTHER TO DEATH&#10;AND THE FATHER THE SON&#10;AND CHILDREN SHALL RISE UP AGAINST THEIR PARENTS" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-blue">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED POLICE OR COUNTY LANGUAGE ]" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-red"
+                    text="THE LOCAL FILES ARE THE HUMAN FILES" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-right">
+                <ui:VisualElement class="qs-note qs-note-pink">
+                    <ui:Label class="qs-note-text qs-black" text="THE PATTERN REACHES THE GROUND LAST" />
+                </ui:VisualElement>
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-red"
+                    text="BERMUDA GRID"
+                    href="BermudaGrid.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-magenta qs-indent-b"
+                    text="TRANQUILITY RELAY"
+                    href="TranquilityRelay.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-green"
+                    text="LOCAL MISSING PERSONS LANGUAGE IS TOO SMALL FOR WHAT IT IS DESCRIBING" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,101 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../../Styles/ComputerCommon.uss" />
+    <Style src="QuietSky.uss" />
+
+    <ui:VisualElement class="qs-page">
+        <ui:VisualElement class="qs-topline">
+            <computer:BrowserMarqueeLabel
+                class="qs-marquee"
+                text="ROSWELL TO SILICON    THE CHIP STORY IS WRONG    MATERIALS    SPEED OF ADVANCE    WHO MOVED WHERE AFTER JULY"
+                speed="18"
+                gap="10" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-title-row">
+            <ui:Label class="qs-title qs-title-magenta" text="ROSWELL TO SILICON" />
+            <ui:Label class="qs-title-side" text="THE STORY GETS CLEANER AS THE EVENT GETS DIRTIER" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-main">
+            <ui:VisualElement class="qs-left">
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-blue"
+                    text="BACK TO QUIET SKY"
+                    href="QuietSky.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-red"
+                    text="THE CHIP STORY IS FALSE AT THE ROOT" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-red">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED ARTICLE BLOCK ]" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="NOT MAGIC&#10;NOT MIRACLE&#10;NOT ALIENS IN A HANGAR TALE&#10;A PIPELINE&#10;A LEAK&#10;A MATERIAL ADVANTAGE TURNED INTO HISTORY" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-green"
+                    text="TRANQUILITY RELAY"
+                    href="TranquilityRelay.htm" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-center">
+                <ui:VisualElement class="qs-photo-wrap">
+                    <computer:BrowserImage
+                        class="qs-photo"
+                        src="/images/roswell_silicon.img" />
+                    <ui:Label class="qs-photo-over qs-red" text="AFTER JULY THE ACCELERATION CHANGES" />
+                    <ui:Label class="qs-photo-under qs-cyan" text="WHO GOT MOVED INTO WHICH LAB" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-blue"
+                    text="THE GAP BETWEEN WHAT WAS KNOWN AND WHAT WAS BUILT NEVER FEELS ACCOUNTED FOR" />
+
+                <ui:VisualElement class="qs-paper qs-paper-offset-a">
+                    <ui:Label
+                        class="qs-paper-text"
+                        text="IF THE ROOT IS FALSE THEN EVERY LATER SYSTEM CARRIES THE FALSE ROOT FORWARD" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="ECCLESIASTES 1 9&#10;THE THING THAT HATH BEEN&#10;IT IS THAT WHICH SHALL BE&#10;AND THERE IS NO NEW THING UNDER THE SUN" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-blue">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED TECHNICAL PASSAGE ]" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-magenta"
+                    text="MICROELECTRONICS WAS THE FRIENDLY NAME" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-right">
+                <ui:VisualElement class="qs-note qs-note-green">
+                    <ui:Label class="qs-note-text qs-black" text="BELL LABS IS NOT THE WHOLE STORY" />
+                </ui:VisualElement>
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-red"
+                    text="LAZARUS"
+                    href="Lazarus.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-blue qs-indent-a"
+                    text="SOFIA"
+                    href="Sofia.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-green"
+                    text="FIRST MATERIALS&#10;THEN SYSTEMS&#10;THEN NETWORKS&#10;THEN PERSONS" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-red"
+                    text="THE MIND WAS ALWAYS NEXT" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

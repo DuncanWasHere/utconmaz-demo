@@ -1,0 +1,115 @@
+.equipment-panel__body {
+    flex-direction: row;
+    align-items: stretch;
+    padding: 4px;
+    background-color: var(--hud-bezel-bg);
+    border-top-width: 1px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 1px;
+    border-top-color: var(--hud-bezel-border-light);
+    border-right-color: var(--hud-bezel-border-dark);
+    border-bottom-color: var(--hud-bezel-border-dark);
+    border-left-color: var(--hud-bezel-border-light);
+}
+
+.equipment-panel__icon-shell {
+    width: 46px;
+    height: 46px;
+    margin-right: 4px;
+    background-color: var(--hud-lens-bg);
+    border-top-width: 2px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 2px;
+    border-top-color: var(--hud-bezel-border-dark);
+    border-right-color: var(--hud-bezel-border-light);
+    border-bottom-color: var(--hud-bezel-border-light);
+    border-left-color: var(--hud-bezel-border-dark);
+    align-items: center;
+    justify-content: center;
+}
+
+.equipment-panel__icon {
+    width: 80%;
+    height: 80%;
+    background-color: transparent;
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: var(--hud-readout-text);
+}
+
+.equipment-panel__ammo-column {
+    flex-grow: 1;
+    justify-content: center;
+    align-items: stretch;
+    min-width: 70px;
+}
+
+.equipment-panel__ammo-row {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: flex-end;
+    min-height: 28px;
+    padding: 1px 4px 0 4px;
+    background-color: var(--hud-lcd-bg);
+    border-top-width: 2px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 2px;
+    border-top-color: var(--hud-lcd-glass-shadow);
+    border-right-color: var(--hud-lcd-glass-bright);
+    border-bottom-color: var(--hud-lcd-glass-bright);
+    border-left-color: var(--hud-lcd-glass-shadow);
+}
+
+.equipment-panel__ammo-current {
+    margin-left: 1px;
+    margin-right: 1px;
+    margin-bottom: 0;
+    -unity-font-definition: var(--ui-font-typewriter);
+    color: var(--hud-lcd-text);
+    font-size: 18px;
+    -unity-text-align: lower-right;
+}
+
+.equipment-panel__ammo-separator {
+    margin-left: 1px;
+    margin-right: 1px;
+    margin-bottom: 2px;
+    -unity-font-definition: var(--ui-font-typewriter);
+    color: var(--hud-lcd-text-muted);
+    font-size: 12px;
+    -unity-text-align: lower-center;
+}
+
+.equipment-panel__ammo-reserve {
+    margin-left: 1px;
+    margin-right: 1px;
+    margin-bottom: 2px;
+    -unity-font-definition: var(--ui-font-typewriter);
+    color: var(--hud-lcd-text-muted);
+    font-size: 10px;
+    -unity-text-align: lower-left;
+}
+
+.equipment-panel__ammo-label-shell {
+    margin-top: 3px;
+    background-color: var(--hud-lens-bg);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--hud-bezel-border-dark);
+    border-right-color: var(--hud-bezel-border-light);
+    border-bottom-color: var(--hud-bezel-border-light);
+    border-left-color: var(--hud-bezel-border-dark);
+}
+
+.equipment-panel__ammo-label {
+    -unity-font-definition: var(--ui-font-typewriter);
+    color: var(--hud-readout-text);
+    font-size: var(--text-xs);
+    -unity-text-align: middle-center;
+    padding: 0;
+    margin: 0;
+}

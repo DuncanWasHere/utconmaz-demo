@@ -1,0 +1,584 @@
+/* ==========================================================================
+   Inventory page layout
+   ========================================================================== */
+
+.inventory-tab {
+    flex-direction: column;
+}
+
+.inventory-tab__top-panel {
+    width: 100%;
+    height: 196px;
+    min-height: 196px;
+    max-height: 196px;
+    flex-direction: row;
+    margin-bottom: 6px;
+}
+
+.inventory-tab__stats-panel {
+    width: 142px;
+    height: 100%;
+    margin-right: 0;
+    padding: 7px;
+    background-color: var(--character-cell);
+    border-top-width: 2px;
+    border-right-width: 1px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-top-color: var(--character-purple-border);
+    border-right-color: var(--character-purple-border-dark);
+    border-bottom-color: #000000;
+    border-left-color: var(--character-purple-border);
+}
+
+.inventory-tab__weight-readout,
+.inventory-tab__stat-readout {
+    width: 100%;
+    height: 24px;
+    margin-bottom: 4px;
+    padding: 2px 6px 1px 6px;
+    background-color: var(--character-panel-deep);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--character-purple-border-light);
+    border-right-color: var(--character-purple-border-dark);
+    border-bottom-color: var(--character-purple-border-dark);
+    border-left-color: var(--character-purple-border-light);
+    color: var(--character-purple-hot);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 10px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-left;
+}
+
+.inventory-tab__weight-readout.is-at-capacity {
+    color: var(--character-yellow-light);
+    border-top-color: var(--character-yellow-light);
+    border-right-color: var(--character-yellow);
+    border-bottom-color: var(--character-yellow);
+    border-left-color: var(--character-yellow-light);
+}
+
+.inventory-tab__weight-readout.is-overweight {
+    color: #f4c2cc;
+    background-color: #260711;
+    border-top-color: var(--character-red-light);
+    border-right-color: var(--character-red);
+    border-bottom-color: var(--character-red);
+    border-left-color: var(--character-red-light);
+}
+
+.inventory-tab__side-panel {
+    flex-grow: 1;
+    height: 100%;
+    margin-left: 6px;
+    padding: 7px;
+    background-color: var(--character-panel-deep);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-top-color: var(--character-purple-border);
+    border-right-color: #000000;
+    border-bottom-color: #000000;
+    border-left-color: var(--character-purple-border);
+}
+
+.inventory-tab__side-title {
+    height: 24px;
+    margin-bottom: 5px;
+    color: var(--character-purple-hot);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 12px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-left;
+}
+
+.inventory-tab__side-line {
+    height: 18px;
+    color: var(--character-purple-text-muted);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 10px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-left;
+}
+
+.inventory-tab__grid-panel {
+    flex-grow: 1;
+    min-height: 0;
+    width: 100%;
+    flex-direction: column;
+}
+
+.inventory-tab__scroll {
+    flex-grow: 1;
+    min-height: 0;
+    width: 100%;
+    background-color: var(--character-panel-deep);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-top-color: var(--character-purple-border);
+    border-right-color: #000000;
+    border-bottom-color: #000000;
+    border-left-color: var(--character-purple-border);
+}
+
+.inventory-tab__scroll > .unity-scroll-view__content-container {
+    width: 100%;
+    align-items: stretch;
+}
+
+/* ==========================================================================
+   Equipment diagram / paper doll
+   ========================================================================== */
+
+.equipment-diagram {
+    width: 414px;
+    height: 196px;
+    min-width: 414px;
+    min-height: 196px;
+    max-width: 414px;
+    max-height: 196px;
+    position: relative;
+    background-color: var(--character-panel-deep);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 1px;
+    border-top-color: var(--character-purple-border);
+    border-right-color: #000000;
+    border-bottom-color: #000000;
+    border-left-color: var(--character-purple-border-dark);
+}
+
+.equipment-diagram__stats {
+    display: none;
+}
+
+.equipment-diagram__paper-doll-frame {
+    position: absolute;
+    left: 144px;
+    top: 18px;
+    width: 116px;
+    height: 160px;
+    padding: 4px;
+    background-color: #000000;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--character-purple-border);
+    border-right-color: var(--character-purple-border-dark);
+    border-bottom-color: var(--character-purple-border-dark);
+    border-left-color: var(--character-purple-border);
+    border-radius: 0;
+}
+
+.equipment-diagram__paper-doll {
+    width: 100%;
+    height: 100%;
+}
+
+.paper-doll {
+    background-color: #000000;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #08040d;
+    border-right-color: var(--character-purple-border);
+    border-bottom-color: var(--character-purple-border);
+    border-left-color: #08040d;
+}
+
+.paper-doll__image {
+    width: 100%;
+    height: 100%;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.paper-doll__placeholder {
+    width: 100%;
+    height: 100%;
+    color: var(--character-purple-text-muted);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 8px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-center;
+}
+
+.equipment-diagram__connector-layer {
+    --character-equipment-connector-color: #aa91d0b8;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.equipment-diagram__slot-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.equipment-slot {
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    padding: 3px;
+    background-color: var(--character-cell);
+    background-image: var(--character-slot-image);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--character-purple-border-light);
+    border-right-color: var(--character-purple-border-dark);
+    border-bottom-color: var(--character-purple-border-dark);
+    border-left-color: var(--character-purple-border-light);
+    border-radius: 0;
+}
+
+.equipment-slot:hover {
+    background-color: var(--character-cell-raised);
+    border-top-color: var(--character-purple-hot);
+    border-left-color: var(--character-purple-hot);
+}
+
+.equipment-slot.is-filled {
+    background-color: var(--character-panel-raised);
+    border-top-color: var(--character-purple-hot);
+    border-right-color: var(--character-purple-border);
+    border-bottom-color: var(--character-purple-border);
+    border-left-color: var(--character-purple-hot);
+}
+
+.equipment-slot.is-drop-target {
+    border-top-color: var(--character-purple-hot);
+    border-right-color: var(--character-purple-hot);
+    border-bottom-color: var(--character-purple-hot);
+    border-left-color: var(--character-purple-hot);
+}
+
+.equipment-slot.is-drop-valid {
+    background-color: #1b2916;
+}
+
+.equipment-slot.is-drop-invalid {
+    background-color: #260711;
+}
+
+.equipment-slot__icon {
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    -unity-background-scale-mode: scale-and-crop;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: #000000;
+    border-right-color: var(--character-purple-border);
+    border-bottom-color: var(--character-purple-border);
+    border-left-color: #000000;
+}
+
+/* Slots surround the doll on all sides. */
+.slot-hat {
+    left: 158px;
+    top: 6px;
+}
+
+.slot-head {
+    left: 208px;
+    top: 6px;
+}
+
+.slot-backpack {
+    left: 96px;
+    top: 38px;
+}
+
+.slot-torso {
+    left: 280px;
+    top: 38px;
+}
+
+.slot-hands {
+    left: 96px;
+    top: 96px;
+}
+
+.slot-item {
+    left: 280px;
+    top: 96px;
+}
+
+.slot-legs {
+    left: 158px;
+    top: 154px;
+}
+
+.slot-feet {
+    left: 208px;
+    top: 154px;
+}
+
+/* ==========================================================================
+   Inventory grid
+   ========================================================================== */
+
+.inventory-grid {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--character-panel-deep);
+    border-width: 0;
+    border-radius: 0;
+}
+
+.inventory-grid__cell-layer,
+.inventory-grid__item-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.inventory-cell {
+    width: 48px;
+    height: 48px;
+    margin-right: 2px;
+    margin-bottom: 2px;
+    background-color: var(--character-cell);
+    border-width: 1px;
+    border-top-color: var(--character-purple-border-light);
+    border-right-color: var(--character-purple-border-dark);
+    border-bottom-color: var(--character-purple-border-dark);
+    border-left-color: var(--character-purple-border-light);
+    border-radius: 0;
+}
+
+.inventory-cell:hover,
+.inventory-cell.is-hovered,
+.inventory-item:hover,
+.inventory-item.is-hovered {
+    background-color: var(--character-cell-raised);
+    border-top-color: var(--character-purple-hot);
+    border-right-color: var(--character-purple-border-dark);
+    border-bottom-color: var(--character-purple-border-dark);
+    border-left-color: var(--character-purple-hot);
+}
+
+.inventory-cell.is-preview,
+.inventory-item.is-preview {
+    border-top-color: var(--character-purple-hot);
+    border-right-color: var(--character-purple-hot);
+    border-bottom-color: var(--character-purple-hot);
+    border-left-color: var(--character-purple-hot);
+}
+
+.inventory-cell.is-preview-valid {
+    background-color: #1b2916;
+}
+
+.inventory-cell.is-preview-invalid {
+    background-color: #260711;
+}
+
+.inventory-item {
+    background-color: var(--character-cell);
+    border-width: 1px;
+    border-top-color: var(--character-purple-border-light);
+    border-right-color: var(--character-purple-border-dark);
+    border-bottom-color: var(--character-purple-border-dark);
+    border-left-color: var(--character-purple-border-light);
+    border-radius: 0;
+}
+
+.inventory-item.is-held {
+    opacity: 0.35;
+}
+
+.inventory-item__icon-frame {
+    width: 100%;
+    height: 100%;
+    padding: 4px;
+    background-color: transparent;
+    border-width: 0;
+}
+
+.inventory-item__icon {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    -unity-image-tint-color: #ffffff;
+}
+
+.inventory-item__quantity {
+    position: absolute;
+    right: 3px;
+    bottom: 3px;
+    min-width: 16px;
+    height: 13px;
+    padding: 0 3px;
+    background-color: #000000;
+    border-width: 1px;
+    border-top-color: var(--character-purple-border-light);
+    border-right-color: var(--character-purple-border-dark);
+    border-bottom-color: var(--character-purple-border-dark);
+    border-left-color: var(--character-purple-border-light);
+    color: var(--character-purple-hot);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 9px;
+    -unity-text-align: middle-center;
+}
+
+/* ==========================================================================
+   Floating inventory elements
+   ========================================================================== */
+
+.inventory-held-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.inventory-carried-ghost {
+    width: 48px;
+    height: 48px;
+    background-color: var(--character-cell);
+    -unity-background-scale-mode: scale-to-fit;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-color: var(--character-purple-hot);
+    border-right-color: var(--character-purple-border);
+    border-bottom-color: var(--character-purple-border);
+    border-left-color: var(--character-purple-hot);
+}
+
+.inventory-stack-split-popup {
+    position: absolute;
+    display: none;
+    min-width: 120px;
+    min-height: 42px;
+    padding: 6px;
+    background-color: var(--character-panel);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-top-color: var(--character-purple-border);
+    border-right-color: #000000;
+    border-bottom-color: #000000;
+    border-left-color: var(--character-purple-border);
+}
+
+/* ==========================================================================
+   Item tooltip
+   ========================================================================== */
+
+.item-tooltip {
+    position: absolute;
+    display: none;
+    width: 236px;
+    min-height: 72px;
+    padding: 7px;
+    background-color: var(--character-panel);
+    border-top-width: 2px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+    border-top-color: var(--character-purple-border);
+    border-right-color: #000000;
+    border-bottom-color: #000000;
+    border-left-color: var(--character-purple-border);
+    border-radius: 0;
+}
+
+.item-tooltip__title {
+    min-height: 18px;
+    margin-bottom: 1px;
+    color: var(--character-purple-hot);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 11px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-left;
+}
+
+.item-tooltip__subtitle {
+    min-height: 14px;
+    margin-bottom: 5px;
+    padding-bottom: 3px;
+    color: var(--character-purple-text-muted);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 9px;
+    letter-spacing: 1px;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--character-purple-border-dark);
+    -unity-text-align: middle-left;
+}
+
+.item-tooltip__description {
+    margin-bottom: 6px;
+    padding-bottom: 5px;
+    color: var(--character-purple-text);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 9px;
+    white-space: normal;
+    border-bottom-width: 1px;
+    border-bottom-color: var(--character-purple-border-dark);
+    -unity-text-align: upper-left;
+}
+
+.item-tooltip__stat-grid {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.item-tooltip__stat {
+    width: 50%;
+    height: 15px;
+    flex-direction: row;
+    padding-right: 5px;
+    margin-bottom: 1px;
+}
+
+.item-tooltip__stat-label {
+    width: 54px;
+    color: var(--character-purple-text-muted);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 8px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-left;
+}
+
+.item-tooltip__stat-value {
+    flex-grow: 1;
+    color: var(--character-purple-hot);
+    -unity-font-definition: var(--ui-font-typewriter);
+    font-size: 9px;
+    letter-spacing: 1px;
+    -unity-text-align: middle-left;
+}
+
+.item-tooltip__separator {
+    width: 100%;
+    height: 5px;
+    margin-top: 2px;
+    margin-bottom: 3px;
+    border-top-width: 1px;
+    border-top-color: var(--character-purple-border-dark);
+}

@@ -1,0 +1,95 @@
+.browser-root {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    background-color: var(--color-window-bg);
+}
+
+.browser-toolbar {
+    min-height: 32px;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    gap: 6px;
+}
+
+.browser-nav-button {
+    width: 24px;
+    min-width: 24px;
+    min-height: 22px;
+    padding-left: 0;
+    padding-right: 0;
+    unity-text-align: middle-center;
+}
+
+.browser-address {
+    flex-grow: 1;
+    min-height: 22px;
+}
+
+.browser-go-button {
+    min-width: 44px;
+}
+
+.browser-titlebar {
+    min-height: 24px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.browser-title {
+    flex-shrink: 1;
+}
+
+.browser-status {
+    margin-left: 8px;
+    unity-text-align: middle-right;
+}
+
+.browser-page-scroll {
+    flex-grow: 1;
+    min-width: 0;
+    min-height: 0;
+    margin: 8px;
+    padding: 8px;
+}
+
+.browser-page-host {
+    flex-grow: 1;
+    min-width: 0;
+    min-height: 0;
+}
+
+.browser-fallback-page {
+    flex-direction: column;
+    gap: 6px;
+}
+
+.browser-fallback-title {
+    color: var(--color-text-strong);
+    font-size: 20px;
+    -unity-font-style: italic;
+}
+
+.browser-fallback-body {
+    color: var(--color-text-muted);
+    white-space: normal;
+}
+
+.browser-plain-text {
+    color: var(--color-text);
+    white-space: normal;
+    -unity-font-definition: var(--font-monospace, var(--font-serif));
+}
+
+.browser-download-name {
+    color: var(--color-text-accent);
+    font-size: 14px;
+    -unity-font-style: bold;
+}

@@ -1,0 +1,45 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/ComputerCommon.uss" />
+    <Style src="../Styles/FileExplorerWindow.uss" />
+
+    <ui:VisualElement name="file-explorer-root" class="file-explorer-root file-explorer-view-icons">
+        <ui:VisualElement class="file-explorer-toolbar window-panel border-bottom">
+            <ui:Button name="file-explorer-back-button" class="file-explorer-toolbar-button file-explorer-toolbar-icon-button" text="◀" />
+            <ui:Button name="file-explorer-forward-button" class="file-explorer-toolbar-button file-explorer-toolbar-icon-button" text="▶" />
+            <ui:Button name="file-explorer-up-button" class="file-explorer-toolbar-button file-explorer-toolbar-icon-button" text="▲" />
+            <ui:TextField name="file-explorer-path-field" class="file-explorer-path-field" />
+            <ui:TextField name="file-explorer-search-field" class="file-explorer-search-field" />
+            <ui:Button name="file-explorer-go-button" class="file-explorer-toolbar-button" text="Go" />
+            <ui:Button name="file-explorer-view-toggle-button" class="file-explorer-toolbar-button" text="Details" />
+            <ui:Button name="file-explorer-zoom-out-button" class="file-explorer-toolbar-button file-explorer-toolbar-icon-button" text="-" />
+            <ui:Button name="file-explorer-zoom-in-button" class="file-explorer-toolbar-button file-explorer-toolbar-icon-button" text="+" />
+            <ui:Button name="file-explorer-bookmark-button" class="file-explorer-toolbar-button file-explorer-toolbar-icon-button" text="☆" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="file-explorer-body">
+            <ui:VisualElement class="file-explorer-sidebar surface-1 border-right">
+                <ui:Label class="file-explorer-sidebar-title text-strong" text="Quick access" />
+
+                <ui:ScrollView name="file-explorer-sidebar-scroll" class="file-explorer-sidebar-scroll">
+                    <ui:VisualElement name="file-explorer-sidebar-list" class="file-explorer-sidebar-list" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="file-explorer-content surface-0">
+                <ui:VisualElement name="file-explorer-header-row" class="file-explorer-header-row window-panel border-bottom">
+                    <ui:Button name="file-explorer-header-name" class="file-explorer-header-button file-explorer-header-name" text="Name" />
+                    <ui:Button name="file-explorer-header-type" class="file-explorer-header-button file-explorer-header-type" text="Type" />
+                    <ui:Button name="file-explorer-header-size" class="file-explorer-header-button file-explorer-header-size" text="Size" />
+                </ui:VisualElement>
+
+                <ui:ScrollView name="file-explorer-item-list-scroll" class="file-explorer-item-list-scroll bevel-inset">
+                    <ui:VisualElement name="file-explorer-item-list" class="file-explorer-item-list" />
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="file-explorer-status-bar window-panel border-top">
+            <ui:Label name="file-explorer-status-label" class="file-explorer-status-label text-sm" text="/" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

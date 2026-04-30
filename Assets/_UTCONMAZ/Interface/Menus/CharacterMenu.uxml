@@ -1,0 +1,58 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:interface="Utconmaz.Interface" editor-extension-mode="False">
+
+    <Style src="../Styles/Common.uss"/>
+    <Style src="../Styles/Components/CharacterMenu.uss"/>
+
+    <ui:VisualElement name="character-menu-root" class="screen character-menu">
+        <ui:VisualElement class="character-menu__chrome">
+            <ui:VisualElement class="character-menu__header">
+                <ui:VisualElement class="character-menu__tabs">
+                    <ui:Button name="character-tab-inventory" class="character-menu__tab" text="INVENTORY"/>
+                    <ui:Button name="character-tab-stats" class="character-menu__tab" text="STATS"/>
+                    <ui:Button name="character-tab-map" class="character-menu__tab" text="MAP"/>
+                    <ui:Button name="character-tab-log" class="character-menu__tab" text="LOG"/>
+                </ui:VisualElement>
+
+                <ui:Button name="character-menu-close-button" class="character-menu__close" text="X"/>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="character-menu__body">
+                <ui:VisualElement name="character-page-inventory" class="character-menu__page inventory-tab">
+                    <ui:VisualElement class="inventory-tab__top-panel">
+                        <ui:VisualElement name="inventory-stats-panel" class="inventory-tab__stats-panel">
+                            <ui:Label name="inventory-health-label" class="inventory-tab__stat-readout"
+                                      text="HP -- / --"/>
+                            <ui:Label name="inventory-stamina-label" class="inventory-tab__stat-readout"
+                                      text="ST -- / --"/>
+                            <ui:Label name="inventory-weight-label" class="inventory-tab__weight-readout"
+                                      text="WT -- / --"/>
+                        </ui:VisualElement>
+
+                        <interface:EquipmentDiagram name="equipment-diagram"/>
+
+                        <ui:VisualElement name="inventory-side-panel" class="inventory-tab__side-panel">
+                            <ui:Label class="inventory-tab__side-title" text="AUX"/>
+                            <ui:Label class="inventory-tab__side-line" text="NO MODULE"/>
+                            <ui:Label class="inventory-tab__side-line" text="INSTALLED"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="inventory-tab__grid-panel">
+                        <ui:ScrollView name="inventory-scroll" class="inventory-tab__scroll"
+                                       horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto">
+                            <interface:InventoryGrid name="inventory-grid" auto-fit-cells="true"/>
+                        </ui:ScrollView>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement name="character-page-stats" class="character-menu__page stats-tab"/>
+                <ui:VisualElement name="character-page-map" class="character-menu__page map-tab"/>
+                <ui:VisualElement name="character-page-log" class="character-menu__page log-tab"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="inventory-held-layer" class="inventory-held-layer"/>
+        <interface:ItemTooltip name="inventory-item-info-pane"/>
+        <ui:VisualElement name="inventory-stack-split-popup" class="inventory-stack-split-popup"/>
+    </ui:VisualElement>
+</ui:UXML>

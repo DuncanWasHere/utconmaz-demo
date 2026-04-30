@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28ef5eddb360b0144b4fc0e6d6d11ee2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::TerrainStratumPainter.TerrainStratumPainter
+  applyToAllTerrains: 0
+  followSelection: 1
+  minX: 0
+  maxX: 0.68292695
+  minY: 0
+  maxY: 1
+  blendWidth: 5
+  terrainSigs:
+  - Assets/Terrain/Ur/Terrain_0_2_c0396ccb-bf14-4775-a6d9-94b63b68eae7.asset
+  - Assets/Terrain/Ur/Terrain_0_3_0a8903ba-be2e-489f-8683-04a53a3e5b90.asset
+  - Assets/Terrain/Ur/Terrain_1_5_d7f7b6c3-50b1-46a1-b301-21f0f2e527dc.asset
+  - Assets/Terrain/Ur/Terrain_1_4_2e7120ff-37b1-4bf7-9cf1-cfbabfee1665.asset
+  - Assets/Terrain/Ur/Terrain_0_4_b8b0891f-a9f0-489e-bd9f-1928a53e0dda.asset
+  terrainPacked:
+  - 255.63|280.4|188.52|417.3|314.81|118.97|320.5|67.4|65.28|60
+  - 04137eec5e87e3642831fad09aa94f7e=70.3|df3d14216ca20514fb2e9ef1f951fe6d=140.6|30880f9d893cef2468227a6bc1b109a9=210.9|f4e2ccffa5642cd4493907dd42a08dab=281.2|7a5fa1b6f37abbc4198d3109514170be=351.5|d252f35bb8a0d254eb01d372dd2fdbf0=421.8|1caa8efa325408543a8a4e985fa35474=492.1|6f224c84e352b994bb444b3edfe5f390=562.4|99c23c6c15fe93942a72a6084a12c2de=632.7|ed1ed56a716d843439dba5af6124def3=703
+  - 255.63|280.4|188.52|417.3|314.81|118.97|320.5|67.4|65.28|0
+  - 255.63|280.4|188.52|417.3|314.81|118.97|320.5|67.4|65.28|0
+  - 04137eec5e87e3642831fad09aa94f7e=88|df3d14216ca20514fb2e9ef1f951fe6d=99|30880f9d893cef2468227a6bc1b109a9=77|f4e2ccffa5642cd4493907dd42a08dab=155|7a5fa1b6f37abbc4198d3109514170be=122|d252f35bb8a0d254eb01d372dd2fdbf0=66|1caa8efa325408543a8a4e985fa35474=134|6f224c84e352b994bb444b3edfe5f390=55|99c23c6c15fe93942a72a6084a12c2de=44|ed1ed56a716d843439dba5af6124def3=0
+  layerSetSigs:
+  - layers:A8F5D1C0:10
+  layerSetPacked:
+  - 04137eec5e87e3642831fad09aa94f7e=88|df3d14216ca20514fb2e9ef1f951fe6d=99|30880f9d893cef2468227a6bc1b109a9=77|f4e2ccffa5642cd4493907dd42a08dab=155|7a5fa1b6f37abbc4198d3109514170be=122|d252f35bb8a0d254eb01d372dd2fdbf0=66|1caa8efa325408543a8a4e985fa35474=134|6f224c84e352b994bb444b3edfe5f390=55|99c23c6c15fe93942a72a6084a12c2de=44|ed1ed56a716d843439dba5af6124def3=0

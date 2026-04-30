@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c37fa80090243e98683422b66ff1b71, type: 3}
+  m_Name: Shell
+  m_EditorClassIdentifier: Utconmaz.Computers::Utconmaz.Computers.ExecutableFile
+  displayName: snail
+  hidden: 0
+  size: 512000
+  applicationId: snail
+  icon: {fileID: 2800000, guid: 2555595f7d9aa0e478369e9c4a27b8e4, type: 3}
+  windowContentTemplate: {fileID: 9197481963319205126, guid: f76b0e469e59c4745bb3129f6f199407, type: 3}

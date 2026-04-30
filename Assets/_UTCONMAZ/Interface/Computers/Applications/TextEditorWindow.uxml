@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="../Styles/TextEditorWindow.uss" />
+
+    <ui:VisualElement name="text-editor-root" class="text-editor-root">
+        <ui:VisualElement name="text-editor-toolbar" class="text-editor-toolbar">
+            <ui:Label name="text-editor-title" class="text-editor-title" text="Untitled" />
+
+            <ui:TextField name="text-editor-path" class="text-editor-path" />
+
+            <ui:Button name="text-editor-open" class="text-editor-button" text="Open" />
+            <ui:Button name="text-editor-save" class="text-editor-button" text="Save" />
+            <ui:Button name="text-editor-save-as" class="text-editor-button" text="Save As" />
+        </ui:VisualElement>
+
+        <ui:TextField name="text-editor-content" class="text-editor-content" multiline="true" />
+
+        <ui:Label name="text-editor-status" class="text-editor-status" text="Ready." />
+    </ui:VisualElement>
+</ui:UXML>

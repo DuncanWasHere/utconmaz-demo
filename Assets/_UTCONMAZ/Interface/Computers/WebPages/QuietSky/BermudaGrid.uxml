@@ -1,0 +1,85 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:computer="Utconmaz.Computers">
+    <Style src="../../Styles/ComputerCommon.uss" />
+    <Style src="QuietSky.uss" />
+
+    <ui:VisualElement class="qs-page">
+        <ui:VisualElement class="qs-topline">
+            <computer:BrowserMarqueeLabel
+                class="qs-marquee"
+                text="BERMUDA GRID    LOSS CLUSTERS    NOT WEATHER    NOT LEGEND    NOT TOURIST LORE    GRID GEOMETRY"
+                speed="18"
+                gap="10" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-title-row">
+            <ui:Label class="qs-title qs-title-blue" text="BERMUDA GRID" />
+            <ui:Label class="qs-title-side" text="THE LOSSES BECOME GEOMETRIC" />
+        </ui:VisualElement>
+
+        <ui:VisualElement class="qs-main">
+            <ui:VisualElement class="qs-left">
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-blue"
+                    text="BACK TO QUIET SKY"
+                    href="QuietSky.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-red"
+                    text="THIS IS THE PART THEY TURN INTO LEGEND ON PURPOSE" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-blue">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED MAP NOTES ]" />
+                </ui:VisualElement>
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-medium qs-link-green"
+                    text="ATLANTIC FACTORY"
+                    href="AtlanticFactory.htm" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-center">
+                <ui:Label
+                    class="qs-stream qs-stream-huge qs-magenta"
+                    text="NOT WEATHER    PATTERN" />
+
+                <ui:VisualElement class="qs-paper qs-paper-offset-a">
+                    <ui:Label
+                        class="qs-paper-text"
+                        text="IF THE LOSSES WERE RANDOM THE MAP WOULD NOT KEEP HARDENING LIKE THIS" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-black"
+                    text="EZEKIEL 1 16&#10;THE APPEARANCE OF THE WHEELS AND THEIR WORK WAS LIKE UNTO THE COLOUR OF A BERYL&#10;AND THEY FOUR HAD ONE LIKENESS" />
+
+                <ui:VisualElement class="qs-image-box qs-image-box-red">
+                    <ui:Label class="qs-image-box-label" text="[ TRANSCRIBED INCIDENT LIST ]" />
+                </ui:VisualElement>
+
+                <ui:Label
+                    class="qs-stream qs-blue"
+                    text="THE OCEAN PAGE AND THE GRID PAGE ARE THE SAME PAGE" />
+            </ui:VisualElement>
+
+            <ui:VisualElement class="qs-right">
+                <ui:VisualElement class="qs-note qs-note-yellow">
+                    <ui:Label class="qs-note-text qs-red" text="THEY NEED IT TO SOUND STUPID" />
+                </ui:VisualElement>
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-red"
+                    text="TRANQUILITY RELAY"
+                    href="TranquilityRelay.htm" />
+
+                <computer:BrowserHyperlink
+                    class="qs-link qs-link-small qs-link-magenta qs-indent-a"
+                    text="UTCONMAZ DISAPPEARANCES"
+                    href="UtconmazDisappearances.htm" />
+
+                <ui:Label
+                    class="qs-stream qs-stream-large qs-green"
+                    text="LOSS MAPS    TRANSMISSION MAPS    THE SAME MIND" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
